@@ -1,0 +1,9 @@
+{
+  "versionCode": 8,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/biteric2000/digest-feeds/releases/download/app-v1.1.0-8/digest_reader-v1.1.0-8.apk",
+  "sha256": "7cc204f1deb886383623857ef7c7b50f1855cb69d39a556155a8447655120539",
+  "sizeBytes": 52909043,
+  "notes": "v1.1.0（8）：文字选择/复制；条目收藏（类目/取消确认）；选中文字图片/文字分享；完整条目文本分享；应用内检查更新。",
+  "publishedAt": "2026-12-27T13:25:07+08:00"
+}
