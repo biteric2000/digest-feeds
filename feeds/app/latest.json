@@ -1,9 +1,9 @@
 {
-  "versionCode": 9,
-  "versionName": "1.1.1",
-  "apkUrl": "https://github.com/biteric2000/digest-feeds/releases/download/app-v1.1.1-9/digest_reader-v1.1.1-9.apk",
-  "sha256": "0a4dfe381c0c37eff9bebf8eb580d15909951d1b8472f054f8687944f50b412f",
-  "sizeBytes": 52810735,
-  "notes": "v1.1.1（9）修复：更新检查固定走 GitHub（发布包校验，杜绝本地联调地址）；文章头收藏/分享/折叠按钮移到链接行右侧，标题不再被挤压；收藏图标去掉数字角标；完整条目分享记住“包含原文摘录”的上次选择。",
-  "publishedAt": "2026-12-27T15:06:58+08:00"
+  "versionCode": 10,
+  "versionName": "1.1.2",
+  "apkUrl": "https://github.com/biteric2000/digest-feeds/releases/download/app-v1.1.2-10/digest_reader-v1.1.2-10.apk",
+  "sha256": "ff5f475581d9205312ab9d8b60aa8f1757609042feacebd6d444381f21614234",
+  "sizeBytes": 52810767,
+  "notes": "v1.1.2（10）修复：release 包缺少 INTERNET 权限导致所有联网请求（拉取、检查更新）DNS 失败；发布包现校验网络与安装权限。",
+  "publishedAt": "2026-12-27T15:22:52+08:00"
 }
