@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "1.1.3",
-  "apkUrl": "https://github.com/biteric2000/digest-feeds/releases/download/app-v1.1.3-11/digest_reader-v1.1.3-11.apk",
-  "sha256": "6a773669b29342a3c488777e43d4565e83a6eb632aded477675a0d1c567daca4",
-  "sizeBytes": 52909075,
-  "notes": "v1.1.3（11）：检查更新支持多源自动回退（raw 503 → GitHub Releases API → jsDelivr 镜像），显式带 UA/Accept 头；raw 临时 503 不再导致检查更新失败。",
-  "publishedAt": "2026-12-28T07:32:15+08:00"
+  "versionCode": 12,
+  "versionName": "1.1.4",
+  "apkUrl": "https://github.com/biteric2000/digest-feeds/releases/download/app-v1.1.4-12/digest_reader-v1.1.4-12.apk",
+  "sha256": "d04764ec8f0a30694c2450e77a83de92e613b98cc2053a3e5ccb1cc60186e1f2",
+  "sizeBytes": 52909071,
+  "notes": "v1.1.4（12）：检查更新四源回退（raw → GitHub Releases API → jsDelivr 默认分支 → raw.githack），低版本镜像不误报已最新；发布门禁先跑 analyze+test。",
+  "publishedAt": "2026-12-28T07:36:58+08:00"
 }
