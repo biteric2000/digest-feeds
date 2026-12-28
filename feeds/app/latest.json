@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "1.1.6",
-  "apkUrl": "https://github.com/biteric2000/digest-feeds/releases/download/app-v1.1.6-14/digest_reader-v1.1.6-14.apk",
-  "sha256": "750f9439c71d7ce62b0eb4578edb9f085fc5d6b4c3d1356b022bf0942012a9d0",
-  "sizeBytes": 53204127,
-  "notes": "v1.1.6：回到顶部、系统主题跟随、更新红点与续传、分期持久化搜索索引、页面内查找；多栏目切换",
-  "publishedAt": "2026-12-28T18:19:43+08:00"
+  "versionCode": 15,
+  "versionName": "1.1.7",
+  "apkUrl": "https://github.com/biteric2000/digest-feeds/releases/download/app-v1.1.7-15/digest_reader-v1.1.7-15.apk",
+  "sha256": "a3d92999588d606f12629c509a944baffc1e84648835ac6207fb8bc99ac34da5",
+  "sizeBytes": 53372968,
+  "notes": "v1.1.7：更新下载期间屏幕保活；搜索缓存优先（二次进入零重建）、标题优先排序、高亮、点击直达文章；拉取后后台增量建索引；单栏目隐藏切换、多栏目改下拉菜单",
+  "publishedAt": "2026-12-28T18:53:42+08:00"
 }
