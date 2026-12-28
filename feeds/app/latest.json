@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "1.1.4",
-  "apkUrl": "https://github.com/biteric2000/digest-feeds/releases/download/app-v1.1.4-12/digest_reader-v1.1.4-12.apk",
-  "sha256": "d04764ec8f0a30694c2450e77a83de92e613b98cc2053a3e5ccb1cc60186e1f2",
-  "sizeBytes": 52909071,
-  "notes": "v1.1.4（12）：检查更新四源回退（raw → GitHub Releases API → jsDelivr 默认分支 → raw.githack），低版本镜像不误报已最新；发布门禁先跑 analyze+test。",
-  "publishedAt": "2026-12-28T07:36:58+08:00"
+  "versionCode": 13,
+  "versionName": "1.1.5",
+  "apkUrl": "https://github.com/biteric2000/digest-feeds/releases/download/app-v1.1.5-13/digest_reader-v1.1.5-13.apk",
+  "sha256": "63fab615396547e62c13cd56ceeb3178ce8a8dc0c81339b1ccc30dcffe1e7b07",
+  "sizeBytes": 52909075,
+  "notes": "v1.1.5（13）：更新检查改为 GitHub raw + GitHub Releases API 双源（低版本视为缓存过期并继续回退；等版本交叉确认）；新增 USTC GLM 高思考分片对抗审查门禁与发布硬校验（权限/版本/构建元数据/测试）。",
+  "publishedAt": "2026-12-28T09:35:28+08:00"
 }
