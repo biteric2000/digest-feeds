@@ -1,1 +1,0 @@
-routine upload selftest
