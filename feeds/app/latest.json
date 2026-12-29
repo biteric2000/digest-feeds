@@ -1,9 +1,9 @@
 {
-  "versionCode": 22,
-  "versionName": "1.2.2",
-  "apkUrl": "https://github.com/biteric2000/digest-feeds/releases/download/app-v1.2.2-22/digest_reader-v1.2.2-22.apk",
-  "sha256": "d6b62e6df1d6c4e1013f007fff8e849cd99a4d5194aeb6f9ed902f0f26072267",
-  "sizeBytes": 56529384,
-  "notes": "v1.2.2 (22)：修复锁屏/后台朗读\"跳过内容\"\n1) 修复 v1.2.x 在锁屏或切后台后，朗读偶尔/频繁跳过一段内容直接读后面内容的问题（播放器状态流重放了上一块的\"已完成\"状态，导致新一段被误判为播完而切走；已修正订阅时机与状态兜底）；\n2) 轻微优化：通知渠道改为默认重要性（静音），部分手机（如华为）可能因此把媒体控制显示到系统媒体区域；\n3) 其余不变：系统媒体架构、翻书声、歌词点句/回退、倍速即时生效等。\n",
-  "publishedAt": "2026-12-29T14:28:46+08:00"
+  "versionCode": 23,
+  "versionName": "1.2.3",
+  "apkUrl": "https://github.com/biteric2000/digest-feeds/releases/download/app-v1.2.3-23/app-release.apk",
+  "sha256": "b3aea606a8be6dbe09dd73648e19bd3aa849ed8ee68828a612e2c9c6d82e5644",
+  "sizeBytes": 56890128,
+  "notes": "Add thought panel with embedded report decryption key",
+  "publishedAt": "2026-12-29T09:27:24.750005Z"
 }

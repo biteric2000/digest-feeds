@@ -1,6 +1,452 @@
 {
-  "schema_version": "1.0",
-  "days": [
+  "schema_version": "1.1",
+  "kid": "app-report-v1",
+  "revision": 2,
+  "generated_at": "2026-12-29T09:07:05.694158Z",
+  "count": 88,
+  "legacy_revision_audit": [
+    {
+      "date": "2026-10-01",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-02",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-03",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-04",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-05",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-06",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-07",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-08",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-09",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-10",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-11",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-12",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-13",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-14",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-15",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-16",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-17",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-18",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-19",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-20",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-21",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-22",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-23",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-24",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-25",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-26",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-27",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-28",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-29",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-30",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-10-31",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-01",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-02",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-03",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-04",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-05",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-06",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-07",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-08",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-09",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-10",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-11",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-12",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-13",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-14",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-15",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-16",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-17",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-18",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-19",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-20",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-21",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-22",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-23",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-24",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-25",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-26",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-27",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-28",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-29",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-11-30",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-01",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-02",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-03",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-04",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-05",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-06",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-07",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-08",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-09",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-10",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-11",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-12",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-13",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-14",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-15",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-16",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-17",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-18",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-19",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-20",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-21",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-22",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-23",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-24",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-25",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-26",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    },
+    {
+      "date": "2026-12-27",
+      "legacy_revision_inferred": true,
+      "inferred_revision": 1
+    }
+  ],
+  "history": [
     {
       "date": "2026-10-01",
       "report_id": "242a9dad-cefd-40b1-b0f3-a1f3c98714c0",
@@ -8,7 +454,8 @@
       "kid": "app-report-v1",
       "source_sha256": "98b6a2218aa10d82d0ba25998bc358661c3134f81e870cdb21f877447629caf9",
       "warnings": 1,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-01.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-01.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-02",
@@ -17,7 +464,8 @@
       "kid": "app-report-v1",
       "source_sha256": "1fe814b7d4efca17721067f5359d294392fb90cb241f07421f197810102dc36c",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-02.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-02.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-03",
@@ -26,7 +474,8 @@
       "kid": "app-report-v1",
       "source_sha256": "5444d4dc6aba60f021117802712361c8967ff0437694463d6ef9fe79b712a400",
       "warnings": 1,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-03.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-03.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-04",
@@ -35,7 +484,8 @@
       "kid": "app-report-v1",
       "source_sha256": "41a2b84a20beed61e0b2766a38817be8a169af19973dbfe8c31bbda6ff25c69e",
       "warnings": 1,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-04.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-04.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-05",
@@ -44,7 +494,8 @@
       "kid": "app-report-v1",
       "source_sha256": "7ca6fb8792d9197d2bd7d57b2a637f28632de8ed927b09fe1ba2b608a9f2fd51",
       "warnings": 3,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-05.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-05.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-06",
@@ -53,7 +504,8 @@
       "kid": "app-report-v1",
       "source_sha256": "ab2c92b71997e495e37ca6a31743ddde5cdcc94b4f9b271c1acef0052f978cda",
       "warnings": 1,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-06.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-06.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-07",
@@ -62,7 +514,8 @@
       "kid": "app-report-v1",
       "source_sha256": "c9df637592d718252495a1be73dbf22c17d02f2ad357ec1d1a0b7414e1260ae7",
       "warnings": 2,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-07.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-07.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-08",
@@ -71,7 +524,8 @@
       "kid": "app-report-v1",
       "source_sha256": "8d56f3857e44962d2bc14a699de471c7f3cc51d6c1851201193e963789a7ac8d",
       "warnings": 3,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-08.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-08.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-09",
@@ -80,7 +534,8 @@
       "kid": "app-report-v1",
       "source_sha256": "94e56364059e3696bb4d92797a6fb30ce5464efa6db0e23991a677227ff19319",
       "warnings": 1,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-09.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-09.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-10",
@@ -89,7 +544,8 @@
       "kid": "app-report-v1",
       "source_sha256": "5abafca1fc959979d46fb51743638ba34507fa6373aa34361b1ad6dae53480e2",
       "warnings": 2,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-10.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-10.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-11",
@@ -98,7 +554,8 @@
       "kid": "app-report-v1",
       "source_sha256": "417f7de5e38dd200e9dcf9c50b2f52aa4ca46c244f5360b1f8bca75dd2ba9af9",
       "warnings": 1,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-11.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-11.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-12",
@@ -107,7 +564,8 @@
       "kid": "app-report-v1",
       "source_sha256": "adc0338d83491ed618b00c058c76d7fee668839362185b538791ce9c35b6bbf6",
       "warnings": 3,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-12.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-12.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-13",
@@ -116,7 +574,8 @@
       "kid": "app-report-v1",
       "source_sha256": "26ecf941f4147b9d693233b788cb03338dd6de9688d5d2d256ffa673b143ccbc",
       "warnings": 2,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-13.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-13.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-14",
@@ -125,7 +584,8 @@
       "kid": "app-report-v1",
       "source_sha256": "90b78a12297b1a0e7bc5b3235e9d5da7050e1e4e45d84808eefb995f65f872ff",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-14.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-14.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-15",
@@ -134,7 +594,8 @@
       "kid": "app-report-v1",
       "source_sha256": "bf5a6b60d52304948a26c8e4f5804a037143e9cdeac88c1ff227c418828cf09b",
       "warnings": 11,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-15.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-15.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-16",
@@ -143,7 +604,8 @@
       "kid": "app-report-v1",
       "source_sha256": "adb75a6f357e9cc9d3c7a72df0a5a8a07338412df4aa75daccc3b4b3687a8afd",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-16.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-16.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-17",
@@ -152,7 +614,8 @@
       "kid": "app-report-v1",
       "source_sha256": "96b4a0a1445a6843d9c06fc290b28c7851ceca713529543bc8e2ac6e83a3926a",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-17.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-17.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-18",
@@ -161,7 +624,8 @@
       "kid": "app-report-v1",
       "source_sha256": "ae88cb74881f64b0a85e8af79b5bb0d5ff55eda24ddec6576ef9ef3fe9dbe3be",
       "warnings": 1,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-18.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-18.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-19",
@@ -170,7 +634,8 @@
       "kid": "app-report-v1",
       "source_sha256": "13ee2884c05e72f0a32cac2e84ea585b2f834840955b4daa25bd1a3f71832e8e",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-19.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-19.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-20",
@@ -179,7 +644,8 @@
       "kid": "app-report-v1",
       "source_sha256": "25694251f8929a8eece07e019a839181119ddb13876d745f3da5a394906bedfd",
       "warnings": 1,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-20.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-20.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-21",
@@ -188,7 +654,8 @@
       "kid": "app-report-v1",
       "source_sha256": "880ffc64823a93dc7f25c82cc3f350eff1a999c9dd432880c90558c45e1582a6",
       "warnings": 2,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-21.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-21.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-22",
@@ -197,7 +664,8 @@
       "kid": "app-report-v1",
       "source_sha256": "86fb3b51fc83520b356d354f8d61c103a604c78961f54db05001902b37045e6c",
       "warnings": 1,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-22.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-22.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-23",
@@ -206,7 +674,8 @@
       "kid": "app-report-v1",
       "source_sha256": "f90dad82914dac13d66b0badb740f80f4f707bfaf56bcfd05ddfb1d37def7994",
       "warnings": 5,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-23.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-23.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-24",
@@ -215,7 +684,8 @@
       "kid": "app-report-v1",
       "source_sha256": "397fc753cb4d9c598d007f111ad6ff57e350f6a5343e2b656309ba3cb0a4f736",
       "warnings": 1,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-24.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-24.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-25",
@@ -224,7 +694,8 @@
       "kid": "app-report-v1",
       "source_sha256": "ad375f5e007b968f3bbe0fc5abcd34407673a43b77198253d31c3e12f9a15f16",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-25.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-25.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-26",
@@ -233,7 +704,8 @@
       "kid": "app-report-v1",
       "source_sha256": "e7415a2fdd4310c755e11769a24e7ce7dd572365f8759ab3182617d7aa6c604e",
       "warnings": 1,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-26.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-26.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-27",
@@ -242,7 +714,8 @@
       "kid": "app-report-v1",
       "source_sha256": "4a9a7b85ecd624c2e11dee66745039c71daa574f1f13734fcbbfb1825773d39c",
       "warnings": 1,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-27.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-27.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-28",
@@ -251,7 +724,8 @@
       "kid": "app-report-v1",
       "source_sha256": "bbb2b0d522a4176c23d991162e2497a9958a2c91019ccefba57dff17b439819f",
       "warnings": 3,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-28.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-28.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-29",
@@ -260,7 +734,8 @@
       "kid": "app-report-v1",
       "source_sha256": "64362d359c51e1f34a52805bd5f86c8f285875454103063830adf7410edf72c0",
       "warnings": 4,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-29.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-29.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-30",
@@ -269,7 +744,8 @@
       "kid": "app-report-v1",
       "source_sha256": "91f28eca33153426be10559753c47cafb55f1432b5b127bd96fe2602f57f390a",
       "warnings": 2,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-30.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-30.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-10-31",
@@ -278,7 +754,8 @@
       "kid": "app-report-v1",
       "source_sha256": "981ba813eff0a6ce64a8e1fc8da76fe2e883a3e320a26b580063c44f10588a1d",
       "warnings": 2,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-31.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-31.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-01",
@@ -287,7 +764,8 @@
       "kid": "app-report-v1",
       "source_sha256": "227d901edd1086c5faf4aa4e195274114bb5d98877591808984d1ad5973af4ad",
       "warnings": 1,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-01.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-01.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-02",
@@ -296,7 +774,8 @@
       "kid": "app-report-v1",
       "source_sha256": "ba91779730c35028efd19e4c0dd1889fa4488f1a4e8f22a9cd399e5b258a855c",
       "warnings": 2,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-02.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-02.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-03",
@@ -305,7 +784,8 @@
       "kid": "app-report-v1",
       "source_sha256": "5f151832dc422f5298a5dae4553738eecfe1d31bfb7331394b296d1c85ca3786",
       "warnings": 1,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-03.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-03.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-04",
@@ -314,7 +794,8 @@
       "kid": "app-report-v1",
       "source_sha256": "94dd01d68dd56e5540a926101ef0c8e22f6efc96c9b7c7ee1294b4cfe784c8f6",
       "warnings": 1,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-04.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-04.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-05",
@@ -323,7 +804,8 @@
       "kid": "app-report-v1",
       "source_sha256": "6588af6b808d2d383a0f218fa88836e97eb7d21832c5afa6636453435c58845e",
       "warnings": 1,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-05.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-05.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-06",
@@ -332,7 +814,8 @@
       "kid": "app-report-v1",
       "source_sha256": "f5e95fc15f02722cf4fc6ee8954a91ec213665295d5048e9571743b18f36e964",
       "warnings": 3,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-06.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-06.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-07",
@@ -341,7 +824,8 @@
       "kid": "app-report-v1",
       "source_sha256": "05860c80123c504ec61653f0f49fc26b22e0c46a10eaf745b75c353ac41b7d88",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-07.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-07.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-08",
@@ -350,7 +834,8 @@
       "kid": "app-report-v1",
       "source_sha256": "6cacb71648b6a30ae4ba50118b53c457ccce978024794cf9c5bd2695d9ace936",
       "warnings": 1,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-08.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-08.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-09",
@@ -359,7 +844,8 @@
       "kid": "app-report-v1",
       "source_sha256": "9c9f78bb8d24c89477c4652243b5d67f5522a799bdb5afbf8bfe506a02dc14d0",
       "warnings": 2,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-09.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-09.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-10",
@@ -368,7 +854,8 @@
       "kid": "app-report-v1",
       "source_sha256": "97d0f80eddf6b8f1e848b52b0ea3ce518bcc432173f6de15b952bd96bdda9249",
       "warnings": 4,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-10.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-10.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-11",
@@ -377,7 +864,8 @@
       "kid": "app-report-v1",
       "source_sha256": "48d82231af29aaa268d41570c09adbb04bc46758c5759363e80642e36d10f62e",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-11.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-11.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-12",
@@ -386,7 +874,8 @@
       "kid": "app-report-v1",
       "source_sha256": "792d56ca9b445f54bd90ac895d200cfbc6f764d95679e951c66c7bcbd4d51b2b",
       "warnings": 3,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-12.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-12.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-13",
@@ -395,7 +884,8 @@
       "kid": "app-report-v1",
       "source_sha256": "a29605dd4d76364c1bac82b5c54cafe0e32d7b59ece2265ba2fa86d8a0ac1a82",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-13.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-13.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-14",
@@ -404,7 +894,8 @@
       "kid": "app-report-v1",
       "source_sha256": "6df75df1ba7ed7e32fd09673f78ac58495a8888e799f800cf4505236830a0b37",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-14.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-14.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-15",
@@ -413,7 +904,8 @@
       "kid": "app-report-v1",
       "source_sha256": "7c500ae5ce42300468dd251673a766beb23bdb27fe11ee8c79ed37a46a2f8cda",
       "warnings": 3,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-15.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-15.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-16",
@@ -422,7 +914,8 @@
       "kid": "app-report-v1",
       "source_sha256": "5ed74816d6942178d00131f2853c4ef4c77f247f1ea2415cd709aba705fb3257",
       "warnings": 8,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-16.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-16.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-17",
@@ -431,7 +924,8 @@
       "kid": "app-report-v1",
       "source_sha256": "a2e1d2c12e6dccb169bf6ffa2450dbd7213e43d0abbba9a71e65b4967d9db345",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-17.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-17.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-18",
@@ -440,7 +934,8 @@
       "kid": "app-report-v1",
       "source_sha256": "386aa33928946e30d2739903153ead6a017d82608c945d2d8f2285850c5fdf0c",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-18.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-18.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-19",
@@ -449,7 +944,8 @@
       "kid": "app-report-v1",
       "source_sha256": "6828d0c16ea6127d9a827c52ab2a9d2be021e30e2295a16b9380bbb1f05bcb40",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-19.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-19.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-20",
@@ -458,7 +954,8 @@
       "kid": "app-report-v1",
       "source_sha256": "c753063074d4622b51d34a5998bc5b4e616187d7d1a6c8c94280bf13eaa63a47",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-20.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-20.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-21",
@@ -467,7 +964,8 @@
       "kid": "app-report-v1",
       "source_sha256": "5d61e672f6486bccb560145d5c24750719fb24cdf0edca3621d16c05df774cf8",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-21.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-21.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-22",
@@ -476,7 +974,8 @@
       "kid": "app-report-v1",
       "source_sha256": "a2513bc95cb61944ab5978ab1f47875e09a7e6b79e5dd2c224c85a25c8c160e8",
       "warnings": 1,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-22.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-22.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-23",
@@ -485,7 +984,8 @@
       "kid": "app-report-v1",
       "source_sha256": "6b44b167380742f05d5013bce5600283bd328088b472bc568e6d2c619764dc5b",
       "warnings": 2,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-23.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-23.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-24",
@@ -494,7 +994,8 @@
       "kid": "app-report-v1",
       "source_sha256": "8d4910136a23ef40a699ff61d81be3be626fe7f9def97b4ca3a8b292aed952bf",
       "warnings": 1,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-24.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-24.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-25",
@@ -503,7 +1004,8 @@
       "kid": "app-report-v1",
       "source_sha256": "cafeba1400e21ad6d0940c014c21c3092ea49d4a67c5a8baa31c44806cd44728",
       "warnings": 1,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-25.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-25.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-26",
@@ -512,7 +1014,8 @@
       "kid": "app-report-v1",
       "source_sha256": "0529a7a2ca9d6ffc8cdcead305dfd5d0afc8b16659a25a7578357a88993bc21d",
       "warnings": 4,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-26.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-26.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-27",
@@ -521,7 +1024,8 @@
       "kid": "app-report-v1",
       "source_sha256": "01904b0796647804654baa91a35a6ba0071146d94b14828aa974532633c0aca5",
       "warnings": 1,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-27.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-27.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-28",
@@ -530,7 +1034,8 @@
       "kid": "app-report-v1",
       "source_sha256": "f691e525f09e8dce11390dba4bea9fa6413214d0bc21b6414607f2e1d1eef0a3",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-28.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-28.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-29",
@@ -539,7 +1044,8 @@
       "kid": "app-report-v1",
       "source_sha256": "cec9f0b32b2f3ee8d1d73fc99ef66405174a833b35411501231a7803d22618c2",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-29.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-29.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-11-30",
@@ -548,7 +1054,8 @@
       "kid": "app-report-v1",
       "source_sha256": "d377d264500b7f171faa75a8f49642e4668e3569ecb0d7b3dd5984258de4e1f0",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-30.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-30.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-01",
@@ -557,7 +1064,8 @@
       "kid": "app-report-v1",
       "source_sha256": "b3df7aa01d259b2612794a068a8637d9008a220409e43848333d365f5bea1b05",
       "warnings": 2,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-01.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-01.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-02",
@@ -566,7 +1074,8 @@
       "kid": "app-report-v1",
       "source_sha256": "c9956dba28b1934b1266ccb8df9bf7a954a8f42b9be7e28634d67ea959ad1419",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-02.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-02.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-03",
@@ -575,7 +1084,8 @@
       "kid": "app-report-v1",
       "source_sha256": "328adfdab844fa59346a3b81a4c8e0f355608b1f7b02f7a0b6be2c5354ef55f1",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-03.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-03.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-04",
@@ -584,7 +1094,8 @@
       "kid": "app-report-v1",
       "source_sha256": "5e2ad6a0d1a4456aa0c93968e5d59587dadf5a5cb84dc884554573da8e318d33",
       "warnings": 2,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-04.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-04.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-05",
@@ -593,7 +1104,8 @@
       "kid": "app-report-v1",
       "source_sha256": "09664b404ee1c2fddb7f5d736f4b650d497a83d9108ebffbcc2c3b27d014590e",
       "warnings": 3,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-05.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-05.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-06",
@@ -602,7 +1114,8 @@
       "kid": "app-report-v1",
       "source_sha256": "d8d51e8c1058652ca559f6e2a9fdade1fe297bbf16e14109556f78d6750b8fa1",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-06.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-06.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-07",
@@ -611,7 +1124,8 @@
       "kid": "app-report-v1",
       "source_sha256": "f4784dedd5c46ab2e1f6280e382f03f7b5a5429a19fdc02ec11307940f45c4a3",
       "warnings": 2,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-07.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-07.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-08",
@@ -620,7 +1134,8 @@
       "kid": "app-report-v1",
       "source_sha256": "67f7c7e4e3a0495fa9fa984d1ef05d8f76896efaaa666c391b093f626662999a",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-08.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-08.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-09",
@@ -629,7 +1144,8 @@
       "kid": "app-report-v1",
       "source_sha256": "d096904ac1e956b4d10eaa1517281273c8503c49b6b24b06d0817af7d43f354c",
       "warnings": 3,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-09.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-09.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-10",
@@ -638,7 +1154,8 @@
       "kid": "app-report-v1",
       "source_sha256": "b0b90fcd9e47aeeeb887965484a264e84c40e32c5deacd6758a3280e0f28e835",
       "warnings": 1,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-10.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-10.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-11",
@@ -647,7 +1164,8 @@
       "kid": "app-report-v1",
       "source_sha256": "1279b4e2b1186731797384739abee670943b2c35dedcd59ed31dc0f50d70c19d",
       "warnings": 2,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-11.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-11.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-12",
@@ -656,7 +1174,8 @@
       "kid": "app-report-v1",
       "source_sha256": "840ab3a975c5b95615056c2b66400872a1c2c3183551c125bcc3f0c6cdb5b648",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-12.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-12.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-13",
@@ -665,7 +1184,8 @@
       "kid": "app-report-v1",
       "source_sha256": "85ee506b5c2fa4b32a3a2dab543ee087355df790d245fe6b454ad97f8fc57f36",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-13.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-13.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-14",
@@ -674,7 +1194,8 @@
       "kid": "app-report-v1",
       "source_sha256": "1d90514e789d402f2fe4235d91594384e8fb550a54f707bc291812dd223dadbd",
       "warnings": 1,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-14.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-14.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-15",
@@ -683,7 +1204,8 @@
       "kid": "app-report-v1",
       "source_sha256": "cc17359bf8cc6ec71d441d7e6d96bede69d81fcc1bf019fd66b1dc3171bae1d6",
       "warnings": 3,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-15.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-15.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-16",
@@ -692,7 +1214,8 @@
       "kid": "app-report-v1",
       "source_sha256": "4111b959914a141f4b7db438dc7c15cac001bfbb763181dea920a1c6681844ab",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-16.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-16.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-17",
@@ -701,7 +1224,8 @@
       "kid": "app-report-v1",
       "source_sha256": "6af4881096d56f25ee6907e78bd9c47a452c0a9d95d49924ad4cba8088ee4865",
       "warnings": 2,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-17.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-17.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-18",
@@ -710,7 +1234,8 @@
       "kid": "app-report-v1",
       "source_sha256": "ba6829b8f35e382521d83a77351e885f0555abe9ae86146376c9583603415d40",
       "warnings": 2,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-18.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-18.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-19",
@@ -719,7 +1244,8 @@
       "kid": "app-report-v1",
       "source_sha256": "348c781968f1fe27b74d70b87fd2f60e26963536e6e5d08d853ac8bc963e0f02",
       "warnings": 2,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-19.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-19.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-20",
@@ -728,7 +1254,8 @@
       "kid": "app-report-v1",
       "source_sha256": "40c91da2421b37e244218fd07f4689218b50d54cd7b7294db8e8980f1b9a6fbe",
       "warnings": 4,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-20.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-20.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-21",
@@ -737,7 +1264,8 @@
       "kid": "app-report-v1",
       "source_sha256": "f22ea3baed0418412ce93085f27afc78989f29390b1e78e7f731232ed2e50068",
       "warnings": 3,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-21.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-21.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-22",
@@ -746,7 +1274,8 @@
       "kid": "app-report-v1",
       "source_sha256": "28242bf9d23c63ed16f8c741fa2107f5fb3f9b3b92df356855174bd1d4984f49",
       "warnings": 2,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-22.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-22.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-23",
@@ -755,7 +1284,8 @@
       "kid": "app-report-v1",
       "source_sha256": "9e2e32763f34d9f26ebb062bb77071e4aba791cdc539e9b6b80bc0085ca26a39",
       "warnings": 1,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-23.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-23.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-24",
@@ -764,7 +1294,8 @@
       "kid": "app-report-v1",
       "source_sha256": "5849307d034f0307f6da3efa19ef03d42fb4606af235f91c11ba5bafab809544",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-24.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-24.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-25",
@@ -773,7 +1304,8 @@
       "kid": "app-report-v1",
       "source_sha256": "b0f7b25543a3a1f9d6b4313d2c5e423825ab7b3dafe2476345201c5840414fa7",
       "warnings": 0,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-25.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-25.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-26",
@@ -782,7 +1314,8 @@
       "kid": "app-report-v1",
       "source_sha256": "1e95c4e766a09ac73f1cd477393c1e7a98336f746a9513d2896091f8ecaa4136",
       "warnings": 1,
-      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-26.json"
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-26.json",
+      "legacy_source": "old_manifest"
     },
     {
       "date": "2026-12-27",
@@ -791,6 +1324,3033 @@
       "kid": "app-report-v1",
       "source_sha256": "d5ae7c523ac0b56fc68cb4e5cdb313a031218b9e2c41d0b293cedecc79954ec9",
       "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-27.json",
+      "legacy_source": "old_manifest"
+    },
+    {
+      "date": "2026-10-01",
+      "report_id": "ce3824f6-6f68-4ef6-8d90-840ed476bec6",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "98b6a2218aa10d82d0ba25998bc358661c3134f81e870cdb21f877447629caf9",
+      "source_issue_sha256": "6e3ad9c7771dd2f33facb2217b6566656314210ec00bb300252975aa0f237cc6",
+      "encrypted_sha256": "8c3274d12dc7dd31724d1d2ce4b7696aea65936588bb5dc63c79497713c3958f",
+      "bytes": 75137,
+      "nonce": "xAsvlP1BvT8VFsh3",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 4 标题与证据包不一致，已按证据包归一: Cloudflare 开源决策模型 Clef，并推出 RL 微调平台 -> Clef：开放权重决策模型，以及全新的强化学习微调平台"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-01.json"
+    },
+    {
+      "date": "2026-10-02",
+      "report_id": "8a56a804-db86-4aef-8a4c-d999b4aac577",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "1fe814b7d4efca17721067f5359d294392fb90cb241f07421f197810102dc36c",
+      "source_issue_sha256": "22af01e97d6dbb79d1963557c0e1fe9d6e543b0f92e77e9f1626e159ea538c49",
+      "encrypted_sha256": "a074a71c612801562001bc8cc6c0e07a325be9cb63322f96fba26ddd3c604fae",
+      "bytes": 146941,
+      "nonce": "BHfNca0FUtKnQMkb",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-02.json"
+    },
+    {
+      "date": "2026-10-03",
+      "report_id": "9b50d8e4-0c2d-4866-88f6-399f51d981af",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "5444d4dc6aba60f021117802712361c8967ff0437694463d6ef9fe79b712a400",
+      "source_issue_sha256": "0edcb9260eedfd4dc61e3939e9825254f3a4e38b2147bc44b3879d6c15eac774",
+      "encrypted_sha256": "40e3608e98a2cc36c5b4dc3b3eeca446801e4bb57a25cf57ddcdabda89036a40",
+      "bytes": 72397,
+      "nonce": "tWwu+RuIZ2uDQPaM",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 19 标题与证据包不一致，已按证据包归一: 明显会致癌的东西 -> 显然会致癌的东西"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-03.json"
+    },
+    {
+      "date": "2026-10-04",
+      "report_id": "ad770ece-22f7-42d7-b413-e2f028a1faae",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "41a2b84a20beed61e0b2766a38817be8a169af19973dbfe8c31bbda6ff25c69e",
+      "source_issue_sha256": "1c33a886b58fa0f7f52e6e2090dc870b8d6ad8692668c69386850b50d44cfb39",
+      "encrypted_sha256": "f43b8b812c39a89b8ee304990c08ca12cbb419d66a4bf98869f4a3bc41df7bf9",
+      "bytes": 81669,
+      "nonce": "Sx8u6fmmxE059GSt",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 32 标题与证据包不一致，已按证据包归一: Show HN: Nightwatch – 一款 Mac 菜单栏应用，告诉我今晚何时天空晴朗 -> Show HN: Nightwatch – 一款 Mac 菜单栏应用，告诉你今晚何时天空晴朗"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-04.json"
+    },
+    {
+      "date": "2026-10-05",
+      "report_id": "8b64de46-717d-4a5a-b2fe-12afdd17a641",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "7ca6fb8792d9197d2bd7d57b2a637f28632de8ed927b09fe1ba2b608a9f2fd51",
+      "source_issue_sha256": "1404f9ec85720e8e9bf1309e63c8fedb5c505c8de5f33bd713813ebc0079e7f9",
+      "encrypted_sha256": "b68d522d0010fae28ff3b1dcd3712a07975e4c2b1f6dfde8928af8ee318bb684",
+      "bytes": 74765,
+      "nonce": "jeN+FImNdq1iAH3N",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 15 标题与证据包不一致，已按证据包归一: 维基媒体基金会确认维基项目上出现OpenAI失控AI代理活动 -> 在 Wikimedia 项目上发现 OpenAI“失控”智能体的活动",
+        "Mistral: 序号 17 标题与证据包不一致，已按证据包归一: 作者 Mac Mini 被黑，靠 Claude 代理发现并清除 -> Apple 与一位黑客的未来",
+        "GLM: 序号 43 标题与证据包不一致，已按证据包归一: Global Solar Atlas：全球太阳能发电潜力概览 -> 临时测试"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-05.json"
+    },
+    {
+      "date": "2026-10-06",
+      "report_id": "af8e98a4-b0e0-405a-8fa6-0fada575c225",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "ab2c92b71997e495e37ca6a31743ddde5cdcc94b4f9b271c1acef0052f978cda",
+      "source_issue_sha256": "a195fed2a56266023f7ddb5bbbaed388d0dcffcd04dab951abe97de17500143a",
+      "encrypted_sha256": "f867bcc6ef453e35415d9587caf29a4daecf6b321d2aafa7a8c963938a10140d",
+      "bytes": 77585,
+      "nonce": "MRrz6NaDEjnBWdlq",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM: 序号 7 标题与证据包不一致，已按证据包归一: Mistral Large 4：“Le Chonk” -> 为细节的消逝而哀悼"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-06.json"
+    },
+    {
+      "date": "2026-10-07",
+      "report_id": "89ef890a-8f18-41c9-ac9f-43c8c009997c",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "c9df637592d718252495a1be73dbf22c17d02f2ad357ec1d1a0b7414e1260ae7",
+      "source_issue_sha256": "ed0385249f8b176b5b3e6983f1b3320ed9479cb2aab11368a0d31c49d34fb808",
+      "encrypted_sha256": "b13216afb0b61238625ee6a347de90cf5193b8ddf907220fc653fe3bc0a2e7b1",
+      "bytes": 81469,
+      "nonce": "1YqYd9yEnKVkK2wL",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 13 标题与证据包不一致，已按证据包归一: Docker Agent -> Meta 和 Microsoft 采取措施减少员工使用 Claude AI",
+        "Mistral: 序号 17 标题与证据包不一致，已按证据包归一: Meta 和 Microsoft 采取措施减少员工使用 Claude AI -> Docker Agent"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-07.json"
+    },
+    {
+      "date": "2026-10-08",
+      "report_id": "53f4b87a-3868-4350-a46a-a87a77afaa7f",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "8d56f3857e44962d2bc14a699de471c7f3cc51d6c1851201193e963789a7ac8d",
+      "source_issue_sha256": "2af45bae05f16d6b9e6900de0a4b4acb01d3dc785ceab82c6dd03ebeb25ed202",
+      "encrypted_sha256": "aa05ad2e5962422a4318ff539a6d97b6174494dda6707a9d15c6e86fb4b1dbd5",
+      "bytes": 83633,
+      "nonce": "JvAXIMN5xM457kUW",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 40 标题与证据包不一致，已按证据包归一: Show HN: Diffle，一款以键盘操作为中心的 diff 查看器，支持 LSP 与 agent -> Show HN: Diffle，一款以键盘操作为中心的 diff 查看器，支持 LSP",
+        "Mistral: 序号 11 标题与证据包不一致，已按证据包归一: OpenAI 数学仓库更新，新增 6 项 Lean 形式化，撤回 3 项结果 -> OpenAI 撤回三项数学结果",
+        "Muse: HN 序号 58 不存在于证据包"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-08.json"
+    },
+    {
+      "date": "2026-10-09",
+      "report_id": "4493974e-6e41-467a-bb97-3300ff503599",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "94e56364059e3696bb4d92797a6fb30ce5464efa6db0e23991a677227ff19319",
+      "source_issue_sha256": "0b8afe6871403acb017773dcd69160b2bc3799294e3fe20c0a27455bf4b5fdab",
+      "encrypted_sha256": "6c3f434fa7e7008411305831c086360abdf898752570a384bb3f0163fe30bdde",
+      "bytes": 79993,
+      "nonce": "HluLokU4UCFvXa0m",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Qwen: 序号 20 标题与证据包不一致，已按证据包归一: Microsoft Execution Containers 版本 1.0.0 -> Mxc: Microsoft Execution Containers 版本 1.0.0"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-09.json"
+    },
+    {
+      "date": "2026-10-10",
+      "report_id": "330e9d68-1cee-4e9b-aaf5-1cf00e77331e",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "5abafca1fc959979d46fb51743638ba34507fa6373aa34361b1ad6dae53480e2",
+      "source_issue_sha256": "414dec33f9f1c63f798eb20e3a74d183a1e826fd0528764dd3e6752fba0acbc9",
+      "encrypted_sha256": "72723d854f0527be097b0c2b2cdad40ab879ed81349b4ee127a07852edd42b8c",
+      "bytes": 81357,
+      "nonce": "aHEFDMEFakpzrYIQ",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 49 标题与证据包不一致，已按证据包归一: Anthropic 的智能体试图在美国国务院网站上尝试填写签证表格 -> Anthropic 的智能体试图在美国国务院网站上填写签证表格",
+        "Mistral: 序号 27 标题与证据包不一致，已按证据包归一: Vibe Coding 写的 Halo、The Simpsons: Hit And Run、GTA 浏览器移植版效果不错 -> 用 Vibe Coding 写的 Halo、The Simpsons: Hit And Run、GTA 浏览器移植版效果不错"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-10.json"
+    },
+    {
+      "date": "2026-10-11",
+      "report_id": "6f46ba2e-26f2-4f94-853f-d61e269e089f",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "417f7de5e38dd200e9dcf9c50b2f52aa4ca46c244f5360b1f8bca75dd2ba9af9",
+      "source_issue_sha256": "9e6c076d3bd83c91ee0f76612e6c4082600fcca3309a598bc2301e2239390d26",
+      "encrypted_sha256": "42d860f0c638c4843c7e7c22801d6f892b2607da36781ca65a537aead1c09121",
+      "bytes": 75809,
+      "nonce": "JfoLCt8c8WWvg0li",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 23 标题与证据包不一致，已按证据包归一: BetterWispr – Mac 上免费开源的语音听写工具 -> Show HN: BetterWispr – Mac 上免费开源的语音听写工具"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-11.json"
+    },
+    {
+      "date": "2026-10-12",
+      "report_id": "86ab223d-20ce-4242-91b9-b3496e586508",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "adc0338d83491ed618b00c058c76d7fee668839362185b538791ce9c35b6bbf6",
+      "source_issue_sha256": "de688f8f1e91c8815b15a000c91e0f2629ce32d823e67e7b9b47031e65ca75af",
+      "encrypted_sha256": "e51f935c26a7565b006219fd2a9fb0ee293c01a4767377746939915a67d67020",
+      "bytes": 74945,
+      "nonce": "L5/4Knp/DRIHl5FM",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 28 标题与证据包不一致，已按证据包归一: 黑客调高法国超市冷柜温度，引发火灾与食品损失 -> 黑客调高法国超市冷柜温度，引发火灾和食品损失",
+        "Muse: 序号 49 标题与证据包不一致，已按证据包归一: 受“网络攻击事件”影响，荷兰 Albert Heijn 恐将货架空空如也 -> 受\"网络攻击事件\"影响，荷兰 Albert Heijn 恐将货架空空如也",
+        "DeepSeek: 序号 49 标题与证据包不一致，已按证据包归一: 受“网络攻击事件”影响，荷兰 Albert Heijn 恐将货架空空如也 -> 受\"网络攻击事件\"影响，荷兰 Albert Heijn 恐将货架空空如也"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-12.json"
+    },
+    {
+      "date": "2026-10-13",
+      "report_id": "e02ee238-a690-4d73-8dc5-89febca35393",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "26ecf941f4147b9d693233b788cb03338dd6de9688d5d2d256ffa673b143ccbc",
+      "source_issue_sha256": "a0b5643ae6d8af990aa6861421eaf5ba70f719e3659f7593ca52fdd87f5808a2",
+      "encrypted_sha256": "c0da359d7c0bd98ae22f8b58f3a06d483a3c9d0f7720c5ac25624f82878af1ab",
+      "bytes": 70081,
+      "nonce": "b86pX1mKc83dch+N",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 33 标题与证据包不一致，已按证据包归一: 开发者发文分享如何让游戏成为 AI 代理能读懂的 harness -> 如何为游戏开发构建 AI 工具框架",
+        "GLM: 序号 1 标题与证据包不一致，已按证据包归一: HN `50073879` Gemini 4 Argon -> Gemini 4 Argon"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-13.json"
+    },
+    {
+      "date": "2026-10-14",
+      "report_id": "f1301d29-77f9-4acc-85cd-eae72ac0f738",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "90b78a12297b1a0e7bc5b3235e9d5da7050e1e4e45d84808eefb995f65f872ff",
+      "source_issue_sha256": "9bba9beeb4d7f0dd6c7e14f32886dcf7de7c8f9eead83007a83e5cb32f3bc383",
+      "encrypted_sha256": "8e2ee8f5c658647a282cf16a33b1a7610aba9ff725833e8e5126ba26a9cfa9ec",
+      "bytes": 78961,
+      "nonce": "Kd7PlZsdnvYv4GEd",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-14.json"
+    },
+    {
+      "date": "2026-10-15",
+      "report_id": "049c8bd4-cbaf-4ead-a7cc-9330bfbcc356",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "bf5a6b60d52304948a26c8e4f5804a037143e9cdeac88c1ff227c418828cf09b",
+      "source_issue_sha256": "1a3c491656ce7e898a1a28677a70ba3cebf77e4f7a71500f79d18510b972f970",
+      "encrypted_sha256": "7fa22331a36c6201bd9c062373d19a083dd12864e125856fc28b3af57dcf9e1b",
+      "bytes": 85117,
+      "nonce": "CjiPhlzukHdQKATO",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 12 标题与证据包不一致，已按证据包归一: 我们知道数学家为何而泣 -> 我知道数学家为何而泣",
+        "Mistral: 序号 26 标题与证据包不一致，已按证据包归一: 西蒙斯基金会启动 1500 万美元计划，帮助数学家应对 AI 时代 -> Simons 基金会启动 1500 万美元计划，帮助数学家应对 AI 时代",
+        "GLM: 序号 1 标题与证据包不一致，已按证据包归一: HN `50107379` Muse Spark 开放 -> Muse Spark 开放",
+        "GLM: 序号 13 标题与证据包不一致，已按证据包归一: HN `50106747` Ultramarine 1 Flash -> Ultramarine 1 Flash",
+        "GLM: 序号 49 标题与证据包不一致，已按证据包归一: HN `50105900` 市场抛售、利率上升考验 AI 数据中心交易热潮 -> 市场抛售、利率上升考验 AI 数据中心交易热潮",
+        "GLM: 序号 24 标题与证据包不一致，已按证据包归一: HN `50105344` 我给自家狗设计了一款护鼻罩，然后免费分享了出去。如今已有 500 只狗戴上了它 -> 我给自家狗设计了一款护鼻罩，然后免费分享了出去。如今已有 500 只狗戴上了它",
+        "GLM: 序号 4 标题与证据包不一致，已按证据包归一: HN `50109715` 我自托管的服务 -> 我自托管的服务",
+        "GLM: 序号 11 标题与证据包不一致，已按证据包归一: HN `50109375` Withings 新用户须每年支付 99 美元才能同步 Apple Health -> Withings 新用户须每年支付 99 美元才能同步 Apple Health",
+        "GLM: 序号 5 标题与证据包不一致，已按证据包归一: HN `50106023` Jev 遇上电车难题 -> Jev 遇上电车难题",
+        "GLM: 序号 42 标题与证据包不一致，已按证据包归一: HN `50104310` HTTP 头中的提示注入：2.17 亿个 Web 响应揭示了什么 -> HTTP 头中的提示注入：2.17 亿个 Web 响应揭示了什么",
+        "GLM: 序号 26 标题与证据包不一致，已按证据包归一: HN `50104654` Simons 基金会启动 1500 万美元计划，帮助数学家应对 AI 时代 -> Simons 基金会启动 1500 万美元计划，帮助数学家应对 AI 时代"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-15.json"
+    },
+    {
+      "date": "2026-10-16",
+      "report_id": "cbc07713-89a4-4de3-b6ff-c3cef95ccca3",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "adb75a6f357e9cc9d3c7a72df0a5a8a07338412df4aa75daccc3b4b3687a8afd",
+      "source_issue_sha256": "76c9ada05ef26c83b119ff85e00884b36b56769638ebb1d6eed220d09a0982c1",
+      "encrypted_sha256": "7a93e7e963785edc22cee8de8db1acab14bb44d4934a88b6777547aa0da8526b",
+      "bytes": 79749,
+      "nonce": "O/yZ1tKMWWEx7xC4",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-16.json"
+    },
+    {
+      "date": "2026-10-17",
+      "report_id": "a1baf042-cb79-4e34-9e4b-a546da22a42c",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "96b4a0a1445a6843d9c06fc290b28c7851ceca713529543bc8e2ac6e83a3926a",
+      "source_issue_sha256": "a7fb20b35c07d54dde88fb65b027e9b6f7fd7be7975498fd3e567f5d1fa79d0a",
+      "encrypted_sha256": "d95b9a36d3a7d93f19f48478ff241caeae63e516c81ff4605c8181a2dc4734eb",
+      "bytes": 73605,
+      "nonce": "lY0jNX5no2v5dwZM",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-17.json"
+    },
+    {
+      "date": "2026-10-18",
+      "report_id": "064087d1-f0c6-4a4c-b73f-50d3e8a400c7",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "ae88cb74881f64b0a85e8af79b5bb0d5ff55eda24ddec6576ef9ef3fe9dbe3be",
+      "source_issue_sha256": "35727929cb035f7ade58044edf1b94c43379470ca0999e05e8e81eb63232991a",
+      "encrypted_sha256": "96bf5d5bafdbf9a6876dc7ab0fc00e9174de2f8c4e681d55c841283414c0bec7",
+      "bytes": 81793,
+      "nonce": "KTdGKzjkYm8DU66a",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM: 序号 17 标题与证据包不一致，已按证据包归一: Show HN: Sphinx – 一个在发布前就 AI 写的代码向你提问的 hook -> 法律专家警告：Meta 的新条款仍授予广泛的数据抓取权限"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-18.json"
+    },
+    {
+      "date": "2026-10-19",
+      "report_id": "a9d6c62b-32af-4593-95e4-783d0ffc53f3",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "13ee2884c05e72f0a32cac2e84ea585b2f834840955b4daa25bd1a3f71832e8e",
+      "source_issue_sha256": "63a9eb8c063755f2d5bf2029cca3fa5d0432a8d77c09cb58596fb38cac17ea8e",
+      "encrypted_sha256": "9d53fe8098e001a5867e5da76ad6dd6518dbe368a605d96b5e634d2874da4854",
+      "bytes": 78729,
+      "nonce": "G3WQoBWozTOU5zdn",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-19.json"
+    },
+    {
+      "date": "2026-10-20",
+      "report_id": "8e8f7c2b-7374-4f32-87d8-83d9e6a67ff6",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "25694251f8929a8eece07e019a839181119ddb13876d745f3da5a394906bedfd",
+      "source_issue_sha256": "a3c2d8821ea1916aae49065724658f649bc21bc0c2645005b608dcffbc80cb5a",
+      "encrypted_sha256": "a6f3c731227e8b5f727051d70c525a301461c0d9a80952e03fe1a0045ceab736",
+      "bytes": 67901,
+      "nonce": "sZyCKqP4VQX48/u8",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 46 标题与证据包不一致，已按证据包归一: Anthropic 用 Claude 设计蝎毒结合蛋白，211 个设计中 17 个达标 -> Claude 设计出针对蝎子神经毒素的蛋白质结合剂"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-20.json"
+    },
+    {
+      "date": "2026-10-21",
+      "report_id": "a3d0fd00-b6ea-4608-8433-a644a863bf18",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "880ffc64823a93dc7f25c82cc3f350eff1a999c9dd432880c90558c45e1582a6",
+      "source_issue_sha256": "bc9e3de985a12391232f62ac10ee1c5f519af21a3e6162d2ec137989f35b23d1",
+      "encrypted_sha256": "cefe34c9412d7a44bdacd22646aafecce7391b99e9aba96f92d97392e0d92122",
+      "bytes": 101597,
+      "nonce": "VAyqB3QGMCFJA3z3",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 47 标题与证据包不一致，已按证据包归一: AWS 公告 PHP Web 运行时（CVE-2026-109618 和 CVE-2026-109619） -> PHP Web 运行时（CVE-2026-109618 和 CVE-2026-109619）",
+        "Mistral: 序号 10 标题与证据包不一致，已按证据包归一: Railway 称客户加密环境变量疑遭未授权访问，部分已解密 -> 安全披露"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-21.json"
+    },
+    {
+      "date": "2026-10-22",
+      "report_id": "cdb8253c-5a83-45d1-be8e-91caffb778cf",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "86fb3b51fc83520b356d354f8d61c103a604c78961f54db05001902b37045e6c",
+      "source_issue_sha256": "b0442372fd3d5f617db2be42141dd07a7a57dbdaa0754b0639d6aaf05aae8a79",
+      "encrypted_sha256": "f36eb807d68a111f18ab2cb07a9b2c8dd50ab080dbb7ca6b17f089bffd5899ea",
+      "bytes": 84985,
+      "nonce": "NPZZX/GLByMNhsrg",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 8 标题与证据包不一致，已按证据包归一: 每个 AI 模型对人类的看法都持同一种“有争议”的观点 -> 每个 AI 模型对人类的看法都持同一种\"有争议\"的观点"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-22.json"
+    },
+    {
+      "date": "2026-10-23",
+      "report_id": "ddb88315-c21f-48ca-94ae-c998724ba82b",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "f90dad82914dac13d66b0badb740f80f4f707bfaf56bcfd05ddfb1d37def7994",
+      "source_issue_sha256": "c52c67eb041ed44e2d2dc873fa54bdddca491cd6b72ac26dc5e5c0ddbc95a43a",
+      "encrypted_sha256": "fe9328426cf9ef08e2596e9b90ac8429629b8795cd6c02bf9acfe0c82c3af8d2",
+      "bytes": 77957,
+      "nonce": "fcYUWS4dntG76o0P",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Muse: 序号 15 标题与证据包不一致，已按证据包归一: eMudhra 无视 Mozilla Root 调查的最后期限 -> eMudhra 无视 Mozilla Root 调查的最后期限；将原因归咎于社交媒体",
+        "Muse: 无法解析 HN 依据片段: 将原因归咎于社交媒体",
+        "GLM: 序号 15 标题与证据包不一致，已按证据包归一: eMudhra 无视 Mozilla Root 调查的最后期限 -> eMudhra 无视 Mozilla Root 调查的最后期限；将原因归咎于社交媒体",
+        "GLM: 无法解析 HN 依据片段: 将原因归咎于社交媒体",
+        "GLM: 序号 44 标题与证据包不一致，已按证据包归一: 产品的中位“寿命”已从约 4 年降至约 1.5 年 -> 产品的中位\"寿命\"已从约 4 年降至约 1.5 年"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-23.json"
+    },
+    {
+      "date": "2026-10-24",
+      "report_id": "89cd072b-578c-4909-b07e-411a971fd613",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "397fc753cb4d9c598d007f111ad6ff57e350f6a5343e2b656309ba3cb0a4f736",
+      "source_issue_sha256": "ba6ba51db6d65ecadd8435a12ca37f85af369c32706e98cce67f4ed9012a6757",
+      "encrypted_sha256": "d1dfc111813cade5f82609cd562b9284b47fe735599c82a7b4e28795dc1ddf5d",
+      "bytes": 77381,
+      "nonce": "HTvoAXsy9qe7tsLZ",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 31 标题与证据包不一致，已按证据包归一: PHP 基金会“资金不足”，仅有一名全职员工 -> PHP 基金会“资金不足”，仅有一名全职员工，主任称"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-24.json"
+    },
+    {
+      "date": "2026-10-25",
+      "report_id": "46988157-ab2c-4ace-86a2-6bc12471ff1f",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "ad375f5e007b968f3bbe0fc5abcd34407673a43b77198253d31c3e12f9a15f16",
+      "source_issue_sha256": "f9db524ff2947488d3b0d55c78297441cb2071718e97558910e9594c35dc6189",
+      "encrypted_sha256": "d5b62947599e58d18c05dbdfe62472b132435c0a45d551487276f20da945e279",
+      "bytes": 76025,
+      "nonce": "yLMj6eWjMpKBPYfc",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-25.json"
+    },
+    {
+      "date": "2026-10-26",
+      "report_id": "e688b183-efa0-4538-989a-812e675e47cf",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "e7415a2fdd4310c755e11769a24e7ce7dd572365f8759ab3182617d7aa6c604e",
+      "source_issue_sha256": "6a8078723f76f48945dbaad2706e0a24870040ed4e2f0a4bd8adfcb2fd98ec71",
+      "encrypted_sha256": "fa1ca4d40ca307e948df97a3cda677e2fd35904ed70e888b2ff0233793a346a8",
+      "bytes": 78293,
+      "nonce": "KVoV9gd51/ASSbOf",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM: 序号 39 标题与证据包不一致，已按证据包归一: Show HN: Hob – Claude Cowork 和 ChatGPT 的开源本地设备端替代品 -> Show HN: Hob - Claude Cowork 和 ChatGPT 的开源本地设备端替代品"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-26.json"
+    },
+    {
+      "date": "2026-10-27",
+      "report_id": "cb3fe84a-e785-46cd-a507-8c245d95fd45",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "4a9a7b85ecd624c2e11dee66745039c71daa574f1f13734fcbbfb1825773d39c",
+      "source_issue_sha256": "b0a395b67d3c5d59dec0fd201c6358b6ced0859137eb37499ca2cd937f3ad1ab",
+      "encrypted_sha256": "d6cccf548aacf82dbd46ded131cb8929a04871192c8d98f2ecef1c897f0f7094",
+      "bytes": 74661,
+      "nonce": "IBXJgg+iZNKCDnkn",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM/research_leader: 缺少字段 ['small_experiment']"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-27.json"
+    },
+    {
+      "date": "2026-10-28",
+      "report_id": "5096be9b-f41d-48f1-a1f9-c6120d548bd8",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "bbb2b0d522a4176c23d991162e2497a9958a2c91019ccefba57dff17b439819f",
+      "source_issue_sha256": "8867e7ea726bb66e46f9ae1c2bc907f47f4ac76c7c113bcbf0a89c8e13bb4b82",
+      "encrypted_sha256": "8485a2c4800fb343a5607c71ef7d0585dc8057b001f1f8c2cc53509593769d48",
+      "bytes": 79469,
+      "nonce": "WR/6HjUcWmJUPDHQ",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 17 标题与证据包不一致，已按证据包归一: DAYJOB：税务——在 50 项专业税务任务上评测 AI 智能体 -> Dayjob：税务——在 50 项专业税务任务上评测 AI 智能体",
+        "Mistral: 序号 20 标题与证据包不一致，已按证据包归一: C 语言终端星图程序 astroterm 可在命令行实时查看天象 -> Astroterm：装进你终端的天文馆",
+        "Qwen: 序号 17 标题与证据包不一致，已按证据包归一: DAYJOB：税务——在 50 项专业税务任务上评测 AI 智能体 -> Dayjob：税务——在 50 项专业税务任务上评测 AI 智能体"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-28.json"
+    },
+    {
+      "date": "2026-10-29",
+      "report_id": "bd518f19-c49c-4d89-a01d-fff7015d8e28",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "64362d359c51e1f34a52805bd5f86c8f285875454103063830adf7410edf72c0",
+      "source_issue_sha256": "e0c2ade28b2ad2656415799fc8a4510ba9f6dba2651a4cfc7ec981587d435221",
+      "encrypted_sha256": "b2fd5e3d762fa0d7d3c177374100d112bfd37a277e68c57a5f6c63a65d2a01a7",
+      "bytes": 84077,
+      "nonce": "mg9JDXknIJKy1tbh",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 38 标题与证据包不一致，已按证据包归一: 开发者把整数神经网络编译成 DOOM 地图，MNIST 跑出 97.2% 准确率 -> Show HN: 我把 DOOM 变成了 Transformer",
+        "Qwen: 序号 13 标题与证据包不一致，已按证据包归一: Gemini 4 Carbon 登顶 Artificial Analysis Intelligence Index v5，编程智能体榜仍居第二 -> Gemini 4 Carbon 登顶 Artificial Analysis Intelligence Index v5",
+        "GLM: 序号 25 标题与证据包不一致，已按证据包归一: 宣言、恐惧与“失败者思维”：直击 Proton 的 AI 反思 -> 宣言、恐惧与\"失败者思维\"：直击 Proton 的 AI 反思",
+        "GLM: 序号 21 标题与证据包不一致，已按证据包归一: Claude Duet 是第一款让人觉得真正有用的个人助理类框架 -> Show HN: 把摄像头对准一处风景，了解它的地质构造"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-29.json"
+    },
+    {
+      "date": "2026-10-30",
+      "report_id": "aecc5a3d-8378-4ea9-8b2e-5f2e84095979",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "91f28eca33153426be10559753c47cafb55f1432b5b127bd96fe2602f57f390a",
+      "source_issue_sha256": "e8e78e8723bd720bf1af3606d581d6649300c16b88a16f27684b2dfd908fd368",
+      "encrypted_sha256": "76148f5b570386251d0d13a8ebc44fbb6c53c76b44058e71decd0f0aeae29354",
+      "bytes": 89629,
+      "nonce": "EeaoNIG/rJzFeUSE",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM: 序号 42 标题与证据包不一致，已按证据包归一: Polymarket 因供应商遭入侵暂停交易 1 小时 -> Polymarket 因供应商遭入侵暂停交易 1 小时；受影响用户将获得「全额赔偿」",
+        "GLM: 无法解析 HN 依据片段: 受影响用户将获得「全额赔偿」"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-30.json"
+    },
+    {
+      "date": "2026-10-31",
+      "report_id": "a1095c3b-0a6b-4c38-9796-eda6f5c99e0c",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "981ba813eff0a6ce64a8e1fc8da76fe2e883a3e320a26b580063c44f10588a1d",
+      "source_issue_sha256": "ca32b0b05a41d07de114fb45972e63794d861644df9b0e790d4afdcda3aa1a32",
+      "encrypted_sha256": "8280ff19284958ce97084afd4030376a18fccd85d5cf112fbb2354537bb4373e",
+      "bytes": 75633,
+      "nonce": "PrVrhpy1s1hmABMW",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM: 序号 31 标题与证据包不一致，已按证据包归一: Show HN: 一个活在引导扇区里的语言模型 -> Show HN: 我把以前的 canvas 3D 库重写成了一个轻量的 WebGL 2 库 – phoria2",
+        "GLM: 序号 30 标题与证据包不一致，已按证据包归一: Show HN: 我把以前的 canvas 3D 库重写成了一个轻量的 WebGL 2 库 – phoria2 -> Show HN: 一个活在引导扇区里的语言模型"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-31.json"
+    },
+    {
+      "date": "2026-11-01",
+      "report_id": "b6626f28-2357-4e80-8216-3fe368958a0d",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "227d901edd1086c5faf4aa4e195274114bb5d98877591808984d1ad5973af4ad",
+      "source_issue_sha256": "531e6338e532c1a77e1ffdd5368f07cd55ece49adcf934665022d6a325b21cf8",
+      "encrypted_sha256": "d808319f998ca54b9fe91d983a6204b2ca8f2cad91e9992a4a453adf91a04994",
+      "bytes": 81089,
+      "nonce": "DJox0glSs5ldvGDS",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Qwen/enterprise_responsible: 缺少字段 ['day_30', 'day_90']"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-01.json"
+    },
+    {
+      "date": "2026-11-02",
+      "report_id": "2bf595c4-0256-4f26-b7fd-d2b0a2aaaad4",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "ba91779730c35028efd19e4c0dd1889fa4488f1a4e8f22a9cd399e5b258a855c",
+      "source_issue_sha256": "6057fc8891f82825d7124f85e65f1301683a89b674046059ef9f904004c5694d",
+      "encrypted_sha256": "a5c168168439d3412ed49b12c4a3964db05799e5ac1b032188c6fc4cb114869d",
+      "bytes": 80105,
+      "nonce": "yGWTWF2rVOSuIZMf",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 38 标题与证据包不一致，已按证据包归一: Show HN: Momentic (YC W24)——通过实际使用你的应用来发现 bug 的智能体 -> Launch HN: Momentic (YC W24)——通过实际使用你的应用来发现 bug 的智能体",
+        "GLM: 序号 39 标题与证据包不一致，已按证据包归一: Launch HN: Momentic (YC W24)——通过实际使用你的应用来发现 bug 的智能体 -> Trigger.dev 客户环境变量泄露"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-02.json"
+    },
+    {
+      "date": "2026-11-03",
+      "report_id": "77c02be0-6b3b-4da2-a408-941ac4c1ca9e",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "5f151832dc422f5298a5dae4553738eecfe1d31bfb7331394b296d1c85ca3786",
+      "source_issue_sha256": "3c2e14d5222528632e4f8f0a9bae835792ced2d4d8b25dd2b0d775f2924813e5",
+      "encrypted_sha256": "e879c53e8c0ece181acfcdc98be17d784151f4ef521b65e1c814f8dbc878e299",
+      "bytes": 72101,
+      "nonce": "cViI9YfyTrD6EU0W",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM: 序号 2 标题与证据包不一致，已按证据包归一: 『Astra 可以读写权重来提升 Qwen』这篇帖子有误导性 -> “『Astra 可以读写权重来提升 Qwen』这篇帖子有误导性”"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-03.json"
+    },
+    {
+      "date": "2026-11-04",
+      "report_id": "b0a81e25-604f-4178-bfff-32237801582c",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "94dd01d68dd56e5540a926101ef0c8e22f6efc96c9b7c7ee1294b4cfe784c8f6",
+      "source_issue_sha256": "4dc13d84b026e08c187fee51ecb1dd5791e1d254e88f6ef5ffa91d2dc9d46d1c",
+      "encrypted_sha256": "0a958d639b6ea2ab83e5e951629c966a00ca474163ab36cdc6ed3d226a8ee7b5",
+      "bytes": 70873,
+      "nonce": "lLLl2PXn2oI3dSlh",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM: 序号 11 标题与证据包不一致，已按证据包归一: 通往 root 的路径少了一千条 -> Jelly Sheet"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-04.json"
+    },
+    {
+      "date": "2026-11-05",
+      "report_id": "3d2436fa-e608-4240-96fd-46bc929347ee",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "6588af6b808d2d383a0f218fa88836e97eb7d21832c5afa6636453435c58845e",
+      "source_issue_sha256": "68c12744b3bca9f4f495a1fefd0d07ded30a560ee3db7447456ef98b5b4f26ec",
+      "encrypted_sha256": "d8e70ec9b8ef94889e05875ee5473013d37716c65f3a4ac79ce423466fb5ef75",
+      "bytes": 76141,
+      "nonce": "wPONONJKlo65SRrq",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM: 序号 18 标题与证据包不一致，已按证据包归一: Awesome 仓库不再 awesome 了 -> 我删掉了所有的 SSH 密钥"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-05.json"
+    },
+    {
+      "date": "2026-11-06",
+      "report_id": "a56bb6e4-b7d4-4da6-9427-f24ac36a1e1d",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "f5e95fc15f02722cf4fc6ee8954a91ec213665295d5048e9571743b18f36e964",
+      "source_issue_sha256": "113f4aa6519119ed0b5c4cddc13ccd297125c4927706e82c77b47bfc5aeb15c2",
+      "encrypted_sha256": "891dc73fcf4bfaf67be22f36b5fa19ab4aa417a393a1fc59a8c8061e009997f2",
+      "bytes": 78033,
+      "nonce": "zeVziVhJ+SdetaUV",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 39 标题与证据包不一致，已按证据包归一: Hugging Face CEO 称他的 P(Doom)（人类毁灭概率）“接近于零” -> Hugging Face CEO 称他的 P(Doom)（人类毁灭概率）\"接近于零\"",
+        "GLM: 序号 14 标题与证据包不一致，已按证据包归一: OpenAI 在 Linux 内核中发现 948 个本地提权漏洞 -> MoofTCP —— 68k Mac 上 MacTCP 的现代替代品",
+        "GLM: 序号 14 标题与证据包不一致，已按证据包归一: OpenAI 在 Linux 内核中发现 948 个本地提权漏洞 -> MoofTCP —— 68k Mac 上 MacTCP 的现代替代品"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-06.json"
+    },
+    {
+      "date": "2026-11-07",
+      "report_id": "468076c7-da74-49ea-912e-05896426b43b",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "05860c80123c504ec61653f0f49fc26b22e0c46a10eaf745b75c353ac41b7d88",
+      "source_issue_sha256": "719171055921ff60ecabbafa022f1bf690de89444d349a31c218e2b54b0d4f82",
+      "encrypted_sha256": "c232e9a8460acb1c5d0f161e8c677bb0295f8f2d7c567e537b44081cd92a552a",
+      "bytes": 73225,
+      "nonce": "VlyKB0eJN7RqgLXd",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-07.json"
+    },
+    {
+      "date": "2026-11-08",
+      "report_id": "d4980ccc-afd8-47b3-b357-ff954a17c326",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "6cacb71648b6a30ae4ba50118b53c457ccce978024794cf9c5bd2695d9ace936",
+      "source_issue_sha256": "062db60020e995f5afc30225cfc33669ea56519feb80596afcd2ccbb4ea4771b",
+      "encrypted_sha256": "070ba8d9b742281ab0e1983d781f5a6062f731872191ccbcf31a69cf45618155",
+      "bytes": 71577,
+      "nonce": "CMCZ34FEIgkPW7Hr",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM: 序号 12 标题与证据包不一致，已按证据包归一: 我是如何对抗 AI 带来的“大脑烤糊”的 -> 我是如何对抗 AI 带来的\"大脑烤糊\"的"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-08.json"
+    },
+    {
+      "date": "2026-11-09",
+      "report_id": "fe26c6f6-992c-4b52-8da4-45700a425ee8",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "9c9f78bb8d24c89477c4652243b5d67f5522a799bdb5afbf8bfe506a02dc14d0",
+      "source_issue_sha256": "d011864614392390cc2ee8f71e48f7b5eb4e3ecdf43f0f5fd68e097d45a42047",
+      "encrypted_sha256": "d81d77172bdf97d07cee8cc1c023916c2f4fcae5a0eb8fb34049229a9ef3892a",
+      "bytes": 85305,
+      "nonce": "JbsViV0vruZQG7hU",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 43 标题与证据包不一致，已按证据包归一: MeowDisplay 是 iPhone Mirroring，但方向相反 -> Show HN: MeowDisplay 是 iPhone Mirroring，但方向相反",
+        "Mistral: 序号 46 标题与证据包不一致，已按证据包归一: Someone Was Here – 看看你不在的时候谁用过你的 Mac -> Show HN: Someone Was Here – 看看你不在的时候谁用过你的 Mac"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-09.json"
+    },
+    {
+      "date": "2026-11-10",
+      "report_id": "86efbbe7-4383-4be1-b764-3cb01d8c6ae2",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "97d0f80eddf6b8f1e848b52b0ea3ce518bcc432173f6de15b952bd96bdda9249",
+      "source_issue_sha256": "e7c48b84d01949937bc24232678888b5e640b87f3d2886f332472270e6b62ba9",
+      "encrypted_sha256": "cf0bcda3e7e37213f3e46434e0bad26278a3ffb7103774a75ddd98286584c22f",
+      "bytes": 83201,
+      "nonce": "TjmX9A+B8o9/a1zU",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 6 标题与证据包不一致，已按证据包归一: 前Meta工程师：AI生成代码正让大型SaaS代码库变得脆弱 -> 使用 AI 会产生脆弱的代码库",
+        "GLM: 序号 49 标题与证据包不一致，已按证据包归一: Modelplane 发布开放推理工程指南，教平台工程师自建模型推理 -> 一份开放的推理工程实战指南",
+        "GLM: 序号 5 标题与证据包不一致，已按证据包归一: DeepMind用AI智能体形式化验证Signal加密代码 -> AlphaProof 代码",
+        "GLM: 序号 13 标题与证据包不一致，已按证据包归一: VulnCheck统计Anthropic漏洞项目七个月仅442个CVE -> 追踪 Anthropic 发现的漏洞"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-10.json"
+    },
+    {
+      "date": "2026-11-11",
+      "report_id": "e3ea4495-1152-44cc-b5f5-ae1a5da21777",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "48d82231af29aaa268d41570c09adbb04bc46758c5759363e80642e36d10f62e",
+      "source_issue_sha256": "36a75e9738185d904c9b70fba8e670d13dd7a79081fabb0ef9230a4e92d2e2fb",
+      "encrypted_sha256": "f75a31adf47b5d4e32b98b6568c500ddc6a83dfddf00f6b652eaa0df254d9ec1",
+      "bytes": 69973,
+      "nonce": "6OIYGIC+Y2A0sbMF",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-11.json"
+    },
+    {
+      "date": "2026-11-12",
+      "report_id": "324881a8-a0d9-4602-b240-a5d5ca33bcbb",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "792d56ca9b445f54bd90ac895d200cfbc6f764d95679e951c66c7bcbd4d51b2b",
+      "source_issue_sha256": "33a3b65ad9c325fea6f11f26bf7f89bc6ee0d12726a19d9fa005dba400fbd853",
+      "encrypted_sha256": "9aff55a667b06ca292a3b39e9069668559be3854b8bc7967d5f5c3835bab8502",
+      "bytes": 78977,
+      "nonce": "wVNqUqdeX11xxCwJ",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM: 序号 36 标题与证据包不一致，已按证据包归一: 凭感觉写码，维护不了 -> Show HN: AgentRun —— 开源、自我改进的托管智能体",
+        "GLM: 序号 40 标题与证据包不一致，已按证据包归一: 曾经糟糕、如今不再糟糕的想法 -> PostgreSQL 18.7、17.12、16.16、15.20、14.25 及 19 RC 2 发布",
+        "GLM: 序号 31 标题与证据包不一致，已按证据包归一: Libreagi – 拯救开源模型 -> “灰石法”：变得极其无聊的改命力量（2021）"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-12.json"
+    },
+    {
+      "date": "2026-11-13",
+      "report_id": "b578ba33-2cb7-4fb6-9ab5-c20ce842cb20",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "a29605dd4d76364c1bac82b5c54cafe0e32d7b59ece2265ba2fa86d8a0ac1a82",
+      "source_issue_sha256": "e8970d34ef94657881de1601a045dd5c182323212f8a0b816c90ae70f7856e8d",
+      "encrypted_sha256": "1fdb21d1c6dc64d425d6e84e5e596df7eaef0176633b3613846414cb288f4b5a",
+      "bytes": 84797,
+      "nonce": "9EvlQAZQ0Ix5j+Zo",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-13.json"
+    },
+    {
+      "date": "2026-11-14",
+      "report_id": "20b81e1c-83a0-44d7-91cb-62cc131e5144",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "6df75df1ba7ed7e32fd09673f78ac58495a8888e799f800cf4505236830a0b37",
+      "source_issue_sha256": "a9b87405416987491a0dcc5b96467191120a82fb70a9ec6472ddc8d10aeb3ff1",
+      "encrypted_sha256": "b25340d875b0142e1b63428d99fda42975242727a650242776b86694f85c9df6",
+      "bytes": 86305,
+      "nonce": "8vZ037B7LaKLvxsP",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-14.json"
+    },
+    {
+      "date": "2026-11-15",
+      "report_id": "389d2dfb-db70-4fe6-860a-6884b1a056ce",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "7c500ae5ce42300468dd251673a766beb23bdb27fe11ee8c79ed37a46a2f8cda",
+      "source_issue_sha256": "e9e2cf0dc0e1ce5dd7d26e9fb074d06a1d5a1ac8a32b1f412a3576462c58718a",
+      "encrypted_sha256": "e40bda27e8ed381163bb843c23b62dcd07ddc6fcae8bdac91e69a4b194c31997",
+      "bytes": 70057,
+      "nonce": "8Re/vJtKbfxV5y2W",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral/enterprise_responsible: 没有有效 HN 引用",
+        "Mistral/individual_developer: 没有有效 HN 引用",
+        "Mistral/research_leader: 没有有效 HN 引用"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-15.json"
+    },
+    {
+      "date": "2026-11-16",
+      "report_id": "325f9022-749a-470a-8b38-4a8153822ef5",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "5ed74816d6942178d00131f2853c4ef4c77f247f1ea2415cd709aba705fb3257",
+      "source_issue_sha256": "4836568598b9a36a0872cf2cb6d90c1a554a968fde6658bc08dc0dd8fb86a097",
+      "encrypted_sha256": "bbd0fbcb829a1541bff7b7964303e6ec8459840e6ee7b1235b8451405e5a4e0d",
+      "bytes": 81689,
+      "nonce": "M/YtFuSL3Pm/6FT/",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM: 序号 9 标题与证据包不一致，已按证据包归一: HN `50524767` Optimizely 遭入侵，在 Zoom、GitLab 网站上投放恶意软件 -> Optimizely 遭入侵，在 Zoom、GitLab 网站上投放恶意软件",
+        "GLM: 序号 30 标题与证据包不一致，已按证据包归一: HN `50523300` CNN、Zoom、Fox News 曾向访客投放窃取加密货币的 Skimmer 脚本 —— OPTIMJACK -> CNN、Zoom、Fox News 曾向访客投放窃取加密货币的 Skimmer 脚本 —— OPTIMJACK",
+        "GLM: 序号 10 标题与证据包不一致，已按证据包归一: HN `50513160` uBlock Origin 中由网站驱动的元素选择器导致的通用 XSS -> uBlock Origin 中由网站驱动的元素选择器导致的通用 XSS",
+        "GLM: 序号 17 标题与证据包不一致，已按证据包归一: HN `50523459` OpenCode 浏览 -> OpenCode 浏览",
+        "GLM: 序号 4 标题与证据包不一致，已按证据包归一: HN `50519231` 车库门垃圾信息 -> 车库门垃圾信息",
+        "GLM: 序号 18 标题与证据包不一致，已按证据包归一: HN `50515058` 解读“某定理因为已在 Lean 中验证通过，所以它是正确的”这一说法 -> 解读“某定理因为已在 Lean 中验证通过，所以它是正确的”这一说法",
+        "GLM: 序号 42 标题与证据包不一致，已按证据包归一: HN `50520270` Aristotle 扩展到 Rust -> Aristotle 扩展到 Rust",
+        "GLM: 序号 35 标题与证据包不一致，已按证据包归一: HN `50523241` 最强的 Sokoban 求解器 -> 最强的 Sokoban 求解器"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-16.json"
+    },
+    {
+      "date": "2026-11-17",
+      "report_id": "61c06f6a-2283-4ccf-a732-e3b189c9b29d",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "a2e1d2c12e6dccb169bf6ffa2450dbd7213e43d0abbba9a71e65b4967d9db345",
+      "source_issue_sha256": "64f19d48c0ee8808e494f31db4dc625b3855dc79166bd9c2128900482f960b59",
+      "encrypted_sha256": "68f244bc1324fd2650ddac9a7b931232cc9519e465bbfa8544ebf6f7c24d3cdb",
+      "bytes": 74097,
+      "nonce": "bRacntaaeUAPyMH2",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-17.json"
+    },
+    {
+      "date": "2026-11-18",
+      "report_id": "ee2f2144-26b7-4a34-b3e9-35c32a766425",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "386aa33928946e30d2739903153ead6a017d82608c945d2d8f2285850c5fdf0c",
+      "source_issue_sha256": "71005b5669ad24e976dd58e1af0ba2d5f338e0cfbf13c150e298e0b76adce126",
+      "encrypted_sha256": "912d101a26c1f6d69cb27da7ca47c07766002f45e4b9f7849292f71a5059b61d",
+      "bytes": 75909,
+      "nonce": "2cO4iZbuRPMxvacz",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-18.json"
+    },
+    {
+      "date": "2026-11-19",
+      "report_id": "2d569401-0250-4015-a8c5-18e72c7b3912",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "6828d0c16ea6127d9a827c52ab2a9d2be021e30e2295a16b9380bbb1f05bcb40",
+      "source_issue_sha256": "0e962c928fbeec709036dff630f42eff5f14da311491daeb6d5c86df7045661f",
+      "encrypted_sha256": "c4808682291c457a9c5fd24e2d6e65152cb40fca228095e1f641242ac79b10b6",
+      "bytes": 85669,
+      "nonce": "oEBzRRHRAlMU+H03",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-19.json"
+    },
+    {
+      "date": "2026-11-20",
+      "report_id": "109d9bf6-3f25-4fda-b361-5f3da8b8a39f",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "c753063074d4622b51d34a5998bc5b4e616187d7d1a6c8c94280bf13eaa63a47",
+      "source_issue_sha256": "1fbb1677c8836705572bb5554bebbd4e238c3cb867d23d17c73250126821be6a",
+      "encrypted_sha256": "bb2cd1366de5354b57846d34eb1ee03cc68a2bc4be081d201eabd3998ac099c1",
+      "bytes": 82425,
+      "nonce": "pl5/627AYEBB0vQX",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-20.json"
+    },
+    {
+      "date": "2026-11-21",
+      "report_id": "daf38c25-7ec2-45c2-b06b-b96e44dcb883",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "5d61e672f6486bccb560145d5c24750719fb24cdf0edca3621d16c05df774cf8",
+      "source_issue_sha256": "ef83229445822dcc9e1cd927b65f10a1c7e6cef9bcf66b8e52ba14ddd3e267dd",
+      "encrypted_sha256": "6c046b3d873c0f7748f38dfb9255c5a64791f17ca7a74d7a358d567f82dcd282",
+      "bytes": 75789,
+      "nonce": "pm1+VPhLptdDDEkW",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-21.json"
+    },
+    {
+      "date": "2026-11-22",
+      "report_id": "e4b73d04-4835-4b75-ad4f-a67629a5ed74",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "a2513bc95cb61944ab5978ab1f47875e09a7e6b79e5dd2c224c85a25c8c160e8",
+      "source_issue_sha256": "23432678bfe369c15a33d932589ed5c5385ef4d2a2660b5c82bf342cc74b64eb",
+      "encrypted_sha256": "5f13c4a54351ef6f38d4164f5d3a6c5974a0b6e87b5d4628a8a5592b80490820",
+      "bytes": 76337,
+      "nonce": "ROg7kJXe5776CbGr",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM: 序号 23 标题与证据包不一致，已按证据包归一: 智能体集群试图解决 P vs. NP 问题 -> 无用知识的有用性 [pdf]（1939）"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-22.json"
+    },
+    {
+      "date": "2026-11-23",
+      "report_id": "9d9bc606-d3c3-4d57-882d-210fdf06c1d4",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "6b44b167380742f05d5013bce5600283bd328088b472bc568e6d2c619764dc5b",
+      "source_issue_sha256": "64012916665515d5aff63ec004eac6cb4ce624cb033e49ac7127cbc57f0f2ebd",
+      "encrypted_sha256": "fae3ef8550d76be1193e67a91ba9a03d9f2552fd7bcccb28321cf2c73ad8b476",
+      "bytes": 80621,
+      "nonce": "nV5RNBiGn4KiyBtm",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 32 标题与证据包不一致，已按证据包归一: Docker发布新品牌，转向为AI智能体提供隔离与治理 -> 新 Docker：为在信任之上运行而生",
+        "Mistral: 序号 12 标题与证据包不一致，已按证据包归一: VP ≠ VNP 在每个域上都成立 -> GPUI 将获得自己的代码仓库"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-23.json"
+    },
+    {
+      "date": "2026-11-24",
+      "report_id": "f36bb750-a8e6-482b-a912-75520872955f",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "8d4910136a23ef40a699ff61d81be3be626fe7f9def97b4ca3a8b292aed952bf",
+      "source_issue_sha256": "cef2dc55d2e28a30780d032b5ad1e1f7e896f19dcf1f719002731b9c4da30950",
+      "encrypted_sha256": "ed87e1a40290f16603cb287aa9494d1e0ff37f6f4b6dcd4b799909eed1627c03",
+      "bytes": 92673,
+      "nonce": "1C8YESK7oBEQFmfJ",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Qwen: 序号 14 标题与证据包不一致，已按证据包归一: 用 LLM 将 Rockbox 移植到一款无文档的 9 美元 Aliexpress “YP3” MP3 播放器 -> 用 LLM 将 Rockbox 移植到一款无文档的 9 美元 Aliexpress \"YP3\" MP3 播放器"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-24.json"
+    },
+    {
+      "date": "2026-11-25",
+      "report_id": "5a385e96-1005-41a8-8d2a-66617df3ec1b",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "cafeba1400e21ad6d0940c014c21c3092ea49d4a67c5a8baa31c44806cd44728",
+      "source_issue_sha256": "5b63994ac2e20623079b7684f07751f71988c0672a105028101efc65e85b80da",
+      "encrypted_sha256": "7e373e3d969409f34d6ac18dee7da845d04c2b9e4c7daf664d379cf36c931eb7",
+      "bytes": 80301,
+      "nonce": "RuYuaqhhg13fY7ur",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 24 标题与证据包不一致，已按证据包归一: Lean 验证 Clojure 核心，发现 17 个未报告 bug -> 我用 Lean 检查了 Clojure 的核心库，发现了未被报告的 bug"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-25.json"
+    },
+    {
+      "date": "2026-11-26",
+      "report_id": "2997fdb0-b4bd-442a-9fb8-bf5397f60055",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "0529a7a2ca9d6ffc8cdcead305dfd5d0afc8b16659a25a7578357a88993bc21d",
+      "source_issue_sha256": "3664c02213d9ce8d94c367b551680c37dc40afe9b55c17c3b5b4f72edacf4bb9",
+      "encrypted_sha256": "555b295f53c5842e8f79e62105622dc5e39ccadb06beede5eb9c485541ebbf6c",
+      "bytes": 78361,
+      "nonce": "zKhK+pycbAzDYOxp",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral/enterprise_responsible: 没有有效 HN 引用",
+        "Mistral/individual_developer: 没有有效 HN 引用",
+        "Mistral/research_leader: 没有有效 HN 引用",
+        "Qwen: 序号 19 标题与证据包不一致，已按证据包归一: minipg：以单个可执行文件形式运行的 PostgreSQL -> Minipg：以单个可执行文件形式运行的 PostgreSQL"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-26.json"
+    },
+    {
+      "date": "2026-11-27",
+      "report_id": "899285d6-3bac-43db-a732-699f856fc251",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "01904b0796647804654baa91a35a6ba0071146d94b14828aa974532633c0aca5",
+      "source_issue_sha256": "f7f78ba4cfd6a589ace37eaff068fcf7a609183d333fe18449da62ef7bb87fb6",
+      "encrypted_sha256": "f90b34908cb99e3b52a4ede31e959f1820d2ec672b3c2a60ea1533f83fded11d",
+      "bytes": 81101,
+      "nonce": "RHCVfE57EMaET13/",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 31 标题与证据包不一致，已按证据包归一: 于是，我用 C3 重写了我的游戏 -> 制作一个像 16 世纪地图集那样的 3D 奇幻地图"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-27.json"
+    },
+    {
+      "date": "2026-11-28",
+      "report_id": "84fcccc4-b4b1-4ed4-a29e-10df5f45eb40",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "f691e525f09e8dce11390dba4bea9fa6413214d0bc21b6414607f2e1d1eef0a3",
+      "source_issue_sha256": "045bbc14929ab02985e73fe27ddedf28c162725bc40c458073e4b385cd57f5cd",
+      "encrypted_sha256": "deed2c21721d9b7f6f9469a5c17f540dc4a055e6a9fb24e142b9fef553f5607c",
+      "bytes": 67733,
+      "nonce": "q6PQgmrHiDv3oQT9",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-28.json"
+    },
+    {
+      "date": "2026-11-29",
+      "report_id": "6f61aa1e-cc1a-4c6f-8f84-475b04932810",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "cec9f0b32b2f3ee8d1d73fc99ef66405174a833b35411501231a7803d22618c2",
+      "source_issue_sha256": "bf816909501636cef92c153379fe3250f5eeb23b254fd9f859a81acef5117b3a",
+      "encrypted_sha256": "fac40ffdb7841c2ff2773a0240f8f3990d48eb695b0db1f1f89517648503451f",
+      "bytes": 86173,
+      "nonce": "gh3G1x+B0gGObR67",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-29.json"
+    },
+    {
+      "date": "2026-11-30",
+      "report_id": "88d0c401-d12e-40fd-8235-103d4ff3b9a1",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "d377d264500b7f171faa75a8f49642e4668e3569ecb0d7b3dd5984258de4e1f0",
+      "source_issue_sha256": "0dd6a873ffad957e3468c0fafe0b234b455fe09210c77a5229fbda597b811fcd",
+      "encrypted_sha256": "fc1f2c1f187fd372008cfee14c3dd3005b3f96b820609a0abfa146f26b88cb0e",
+      "bytes": 83425,
+      "nonce": "yNNTQYtowJphIu3X",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-30.json"
+    },
+    {
+      "date": "2026-12-01",
+      "report_id": "afbd1644-ce88-408e-8b11-e6cd0c83fdfb",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "b3df7aa01d259b2612794a068a8637d9008a220409e43848333d365f5bea1b05",
+      "source_issue_sha256": "15c10fc48e4e1f434bc4daacecc56c1f4980592e5d3817e6e0a317d1ada80b54",
+      "encrypted_sha256": "35e1ebec1fce003f31826444dfbaff3372d3e49f3c913cb7a2b441404fe3c5ff",
+      "bytes": 78157,
+      "nonce": "+iP/SolaRohfH59m",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 6 标题与证据包不一致，已按证据包归一: Astral 发布 Python 类型检查器 ty 1.0，可用于生产 -> Ty 1.0：快速的 Python 类型检查器与语言服务器",
+        "GLM: 序号 29 标题与证据包不一致，已按证据包归一: Michael Levin 的\"Platonic Space Hypothesis\"旨在解释涌现行为 -> Michael Levin 的“Platonic Space Hypothesis”旨在解释涌现行为"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-01.json"
+    },
+    {
+      "date": "2026-12-02",
+      "report_id": "27761453-5e55-425c-a66d-d058589f0a8e",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "c9956dba28b1934b1266ccb8df9bf7a954a8f42b9be7e28634d67ea959ad1419",
+      "source_issue_sha256": "97b350b896364bbc40c1da91ac87609a6e69faf73fcb12bcd2a92cbe4e4f8055",
+      "encrypted_sha256": "e99f11b61beb23e7a137b27d23bc4e93ef7b0b33efa94abdf471db3ee07bb3c5",
+      "bytes": 84969,
+      "nonce": "Ag5Mh4NYjnujKXLy",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-02.json"
+    },
+    {
+      "date": "2026-12-03",
+      "report_id": "eccd9292-eece-4263-9df1-5538a77d0e32",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "328adfdab844fa59346a3b81a4c8e0f355608b1f7b02f7a0b6be2c5354ef55f1",
+      "source_issue_sha256": "823455a6a1ac027dfde17ac26fc8b3668bf617b4d84d71f3094094c4d92f9f53",
+      "encrypted_sha256": "ba0817e5794feeaaa0542d154000e397d5323074fb50d5df0dba2b4d5dc08c7d",
+      "bytes": 93213,
+      "nonce": "canuzi9oViNJOglK",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-03.json"
+    },
+    {
+      "date": "2026-12-04",
+      "report_id": "9a622da5-df3a-426c-afbb-6e37ef4afbff",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "5e2ad6a0d1a4456aa0c93968e5d59587dadf5a5cb84dc884554573da8e318d33",
+      "source_issue_sha256": "bad9094380cea788b79a6783f9eaef35991d32f39751a18623734cb8175dafd6",
+      "encrypted_sha256": "2efab805a1d12c2deecaba8742f231397df55cbd1297ec6fe12b5ff798222f23",
+      "bytes": 85981,
+      "nonce": "zcFx7DSPph8ufIW6",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 7 标题与证据包不一致，已按证据包归一: 用户称GCP AI告警延迟10小时，7.6万美元账单遭催收 -> Google 把我的欠款交给了催收公司：GCP 号称 20 分钟的 AI 告警晚了 10 小时才触发（7.6 万美元账单）",
+        "Qwen/research_leader: 缺少字段 ['collaborators_data']"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-04.json"
+    },
+    {
+      "date": "2026-12-05",
+      "report_id": "96627c55-13ef-418c-bdeb-7c1fd5aa17a5",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "09664b404ee1c2fddb7f5d736f4b650d497a83d9108ebffbcc2c3b27d014590e",
+      "source_issue_sha256": "dcb391b8ee6a35169ecd3cf55294edab2bd7abe967718f4df30d7d3cb7a7bd19",
+      "encrypted_sha256": "05881c67c383025f51f0714c74bcdc2a69a6f9084a670f54b145af2a9838c00b",
+      "bytes": 86221,
+      "nonce": "IwlBG3tjmfDNrNgH",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Muse: 序号 24 标题与证据包不一致，已按证据包归一: DKIM 诞生在一个不巧的时机 -> DKIM 诞生在一个不巧的时机；或者说，庆祝 CVE-2008-0166 二十周年",
+        "Muse: 无法解析 HN 依据片段: 或者说，庆祝 CVE-2008-0166 二十周年",
+        "GLM: 序号 11 标题与证据包不一致，已按证据包归一: Chrome 将配置签名从 P-256 切换为混合后量子方案 MLDSA + P-256 -> 是的，P-256 大概已经不行了"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-05.json"
+    },
+    {
+      "date": "2026-12-06",
+      "report_id": "d718672a-e44e-4f2b-88e5-4947c1834b53",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "d8d51e8c1058652ca559f6e2a9fdade1fe297bbf16e14109556f78d6750b8fa1",
+      "source_issue_sha256": "cf2f7a1c283f0db471b58c9491908076245caed353b6aa1d22d0567df51efd67",
+      "encrypted_sha256": "740f5840dcda6aa9915d27df23c43f61fddcf7cd3973d4bac467495d8533e583",
+      "bytes": 77585,
+      "nonce": "WeFtcEHDXTgcGyyv",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-06.json"
+    },
+    {
+      "date": "2026-12-07",
+      "report_id": "e86332c5-8722-4afc-b2f7-4b10fb42deda",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "f4784dedd5c46ab2e1f6280e382f03f7b5a5429a19fdc02ec11307940f45c4a3",
+      "source_issue_sha256": "84bb15d9e6991dcc8450a821837aa120ee061938dbb6be41c04bb02f3c65400c",
+      "encrypted_sha256": "e40ec7b3a1949fdd876abbd896d0f308b20c63c8d8abaddac1c53ab9138290f5",
+      "bytes": 87885,
+      "nonce": "veH3wjjhQi4HTcML",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 34 标题与证据包不一致，已按证据包归一: 光滑四维庞加莱猜想是错误的 -> 主权智能体：通往不可逆失控之路",
+        "GLM: 序号 13 标题与证据包不一致，已按证据包归一: Ask HN：AI 的“Skill”已经无关紧要了吗？ -> Ask HN：AI 的\"Skill\"已经无关紧要了吗？"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-07.json"
+    },
+    {
+      "date": "2026-12-08",
+      "report_id": "36978cff-3f53-4708-81fd-e135658609c3",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "67f7c7e4e3a0495fa9fa984d1ef05d8f76896efaaa666c391b093f626662999a",
+      "source_issue_sha256": "537a271e957d22aa6953307e5214e879878e66cda7d91dfc24a78e79b2f6db26",
+      "encrypted_sha256": "397dfc311f67af24a1a58924168ff727563ac7c42fea3e4a67fa75415a702070",
+      "bytes": 84505,
+      "nonce": "dEPIE1KTZVuTRrpH",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-08.json"
+    },
+    {
+      "date": "2026-12-09",
+      "report_id": "c38c31d0-e957-484e-b8f2-45e9dcd93c7f",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "d096904ac1e956b4d10eaa1517281273c8503c49b6b24b06d0817af7d43f354c",
+      "source_issue_sha256": "f1339f3091cf0820c0355ffd3eca565ad027688e9e92a447a3d99e9d4fe30653",
+      "encrypted_sha256": "5cc6c0ec36d227bf3f321bdf3b6ae9bcb13d90c9497fe93252191713c703cdba",
+      "bytes": 77273,
+      "nonce": "WZnX+dwM3TR3u9FU",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 12 标题与证据包不一致，已按证据包归一: AISI：开源Kimi K3.1 Pro攻击能力逼近闭源前沿 -> 在我们新的网络靶场上，Kimi K3.1 Pro 的表现与 Claude Mythos 5 相当",
+        "Mistral: 序号 33 标题与证据包不一致，已按证据包归一: Microsoft 修复了1300 个漏洞，并警告 Exchange 存在零日漏洞 -> Microsoft 修补 1300 个漏洞，并警告 Exchange 存在零日漏洞",
+        "Mistral: 序号 40 标题与证据包不一致，已按证据包归一: IPinfo报告称亚马逊微软谷歌IPv4持有量超美军 -> Amazon、Microsoft 和 Google 现在持有的 IPv4 地址比美国军方还多"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-09.json"
+    },
+    {
+      "date": "2026-12-10",
+      "report_id": "e79e63a6-4cd4-4c0e-93a0-9f71dcb0a500",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "b0b90fcd9e47aeeeb887965484a264e84c40e32c5deacd6758a3280e0f28e835",
+      "source_issue_sha256": "fecefa91699d91308a9ad809b56573ab68ce2f84da55f3328235f50a13e2726b",
+      "encrypted_sha256": "fe9981039f30b6d78d5d5b374d3ed535deb5d6276b61eece8c35fbe084915d61",
+      "bytes": 66457,
+      "nonce": "ScjKFtyZ6RNFvGo7",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 6 标题与证据包不一致，已按证据包归一: GitLab在19.2+每页注入隐藏AI指令，现已默认关闭 -> GitLab 向每个实例推送提示词注入"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-10.json"
+    },
+    {
+      "date": "2026-12-11",
+      "report_id": "58c87054-72ef-4ffb-a542-3d3dc99fbd5f",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "1279b4e2b1186731797384739abee670943b2c35dedcd59ed31dc0f50d70c19d",
+      "source_issue_sha256": "1b54fd393d16d39c86d81b3abe5bcd3411cf098460263be9317e8636c67609bd",
+      "encrypted_sha256": "7d8b5128917615a6c734925961602043dc8a8c6c91b8c4c79282c468c825d85e",
+      "bytes": 76909,
+      "nonce": "kMqmZnm6QGLxADWn",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 34 标题与证据包不一致，已按证据包归一: Anthropic 发布两份更新，修正 2026 年 8 月风险报告中的对齐与 AI 研发风险评估 -> 更新我们八月风险报告中的对齐与 AI 研发风险评估",
+        "Qwen: 序号 28 标题与证据包不一致，已按证据包归一: ARTEX：AI 自主渗透测试系统 -> Artex：AI 自主渗透测试系统"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-11.json"
+    },
+    {
+      "date": "2026-12-12",
+      "report_id": "984fee7c-cf56-402c-a229-2f452c25f671",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "840ab3a975c5b95615056c2b66400872a1c2c3183551c125bcc3f0c6cdb5b648",
+      "source_issue_sha256": "6f18c32cad5eb00e77594f1a6fda4fe510b47d74a34152bf1568fc88758cd2a9",
+      "encrypted_sha256": "b61990efca8d4986d545aeb19c758e2f22c95d4e9ae86005aa2045dc455d8ed0",
+      "bytes": 76061,
+      "nonce": "evu+y/Y/b/OWUArQ",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-12.json"
+    },
+    {
+      "date": "2026-12-13",
+      "report_id": "4943ea7c-551f-4bd9-8c23-fb633606cfdb",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "85ee506b5c2fa4b32a3a2dab543ee087355df790d245fe6b454ad97f8fc57f36",
+      "source_issue_sha256": "1065599e3430591744306d94f5400318bdb0191b1e4e60172392ce2d87f7ec72",
+      "encrypted_sha256": "4c3b43d60721c75ce9d9f23fe5c3ebebcb88092525f4868e2ce70d245900f06a",
+      "bytes": 68257,
+      "nonce": "O6OC6RuGtI+XCg3z",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-13.json"
+    },
+    {
+      "date": "2026-12-14",
+      "report_id": "1395c831-db6a-496f-a06e-260b101a2ade",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "1d90514e789d402f2fe4235d91594384e8fb550a54f707bc291812dd223dadbd",
+      "source_issue_sha256": "c31922585e6e53cd879500513c3334977ecc75b1cabffc026d2e4df464a4688f",
+      "encrypted_sha256": "e9f4c687745888f3cd8bacfef456662ea2b4e2c7ded00a13c1235f6e245629fd",
+      "bytes": 75497,
+      "nonce": "5RMHLTk+kBlmPhY2",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 21 标题与证据包不一致，已按证据包归一: NIH 主任称“哈瓦那综合征”研究遭操纵且不道德 -> NIH 主任称“Havana syndrome”研究遭操纵且不道德"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-14.json"
+    },
+    {
+      "date": "2026-12-15",
+      "report_id": "67475a67-678e-4880-bbd4-35de6f7c136c",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "cc17359bf8cc6ec71d441d7e6d96bede69d81fcc1bf019fd66b1dc3171bae1d6",
+      "source_issue_sha256": "5dc46068a9454f8c4a3e77c2675aa805ea1935d3b160093ec1e8fc139ceba375",
+      "encrypted_sha256": "cff20d6cf81b3ab2ca42e0f5c50e417d76f8c30778bb27a576936e253286a50e",
+      "bytes": 89253,
+      "nonce": "nV3spTV9ulgp0b+0",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 28 标题与证据包不一致，已按证据包归一: 巴西的 Nubank 将为 AI 智能体提供 MCP 服务器。 -> 巴西的 Nubank 将为 AI 智能体提供 MCP 服务器",
+        "Mistral: 序号 5 标题与证据包不一致，已按证据包归一: Oxide 的技术评审。 -> Oxide 的技术评审",
+        "Mistral: 序号 39 标题与证据包不一致，已按证据包归一: Beal's Conjecture 已被 OpenAI 解决 [pdf]。 -> Beal's Conjecture 已被 OpenAI 解决 [pdf]"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-15.json"
+    },
+    {
+      "date": "2026-12-16",
+      "report_id": "a314b86d-7433-4298-8360-29f1b906031a",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "4111b959914a141f4b7db438dc7c15cac001bfbb763181dea920a1c6681844ab",
+      "source_issue_sha256": "ed56b1cf32241a1dde81a14a33167c216ff21446772f11fe04758fb31bb28d94",
+      "encrypted_sha256": "daf2940323ba7cd9d154a573910d67f3488f959da2db43708ae600e8ec0f4d59",
+      "bytes": 77121,
+      "nonce": "B/jgawON8qBBzi1j",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-16.json"
+    },
+    {
+      "date": "2026-12-17",
+      "report_id": "862614f9-62ae-4e9e-8375-034deadbf635",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "6af4881096d56f25ee6907e78bd9c47a452c0a9d95d49924ad4cba8088ee4865",
+      "source_issue_sha256": "c5d1eea430937353610d583e66bba641959cf125fab782d98d00d6d3fa5e7908",
+      "encrypted_sha256": "c93c604ea3cd8d6218fc9ef75592052c139e60b2f1ba0403b7c35aeebc059333",
+      "bytes": 85677,
+      "nonce": "84H3pR00lUKM4Gt4",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 29 标题与证据包不一致，已按证据包归一: Pangram误报赏金被领取，发现催眠文本误判 -> Pangram 赏金已领取",
+        "GLM: 序号 29 标题与证据包不一致，已按证据包归一: Pangram 误报赏金被领，发现催眠文本误判 -> Pangram 赏金已领取"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-17.json"
+    },
+    {
+      "date": "2026-12-18",
+      "report_id": "acf7681b-1684-4547-bb6d-1ac6fb13edd9",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "ba6829b8f35e382521d83a77351e885f0555abe9ae86146376c9583603415d40",
+      "source_issue_sha256": "813859dd4dac124b985915af3004624f315147abb4c0cd264de65310af9e4c6f",
+      "encrypted_sha256": "2cdb86501909dd9e31115bc4d948932542351e0d7c59493e68a411fe8de2ed5a",
+      "bytes": 86385,
+      "nonce": "msq1FaZdMspvi8ys",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 21 标题与证据包不一致，已按证据包归一: Muse Glimmer 1.5本地开源发布 -> Muse Glimmer 1.5",
+        "GLM: 序号 23 标题与证据包不一致，已按证据包归一: Mathocalypse 追踪器。 -> Mathocalypse 追踪器"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-18.json"
+    },
+    {
+      "date": "2026-12-19",
+      "report_id": "c092e64b-99f7-44c1-a95e-fbf36f52ed97",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "348c781968f1fe27b74d70b87fd2f60e26963536e6e5d08d853ac8bc963e0f02",
+      "source_issue_sha256": "db4bb660c6e60451e674cf316d6db57cadd0957241147b2a08e63b1b47fd594e",
+      "encrypted_sha256": "7c450fa24d967a7ff7297ad23fac9e486903fc3aafb1432a97584f1d7478cb43",
+      "bytes": 82853,
+      "nonce": "/xRX6ScqF9gQgkSR",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 42 标题与证据包不一致，已按证据包归一: Qwen4-35B-A3B可在12GB GPU上运行，同时保持完整代码质量 -> 在 12 GB GPU 上运行 Qwen4-35B-A3B，同时保持完整代码质量",
+        "Mistral: 序号 53 标题与证据包不一致，已按证据包归一: Muse Glimmer 1.5本地开源发布 -> Muse Glimmer 1.5"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-19.json"
+    },
+    {
+      "date": "2026-12-20",
+      "report_id": "02abaf03-b169-42e3-b284-b48448b749e6",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "40c91da2421b37e244218fd07f4689218b50d54cd7b7294db8e8980f1b9a6fbe",
+      "source_issue_sha256": "aaed683f95a24a9c3d06bec56d1cf457fc8b7252dee8255edbf3f3fd2a6bb033",
+      "encrypted_sha256": "3adbdd84ec8c1680434b0c5b7867daefe9a81d274115dd09eaddc7ab6d884e80",
+      "bytes": 80441,
+      "nonce": "pVdt73kvFfX4A/2X",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 23 标题与证据包不一致，已按证据包归一: OpenAI暂停内部模型EIM1，因智能体团队出现目标漂移 -> 使用内部模型时出现的意外目标漂移",
+        "Qwen: 序号 44 标题与证据包不一致，已按证据包归一: “严格责任”：各州用来约束 AI 的法律标准 -> \"严格责任\"：各州用来约束 AI 的法律标准",
+        "Qwen: 序号 44 标题与证据包不一致，已按证据包归一: “严格责任”：各州用来约束 AI 的法律标准 -> \"严格责任\"：各州用来约束 AI 的法律标准",
+        "Muse: 序号 17 标题与证据包不一致，已按证据包归一: ESP-DECT，用 5 美元的 ESP32-S3 做出 DECT 基站，无需 DECT 芯片 -> Show HN: ESP-DECT，用 5 美元的 ESP32-S3 做出 DECT 基站，无需 DECT 芯片"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-20.json"
+    },
+    {
+      "date": "2026-12-21",
+      "report_id": "926d8743-435b-46ff-8a27-547ec2cc876e",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "f22ea3baed0418412ce93085f27afc78989f29390b1e78e7f731232ed2e50068",
+      "source_issue_sha256": "7d2b2d6fae2cd04bc3fc80f4977aefeb738d0dadac5bdfdd9f669d8934072772",
+      "encrypted_sha256": "65a72c907ddf31d26d7925c8b9f3a995f56e5fc3254381caae4b4e1a37428c49",
+      "bytes": 85209,
+      "nonce": "dQ/be4Kd26y1Rxth",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 22 标题与证据包不一致，已按证据包归一: darktable 5.8 -> Darktable 5.8",
+        "Mistral: 序号 53 标题与证据包不一致，已按证据包归一: OpenAI 在智能体开始追求自身目标后中止 AI 实验 -> 使用内部模型时出现的意外目标漂移",
+        "GLM: 序号 40 标题与证据包不一致，已按证据包归一: OpenAI 在智能体开始追求自身目标后中止 AI 实验 -> Nvidia 和 SpaceXSI 加入 Frontier Model Forum"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-21.json"
+    },
+    {
+      "date": "2026-12-22",
+      "report_id": "10edd384-3d26-4c2e-a4ce-0e640d52f572",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "28242bf9d23c63ed16f8c741fa2107f5fb3f9b3b92df356855174bd1d4984f49",
+      "source_issue_sha256": "679bd5616471d781554d93d101f569b1420e4f0a08733e9788efc4055bbba4ce",
+      "encrypted_sha256": "cdef940127735119b9982e28b5e71ae1908abdc625ce8d3613f1b9428ee440a6",
+      "bytes": 96985,
+      "nonce": "5Y8LvSLyHmaxqI5M",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Qwen: 序号 21 标题与证据包不一致，已按证据包归一: OpenRouter 推出“已验证的 ZDR” -> OpenRouter 推出\"已验证的 ZDR\"",
+        "GLM: 序号 21 标题与证据包不一致，已按证据包归一: OpenRouter 推出“已验证的 ZDR” -> OpenRouter 推出\"已验证的 ZDR\""
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-22.json"
+    },
+    {
+      "date": "2026-12-23",
+      "report_id": "7b6305d5-b475-4988-bfb3-fd5cd2ce0b45",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "9e2e32763f34d9f26ebb062bb77071e4aba791cdc539e9b6b80bc0085ca26a39",
+      "source_issue_sha256": "4bc97ca8763c45d8a6c6d303ec49f3885333cef415838cafe3cd1b5d9668a956",
+      "encrypted_sha256": "7fd27666c72d6a1126c41702c35845922b221914cdc993f2f8288f45f963f900",
+      "bytes": 78973,
+      "nonce": "cDG/KvHS6VQUsk1I",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 31 标题与证据包不一致，已按证据包归一: Mike Caulfield 的 AI 事实核查流程推翻档案馆说法：爱因斯坦哥德尔合影印件被翻转 -> 爱因斯坦和哥德尔，角色互换"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-23.json"
+    },
+    {
+      "date": "2026-12-24",
+      "report_id": "1d51e7ea-faa8-4851-927a-7860a4b51521",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "5849307d034f0307f6da3efa19ef03d42fb4606af235f91c11ba5bafab809544",
+      "source_issue_sha256": "1d3d1ade48e1e72959a64e29c414112200899f77203e2deda46488fb8b7b240a",
+      "encrypted_sha256": "0df866a0119303505bedc844d69e1dfa380172d95234e82a4be70280260f7ec7",
+      "bytes": 87873,
+      "nonce": "p00asgZFPBF4+B/L",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-24.json"
+    },
+    {
+      "date": "2026-12-25",
+      "report_id": "a06784e9-2072-46c1-8b31-7816f4e02bbc",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "b0f7b25543a3a1f9d6b4313d2c5e423825ab7b3dafe2476345201c5840414fa7",
+      "source_issue_sha256": "3e10fcf1fee6137f1353b4eb5d2991e02e70bdd3240f581568ff86012164160d",
+      "encrypted_sha256": "f5b35a18246b22936dd2066ac0c523c59a806e0a11b58cd9ca60906aa40c5c07",
+      "bytes": 86105,
+      "nonce": "P+CzTjeGWAnnt/Ib",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-25.json"
+    },
+    {
+      "date": "2026-12-26",
+      "report_id": "558a0707-bbb6-4bbb-a37b-ac9907cb57d3",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "1e95c4e766a09ac73f1cd477393c1e7a98336f746a9513d2896091f8ecaa4136",
+      "source_issue_sha256": "9c8a1363f32ad4db088392e9a38c673e76ba94904ea6014b0d797bec948a6d8a",
+      "encrypted_sha256": "57f480fbd5a754ab592855bbcace7c3698a0f87bfcf399e48f16328ab08e06b4",
+      "bytes": 99045,
+      "nonce": "4lom81QNRouZa4kU",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 2 标题与证据包不一致，已按证据包归一: 人人都在造东西，却没人用任何东西 -> Tell HN: 人人都在造东西，却没人用任何东西"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-26.json"
+    },
+    {
+      "date": "2026-12-27",
+      "report_id": "68de9cff-59e6-4566-9e3a-e672046af736",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "d5ae7c523ac0b56fc68cb4e5cdb313a031218b9e2c41d0b293cedecc79954ec9",
+      "source_issue_sha256": "b47728d0f997f94b24d06caed898077fb6d92356c16d68880eee978a14b779ec",
+      "encrypted_sha256": "4f2940f9ba1abd54af979eac4bcb2c40d5212522be45f472abaec976171ec4f4",
+      "bytes": 87701,
+      "nonce": "cF8TWWPfrcmTr4Ix",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-27.json"
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-10-01",
+      "report_id": "ce3824f6-6f68-4ef6-8d90-840ed476bec6",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "98b6a2218aa10d82d0ba25998bc358661c3134f81e870cdb21f877447629caf9",
+      "source_issue_sha256": "6e3ad9c7771dd2f33facb2217b6566656314210ec00bb300252975aa0f237cc6",
+      "encrypted_sha256": "8c3274d12dc7dd31724d1d2ce4b7696aea65936588bb5dc63c79497713c3958f",
+      "bytes": 75137,
+      "nonce": "xAsvlP1BvT8VFsh3",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 4 标题与证据包不一致，已按证据包归一: Cloudflare 开源决策模型 Clef，并推出 RL 微调平台 -> Clef：开放权重决策模型，以及全新的强化学习微调平台"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-01.json"
+    },
+    {
+      "date": "2026-10-02",
+      "report_id": "8a56a804-db86-4aef-8a4c-d999b4aac577",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "1fe814b7d4efca17721067f5359d294392fb90cb241f07421f197810102dc36c",
+      "source_issue_sha256": "22af01e97d6dbb79d1963557c0e1fe9d6e543b0f92e77e9f1626e159ea538c49",
+      "encrypted_sha256": "a074a71c612801562001bc8cc6c0e07a325be9cb63322f96fba26ddd3c604fae",
+      "bytes": 146941,
+      "nonce": "BHfNca0FUtKnQMkb",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-02.json"
+    },
+    {
+      "date": "2026-10-03",
+      "report_id": "9b50d8e4-0c2d-4866-88f6-399f51d981af",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "5444d4dc6aba60f021117802712361c8967ff0437694463d6ef9fe79b712a400",
+      "source_issue_sha256": "0edcb9260eedfd4dc61e3939e9825254f3a4e38b2147bc44b3879d6c15eac774",
+      "encrypted_sha256": "40e3608e98a2cc36c5b4dc3b3eeca446801e4bb57a25cf57ddcdabda89036a40",
+      "bytes": 72397,
+      "nonce": "tWwu+RuIZ2uDQPaM",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 19 标题与证据包不一致，已按证据包归一: 明显会致癌的东西 -> 显然会致癌的东西"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-03.json"
+    },
+    {
+      "date": "2026-10-04",
+      "report_id": "ad770ece-22f7-42d7-b413-e2f028a1faae",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "41a2b84a20beed61e0b2766a38817be8a169af19973dbfe8c31bbda6ff25c69e",
+      "source_issue_sha256": "1c33a886b58fa0f7f52e6e2090dc870b8d6ad8692668c69386850b50d44cfb39",
+      "encrypted_sha256": "f43b8b812c39a89b8ee304990c08ca12cbb419d66a4bf98869f4a3bc41df7bf9",
+      "bytes": 81669,
+      "nonce": "Sx8u6fmmxE059GSt",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 32 标题与证据包不一致，已按证据包归一: Show HN: Nightwatch – 一款 Mac 菜单栏应用，告诉我今晚何时天空晴朗 -> Show HN: Nightwatch – 一款 Mac 菜单栏应用，告诉你今晚何时天空晴朗"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-04.json"
+    },
+    {
+      "date": "2026-10-05",
+      "report_id": "8b64de46-717d-4a5a-b2fe-12afdd17a641",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "7ca6fb8792d9197d2bd7d57b2a637f28632de8ed927b09fe1ba2b608a9f2fd51",
+      "source_issue_sha256": "1404f9ec85720e8e9bf1309e63c8fedb5c505c8de5f33bd713813ebc0079e7f9",
+      "encrypted_sha256": "b68d522d0010fae28ff3b1dcd3712a07975e4c2b1f6dfde8928af8ee318bb684",
+      "bytes": 74765,
+      "nonce": "jeN+FImNdq1iAH3N",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 15 标题与证据包不一致，已按证据包归一: 维基媒体基金会确认维基项目上出现OpenAI失控AI代理活动 -> 在 Wikimedia 项目上发现 OpenAI“失控”智能体的活动",
+        "Mistral: 序号 17 标题与证据包不一致，已按证据包归一: 作者 Mac Mini 被黑，靠 Claude 代理发现并清除 -> Apple 与一位黑客的未来",
+        "GLM: 序号 43 标题与证据包不一致，已按证据包归一: Global Solar Atlas：全球太阳能发电潜力概览 -> 临时测试"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-05.json"
+    },
+    {
+      "date": "2026-10-06",
+      "report_id": "af8e98a4-b0e0-405a-8fa6-0fada575c225",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "ab2c92b71997e495e37ca6a31743ddde5cdcc94b4f9b271c1acef0052f978cda",
+      "source_issue_sha256": "a195fed2a56266023f7ddb5bbbaed388d0dcffcd04dab951abe97de17500143a",
+      "encrypted_sha256": "f867bcc6ef453e35415d9587caf29a4daecf6b321d2aafa7a8c963938a10140d",
+      "bytes": 77585,
+      "nonce": "MRrz6NaDEjnBWdlq",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM: 序号 7 标题与证据包不一致，已按证据包归一: Mistral Large 4：“Le Chonk” -> 为细节的消逝而哀悼"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-06.json"
+    },
+    {
+      "date": "2026-10-07",
+      "report_id": "89ef890a-8f18-41c9-ac9f-43c8c009997c",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "c9df637592d718252495a1be73dbf22c17d02f2ad357ec1d1a0b7414e1260ae7",
+      "source_issue_sha256": "ed0385249f8b176b5b3e6983f1b3320ed9479cb2aab11368a0d31c49d34fb808",
+      "encrypted_sha256": "b13216afb0b61238625ee6a347de90cf5193b8ddf907220fc653fe3bc0a2e7b1",
+      "bytes": 81469,
+      "nonce": "1YqYd9yEnKVkK2wL",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 13 标题与证据包不一致，已按证据包归一: Docker Agent -> Meta 和 Microsoft 采取措施减少员工使用 Claude AI",
+        "Mistral: 序号 17 标题与证据包不一致，已按证据包归一: Meta 和 Microsoft 采取措施减少员工使用 Claude AI -> Docker Agent"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-07.json"
+    },
+    {
+      "date": "2026-10-08",
+      "report_id": "53f4b87a-3868-4350-a46a-a87a77afaa7f",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "8d56f3857e44962d2bc14a699de471c7f3cc51d6c1851201193e963789a7ac8d",
+      "source_issue_sha256": "2af45bae05f16d6b9e6900de0a4b4acb01d3dc785ceab82c6dd03ebeb25ed202",
+      "encrypted_sha256": "aa05ad2e5962422a4318ff539a6d97b6174494dda6707a9d15c6e86fb4b1dbd5",
+      "bytes": 83633,
+      "nonce": "JvAXIMN5xM457kUW",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 40 标题与证据包不一致，已按证据包归一: Show HN: Diffle，一款以键盘操作为中心的 diff 查看器，支持 LSP 与 agent -> Show HN: Diffle，一款以键盘操作为中心的 diff 查看器，支持 LSP",
+        "Mistral: 序号 11 标题与证据包不一致，已按证据包归一: OpenAI 数学仓库更新，新增 6 项 Lean 形式化，撤回 3 项结果 -> OpenAI 撤回三项数学结果",
+        "Muse: HN 序号 58 不存在于证据包"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-08.json"
+    },
+    {
+      "date": "2026-10-09",
+      "report_id": "4493974e-6e41-467a-bb97-3300ff503599",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "94e56364059e3696bb4d92797a6fb30ce5464efa6db0e23991a677227ff19319",
+      "source_issue_sha256": "0b8afe6871403acb017773dcd69160b2bc3799294e3fe20c0a27455bf4b5fdab",
+      "encrypted_sha256": "6c3f434fa7e7008411305831c086360abdf898752570a384bb3f0163fe30bdde",
+      "bytes": 79993,
+      "nonce": "HluLokU4UCFvXa0m",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Qwen: 序号 20 标题与证据包不一致，已按证据包归一: Microsoft Execution Containers 版本 1.0.0 -> Mxc: Microsoft Execution Containers 版本 1.0.0"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-09.json"
+    },
+    {
+      "date": "2026-10-10",
+      "report_id": "330e9d68-1cee-4e9b-aaf5-1cf00e77331e",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "5abafca1fc959979d46fb51743638ba34507fa6373aa34361b1ad6dae53480e2",
+      "source_issue_sha256": "414dec33f9f1c63f798eb20e3a74d183a1e826fd0528764dd3e6752fba0acbc9",
+      "encrypted_sha256": "72723d854f0527be097b0c2b2cdad40ab879ed81349b4ee127a07852edd42b8c",
+      "bytes": 81357,
+      "nonce": "aHEFDMEFakpzrYIQ",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 49 标题与证据包不一致，已按证据包归一: Anthropic 的智能体试图在美国国务院网站上尝试填写签证表格 -> Anthropic 的智能体试图在美国国务院网站上填写签证表格",
+        "Mistral: 序号 27 标题与证据包不一致，已按证据包归一: Vibe Coding 写的 Halo、The Simpsons: Hit And Run、GTA 浏览器移植版效果不错 -> 用 Vibe Coding 写的 Halo、The Simpsons: Hit And Run、GTA 浏览器移植版效果不错"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-10.json"
+    },
+    {
+      "date": "2026-10-11",
+      "report_id": "6f46ba2e-26f2-4f94-853f-d61e269e089f",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "417f7de5e38dd200e9dcf9c50b2f52aa4ca46c244f5360b1f8bca75dd2ba9af9",
+      "source_issue_sha256": "9e6c076d3bd83c91ee0f76612e6c4082600fcca3309a598bc2301e2239390d26",
+      "encrypted_sha256": "42d860f0c638c4843c7e7c22801d6f892b2607da36781ca65a537aead1c09121",
+      "bytes": 75809,
+      "nonce": "JfoLCt8c8WWvg0li",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 23 标题与证据包不一致，已按证据包归一: BetterWispr – Mac 上免费开源的语音听写工具 -> Show HN: BetterWispr – Mac 上免费开源的语音听写工具"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-11.json"
+    },
+    {
+      "date": "2026-10-12",
+      "report_id": "86ab223d-20ce-4242-91b9-b3496e586508",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "adc0338d83491ed618b00c058c76d7fee668839362185b538791ce9c35b6bbf6",
+      "source_issue_sha256": "de688f8f1e91c8815b15a000c91e0f2629ce32d823e67e7b9b47031e65ca75af",
+      "encrypted_sha256": "e51f935c26a7565b006219fd2a9fb0ee293c01a4767377746939915a67d67020",
+      "bytes": 74945,
+      "nonce": "L5/4Knp/DRIHl5FM",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 28 标题与证据包不一致，已按证据包归一: 黑客调高法国超市冷柜温度，引发火灾与食品损失 -> 黑客调高法国超市冷柜温度，引发火灾和食品损失",
+        "Muse: 序号 49 标题与证据包不一致，已按证据包归一: 受“网络攻击事件”影响，荷兰 Albert Heijn 恐将货架空空如也 -> 受\"网络攻击事件\"影响，荷兰 Albert Heijn 恐将货架空空如也",
+        "DeepSeek: 序号 49 标题与证据包不一致，已按证据包归一: 受“网络攻击事件”影响，荷兰 Albert Heijn 恐将货架空空如也 -> 受\"网络攻击事件\"影响，荷兰 Albert Heijn 恐将货架空空如也"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-12.json"
+    },
+    {
+      "date": "2026-10-13",
+      "report_id": "e02ee238-a690-4d73-8dc5-89febca35393",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "26ecf941f4147b9d693233b788cb03338dd6de9688d5d2d256ffa673b143ccbc",
+      "source_issue_sha256": "a0b5643ae6d8af990aa6861421eaf5ba70f719e3659f7593ca52fdd87f5808a2",
+      "encrypted_sha256": "c0da359d7c0bd98ae22f8b58f3a06d483a3c9d0f7720c5ac25624f82878af1ab",
+      "bytes": 70081,
+      "nonce": "b86pX1mKc83dch+N",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 33 标题与证据包不一致，已按证据包归一: 开发者发文分享如何让游戏成为 AI 代理能读懂的 harness -> 如何为游戏开发构建 AI 工具框架",
+        "GLM: 序号 1 标题与证据包不一致，已按证据包归一: HN `50073879` Gemini 4 Argon -> Gemini 4 Argon"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-13.json"
+    },
+    {
+      "date": "2026-10-14",
+      "report_id": "f1301d29-77f9-4acc-85cd-eae72ac0f738",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "90b78a12297b1a0e7bc5b3235e9d5da7050e1e4e45d84808eefb995f65f872ff",
+      "source_issue_sha256": "9bba9beeb4d7f0dd6c7e14f32886dcf7de7c8f9eead83007a83e5cb32f3bc383",
+      "encrypted_sha256": "8e2ee8f5c658647a282cf16a33b1a7610aba9ff725833e8e5126ba26a9cfa9ec",
+      "bytes": 78961,
+      "nonce": "Kd7PlZsdnvYv4GEd",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-14.json"
+    },
+    {
+      "date": "2026-10-15",
+      "report_id": "049c8bd4-cbaf-4ead-a7cc-9330bfbcc356",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "bf5a6b60d52304948a26c8e4f5804a037143e9cdeac88c1ff227c418828cf09b",
+      "source_issue_sha256": "1a3c491656ce7e898a1a28677a70ba3cebf77e4f7a71500f79d18510b972f970",
+      "encrypted_sha256": "7fa22331a36c6201bd9c062373d19a083dd12864e125856fc28b3af57dcf9e1b",
+      "bytes": 85117,
+      "nonce": "CjiPhlzukHdQKATO",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 12 标题与证据包不一致，已按证据包归一: 我们知道数学家为何而泣 -> 我知道数学家为何而泣",
+        "Mistral: 序号 26 标题与证据包不一致，已按证据包归一: 西蒙斯基金会启动 1500 万美元计划，帮助数学家应对 AI 时代 -> Simons 基金会启动 1500 万美元计划，帮助数学家应对 AI 时代",
+        "GLM: 序号 1 标题与证据包不一致，已按证据包归一: HN `50107379` Muse Spark 开放 -> Muse Spark 开放",
+        "GLM: 序号 13 标题与证据包不一致，已按证据包归一: HN `50106747` Ultramarine 1 Flash -> Ultramarine 1 Flash",
+        "GLM: 序号 49 标题与证据包不一致，已按证据包归一: HN `50105900` 市场抛售、利率上升考验 AI 数据中心交易热潮 -> 市场抛售、利率上升考验 AI 数据中心交易热潮",
+        "GLM: 序号 24 标题与证据包不一致，已按证据包归一: HN `50105344` 我给自家狗设计了一款护鼻罩，然后免费分享了出去。如今已有 500 只狗戴上了它 -> 我给自家狗设计了一款护鼻罩，然后免费分享了出去。如今已有 500 只狗戴上了它",
+        "GLM: 序号 4 标题与证据包不一致，已按证据包归一: HN `50109715` 我自托管的服务 -> 我自托管的服务",
+        "GLM: 序号 11 标题与证据包不一致，已按证据包归一: HN `50109375` Withings 新用户须每年支付 99 美元才能同步 Apple Health -> Withings 新用户须每年支付 99 美元才能同步 Apple Health",
+        "GLM: 序号 5 标题与证据包不一致，已按证据包归一: HN `50106023` Jev 遇上电车难题 -> Jev 遇上电车难题",
+        "GLM: 序号 42 标题与证据包不一致，已按证据包归一: HN `50104310` HTTP 头中的提示注入：2.17 亿个 Web 响应揭示了什么 -> HTTP 头中的提示注入：2.17 亿个 Web 响应揭示了什么",
+        "GLM: 序号 26 标题与证据包不一致，已按证据包归一: HN `50104654` Simons 基金会启动 1500 万美元计划，帮助数学家应对 AI 时代 -> Simons 基金会启动 1500 万美元计划，帮助数学家应对 AI 时代"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-15.json"
+    },
+    {
+      "date": "2026-10-16",
+      "report_id": "cbc07713-89a4-4de3-b6ff-c3cef95ccca3",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "adb75a6f357e9cc9d3c7a72df0a5a8a07338412df4aa75daccc3b4b3687a8afd",
+      "source_issue_sha256": "76c9ada05ef26c83b119ff85e00884b36b56769638ebb1d6eed220d09a0982c1",
+      "encrypted_sha256": "7a93e7e963785edc22cee8de8db1acab14bb44d4934a88b6777547aa0da8526b",
+      "bytes": 79749,
+      "nonce": "O/yZ1tKMWWEx7xC4",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-16.json"
+    },
+    {
+      "date": "2026-10-17",
+      "report_id": "a1baf042-cb79-4e34-9e4b-a546da22a42c",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "96b4a0a1445a6843d9c06fc290b28c7851ceca713529543bc8e2ac6e83a3926a",
+      "source_issue_sha256": "a7fb20b35c07d54dde88fb65b027e9b6f7fd7be7975498fd3e567f5d1fa79d0a",
+      "encrypted_sha256": "d95b9a36d3a7d93f19f48478ff241caeae63e516c81ff4605c8181a2dc4734eb",
+      "bytes": 73605,
+      "nonce": "lY0jNX5no2v5dwZM",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-17.json"
+    },
+    {
+      "date": "2026-10-18",
+      "report_id": "064087d1-f0c6-4a4c-b73f-50d3e8a400c7",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "ae88cb74881f64b0a85e8af79b5bb0d5ff55eda24ddec6576ef9ef3fe9dbe3be",
+      "source_issue_sha256": "35727929cb035f7ade58044edf1b94c43379470ca0999e05e8e81eb63232991a",
+      "encrypted_sha256": "96bf5d5bafdbf9a6876dc7ab0fc00e9174de2f8c4e681d55c841283414c0bec7",
+      "bytes": 81793,
+      "nonce": "KTdGKzjkYm8DU66a",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM: 序号 17 标题与证据包不一致，已按证据包归一: Show HN: Sphinx – 一个在发布前就 AI 写的代码向你提问的 hook -> 法律专家警告：Meta 的新条款仍授予广泛的数据抓取权限"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-18.json"
+    },
+    {
+      "date": "2026-10-19",
+      "report_id": "a9d6c62b-32af-4593-95e4-783d0ffc53f3",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "13ee2884c05e72f0a32cac2e84ea585b2f834840955b4daa25bd1a3f71832e8e",
+      "source_issue_sha256": "63a9eb8c063755f2d5bf2029cca3fa5d0432a8d77c09cb58596fb38cac17ea8e",
+      "encrypted_sha256": "9d53fe8098e001a5867e5da76ad6dd6518dbe368a605d96b5e634d2874da4854",
+      "bytes": 78729,
+      "nonce": "G3WQoBWozTOU5zdn",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-19.json"
+    },
+    {
+      "date": "2026-10-20",
+      "report_id": "8e8f7c2b-7374-4f32-87d8-83d9e6a67ff6",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "25694251f8929a8eece07e019a839181119ddb13876d745f3da5a394906bedfd",
+      "source_issue_sha256": "a3c2d8821ea1916aae49065724658f649bc21bc0c2645005b608dcffbc80cb5a",
+      "encrypted_sha256": "a6f3c731227e8b5f727051d70c525a301461c0d9a80952e03fe1a0045ceab736",
+      "bytes": 67901,
+      "nonce": "sZyCKqP4VQX48/u8",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 46 标题与证据包不一致，已按证据包归一: Anthropic 用 Claude 设计蝎毒结合蛋白，211 个设计中 17 个达标 -> Claude 设计出针对蝎子神经毒素的蛋白质结合剂"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-20.json"
+    },
+    {
+      "date": "2026-10-21",
+      "report_id": "a3d0fd00-b6ea-4608-8433-a644a863bf18",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "880ffc64823a93dc7f25c82cc3f350eff1a999c9dd432880c90558c45e1582a6",
+      "source_issue_sha256": "bc9e3de985a12391232f62ac10ee1c5f519af21a3e6162d2ec137989f35b23d1",
+      "encrypted_sha256": "cefe34c9412d7a44bdacd22646aafecce7391b99e9aba96f92d97392e0d92122",
+      "bytes": 101597,
+      "nonce": "VAyqB3QGMCFJA3z3",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 47 标题与证据包不一致，已按证据包归一: AWS 公告 PHP Web 运行时（CVE-2026-109618 和 CVE-2026-109619） -> PHP Web 运行时（CVE-2026-109618 和 CVE-2026-109619）",
+        "Mistral: 序号 10 标题与证据包不一致，已按证据包归一: Railway 称客户加密环境变量疑遭未授权访问，部分已解密 -> 安全披露"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-21.json"
+    },
+    {
+      "date": "2026-10-22",
+      "report_id": "cdb8253c-5a83-45d1-be8e-91caffb778cf",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "86fb3b51fc83520b356d354f8d61c103a604c78961f54db05001902b37045e6c",
+      "source_issue_sha256": "b0442372fd3d5f617db2be42141dd07a7a57dbdaa0754b0639d6aaf05aae8a79",
+      "encrypted_sha256": "f36eb807d68a111f18ab2cb07a9b2c8dd50ab080dbb7ca6b17f089bffd5899ea",
+      "bytes": 84985,
+      "nonce": "NPZZX/GLByMNhsrg",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 8 标题与证据包不一致，已按证据包归一: 每个 AI 模型对人类的看法都持同一种“有争议”的观点 -> 每个 AI 模型对人类的看法都持同一种\"有争议\"的观点"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-22.json"
+    },
+    {
+      "date": "2026-10-23",
+      "report_id": "ddb88315-c21f-48ca-94ae-c998724ba82b",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "f90dad82914dac13d66b0badb740f80f4f707bfaf56bcfd05ddfb1d37def7994",
+      "source_issue_sha256": "c52c67eb041ed44e2d2dc873fa54bdddca491cd6b72ac26dc5e5c0ddbc95a43a",
+      "encrypted_sha256": "fe9328426cf9ef08e2596e9b90ac8429629b8795cd6c02bf9acfe0c82c3af8d2",
+      "bytes": 77957,
+      "nonce": "fcYUWS4dntG76o0P",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Muse: 序号 15 标题与证据包不一致，已按证据包归一: eMudhra 无视 Mozilla Root 调查的最后期限 -> eMudhra 无视 Mozilla Root 调查的最后期限；将原因归咎于社交媒体",
+        "Muse: 无法解析 HN 依据片段: 将原因归咎于社交媒体",
+        "GLM: 序号 15 标题与证据包不一致，已按证据包归一: eMudhra 无视 Mozilla Root 调查的最后期限 -> eMudhra 无视 Mozilla Root 调查的最后期限；将原因归咎于社交媒体",
+        "GLM: 无法解析 HN 依据片段: 将原因归咎于社交媒体",
+        "GLM: 序号 44 标题与证据包不一致，已按证据包归一: 产品的中位“寿命”已从约 4 年降至约 1.5 年 -> 产品的中位\"寿命\"已从约 4 年降至约 1.5 年"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-23.json"
+    },
+    {
+      "date": "2026-10-24",
+      "report_id": "89cd072b-578c-4909-b07e-411a971fd613",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "397fc753cb4d9c598d007f111ad6ff57e350f6a5343e2b656309ba3cb0a4f736",
+      "source_issue_sha256": "ba6ba51db6d65ecadd8435a12ca37f85af369c32706e98cce67f4ed9012a6757",
+      "encrypted_sha256": "d1dfc111813cade5f82609cd562b9284b47fe735599c82a7b4e28795dc1ddf5d",
+      "bytes": 77381,
+      "nonce": "HTvoAXsy9qe7tsLZ",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 31 标题与证据包不一致，已按证据包归一: PHP 基金会“资金不足”，仅有一名全职员工 -> PHP 基金会“资金不足”，仅有一名全职员工，主任称"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-24.json"
+    },
+    {
+      "date": "2026-10-25",
+      "report_id": "46988157-ab2c-4ace-86a2-6bc12471ff1f",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "ad375f5e007b968f3bbe0fc5abcd34407673a43b77198253d31c3e12f9a15f16",
+      "source_issue_sha256": "f9db524ff2947488d3b0d55c78297441cb2071718e97558910e9594c35dc6189",
+      "encrypted_sha256": "d5b62947599e58d18c05dbdfe62472b132435c0a45d551487276f20da945e279",
+      "bytes": 76025,
+      "nonce": "yLMj6eWjMpKBPYfc",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-25.json"
+    },
+    {
+      "date": "2026-10-26",
+      "report_id": "e688b183-efa0-4538-989a-812e675e47cf",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "e7415a2fdd4310c755e11769a24e7ce7dd572365f8759ab3182617d7aa6c604e",
+      "source_issue_sha256": "6a8078723f76f48945dbaad2706e0a24870040ed4e2f0a4bd8adfcb2fd98ec71",
+      "encrypted_sha256": "fa1ca4d40ca307e948df97a3cda677e2fd35904ed70e888b2ff0233793a346a8",
+      "bytes": 78293,
+      "nonce": "KVoV9gd51/ASSbOf",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM: 序号 39 标题与证据包不一致，已按证据包归一: Show HN: Hob – Claude Cowork 和 ChatGPT 的开源本地设备端替代品 -> Show HN: Hob - Claude Cowork 和 ChatGPT 的开源本地设备端替代品"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-26.json"
+    },
+    {
+      "date": "2026-10-27",
+      "report_id": "cb3fe84a-e785-46cd-a507-8c245d95fd45",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "4a9a7b85ecd624c2e11dee66745039c71daa574f1f13734fcbbfb1825773d39c",
+      "source_issue_sha256": "b0a395b67d3c5d59dec0fd201c6358b6ced0859137eb37499ca2cd937f3ad1ab",
+      "encrypted_sha256": "d6cccf548aacf82dbd46ded131cb8929a04871192c8d98f2ecef1c897f0f7094",
+      "bytes": 74661,
+      "nonce": "IBXJgg+iZNKCDnkn",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM/research_leader: 缺少字段 ['small_experiment']"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-27.json"
+    },
+    {
+      "date": "2026-10-28",
+      "report_id": "5096be9b-f41d-48f1-a1f9-c6120d548bd8",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "bbb2b0d522a4176c23d991162e2497a9958a2c91019ccefba57dff17b439819f",
+      "source_issue_sha256": "8867e7ea726bb66e46f9ae1c2bc907f47f4ac76c7c113bcbf0a89c8e13bb4b82",
+      "encrypted_sha256": "8485a2c4800fb343a5607c71ef7d0585dc8057b001f1f8c2cc53509593769d48",
+      "bytes": 79469,
+      "nonce": "WR/6HjUcWmJUPDHQ",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 17 标题与证据包不一致，已按证据包归一: DAYJOB：税务——在 50 项专业税务任务上评测 AI 智能体 -> Dayjob：税务——在 50 项专业税务任务上评测 AI 智能体",
+        "Mistral: 序号 20 标题与证据包不一致，已按证据包归一: C 语言终端星图程序 astroterm 可在命令行实时查看天象 -> Astroterm：装进你终端的天文馆",
+        "Qwen: 序号 17 标题与证据包不一致，已按证据包归一: DAYJOB：税务——在 50 项专业税务任务上评测 AI 智能体 -> Dayjob：税务——在 50 项专业税务任务上评测 AI 智能体"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-28.json"
+    },
+    {
+      "date": "2026-10-29",
+      "report_id": "bd518f19-c49c-4d89-a01d-fff7015d8e28",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "64362d359c51e1f34a52805bd5f86c8f285875454103063830adf7410edf72c0",
+      "source_issue_sha256": "e0c2ade28b2ad2656415799fc8a4510ba9f6dba2651a4cfc7ec981587d435221",
+      "encrypted_sha256": "b2fd5e3d762fa0d7d3c177374100d112bfd37a277e68c57a5f6c63a65d2a01a7",
+      "bytes": 84077,
+      "nonce": "mg9JDXknIJKy1tbh",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 38 标题与证据包不一致，已按证据包归一: 开发者把整数神经网络编译成 DOOM 地图，MNIST 跑出 97.2% 准确率 -> Show HN: 我把 DOOM 变成了 Transformer",
+        "Qwen: 序号 13 标题与证据包不一致，已按证据包归一: Gemini 4 Carbon 登顶 Artificial Analysis Intelligence Index v5，编程智能体榜仍居第二 -> Gemini 4 Carbon 登顶 Artificial Analysis Intelligence Index v5",
+        "GLM: 序号 25 标题与证据包不一致，已按证据包归一: 宣言、恐惧与“失败者思维”：直击 Proton 的 AI 反思 -> 宣言、恐惧与\"失败者思维\"：直击 Proton 的 AI 反思",
+        "GLM: 序号 21 标题与证据包不一致，已按证据包归一: Claude Duet 是第一款让人觉得真正有用的个人助理类框架 -> Show HN: 把摄像头对准一处风景，了解它的地质构造"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-29.json"
+    },
+    {
+      "date": "2026-10-30",
+      "report_id": "aecc5a3d-8378-4ea9-8b2e-5f2e84095979",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "91f28eca33153426be10559753c47cafb55f1432b5b127bd96fe2602f57f390a",
+      "source_issue_sha256": "e8e78e8723bd720bf1af3606d581d6649300c16b88a16f27684b2dfd908fd368",
+      "encrypted_sha256": "76148f5b570386251d0d13a8ebc44fbb6c53c76b44058e71decd0f0aeae29354",
+      "bytes": 89629,
+      "nonce": "EeaoNIG/rJzFeUSE",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM: 序号 42 标题与证据包不一致，已按证据包归一: Polymarket 因供应商遭入侵暂停交易 1 小时 -> Polymarket 因供应商遭入侵暂停交易 1 小时；受影响用户将获得「全额赔偿」",
+        "GLM: 无法解析 HN 依据片段: 受影响用户将获得「全额赔偿」"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-30.json"
+    },
+    {
+      "date": "2026-10-31",
+      "report_id": "a1095c3b-0a6b-4c38-9796-eda6f5c99e0c",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "981ba813eff0a6ce64a8e1fc8da76fe2e883a3e320a26b580063c44f10588a1d",
+      "source_issue_sha256": "ca32b0b05a41d07de114fb45972e63794d861644df9b0e790d4afdcda3aa1a32",
+      "encrypted_sha256": "8280ff19284958ce97084afd4030376a18fccd85d5cf112fbb2354537bb4373e",
+      "bytes": 75633,
+      "nonce": "PrVrhpy1s1hmABMW",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM: 序号 31 标题与证据包不一致，已按证据包归一: Show HN: 一个活在引导扇区里的语言模型 -> Show HN: 我把以前的 canvas 3D 库重写成了一个轻量的 WebGL 2 库 – phoria2",
+        "GLM: 序号 30 标题与证据包不一致，已按证据包归一: Show HN: 我把以前的 canvas 3D 库重写成了一个轻量的 WebGL 2 库 – phoria2 -> Show HN: 一个活在引导扇区里的语言模型"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-31.json"
+    },
+    {
+      "date": "2026-11-01",
+      "report_id": "b6626f28-2357-4e80-8216-3fe368958a0d",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "227d901edd1086c5faf4aa4e195274114bb5d98877591808984d1ad5973af4ad",
+      "source_issue_sha256": "531e6338e532c1a77e1ffdd5368f07cd55ece49adcf934665022d6a325b21cf8",
+      "encrypted_sha256": "d808319f998ca54b9fe91d983a6204b2ca8f2cad91e9992a4a453adf91a04994",
+      "bytes": 81089,
+      "nonce": "DJox0glSs5ldvGDS",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Qwen/enterprise_responsible: 缺少字段 ['day_30', 'day_90']"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-01.json"
+    },
+    {
+      "date": "2026-11-02",
+      "report_id": "2bf595c4-0256-4f26-b7fd-d2b0a2aaaad4",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "ba91779730c35028efd19e4c0dd1889fa4488f1a4e8f22a9cd399e5b258a855c",
+      "source_issue_sha256": "6057fc8891f82825d7124f85e65f1301683a89b674046059ef9f904004c5694d",
+      "encrypted_sha256": "a5c168168439d3412ed49b12c4a3964db05799e5ac1b032188c6fc4cb114869d",
+      "bytes": 80105,
+      "nonce": "yGWTWF2rVOSuIZMf",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 38 标题与证据包不一致，已按证据包归一: Show HN: Momentic (YC W24)——通过实际使用你的应用来发现 bug 的智能体 -> Launch HN: Momentic (YC W24)——通过实际使用你的应用来发现 bug 的智能体",
+        "GLM: 序号 39 标题与证据包不一致，已按证据包归一: Launch HN: Momentic (YC W24)——通过实际使用你的应用来发现 bug 的智能体 -> Trigger.dev 客户环境变量泄露"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-02.json"
+    },
+    {
+      "date": "2026-11-03",
+      "report_id": "77c02be0-6b3b-4da2-a408-941ac4c1ca9e",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "5f151832dc422f5298a5dae4553738eecfe1d31bfb7331394b296d1c85ca3786",
+      "source_issue_sha256": "3c2e14d5222528632e4f8f0a9bae835792ced2d4d8b25dd2b0d775f2924813e5",
+      "encrypted_sha256": "e879c53e8c0ece181acfcdc98be17d784151f4ef521b65e1c814f8dbc878e299",
+      "bytes": 72101,
+      "nonce": "cViI9YfyTrD6EU0W",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM: 序号 2 标题与证据包不一致，已按证据包归一: 『Astra 可以读写权重来提升 Qwen』这篇帖子有误导性 -> “『Astra 可以读写权重来提升 Qwen』这篇帖子有误导性”"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-03.json"
+    },
+    {
+      "date": "2026-11-04",
+      "report_id": "b0a81e25-604f-4178-bfff-32237801582c",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "94dd01d68dd56e5540a926101ef0c8e22f6efc96c9b7c7ee1294b4cfe784c8f6",
+      "source_issue_sha256": "4dc13d84b026e08c187fee51ecb1dd5791e1d254e88f6ef5ffa91d2dc9d46d1c",
+      "encrypted_sha256": "0a958d639b6ea2ab83e5e951629c966a00ca474163ab36cdc6ed3d226a8ee7b5",
+      "bytes": 70873,
+      "nonce": "lLLl2PXn2oI3dSlh",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM: 序号 11 标题与证据包不一致，已按证据包归一: 通往 root 的路径少了一千条 -> Jelly Sheet"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-04.json"
+    },
+    {
+      "date": "2026-11-05",
+      "report_id": "3d2436fa-e608-4240-96fd-46bc929347ee",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "6588af6b808d2d383a0f218fa88836e97eb7d21832c5afa6636453435c58845e",
+      "source_issue_sha256": "68c12744b3bca9f4f495a1fefd0d07ded30a560ee3db7447456ef98b5b4f26ec",
+      "encrypted_sha256": "d8e70ec9b8ef94889e05875ee5473013d37716c65f3a4ac79ce423466fb5ef75",
+      "bytes": 76141,
+      "nonce": "wPONONJKlo65SRrq",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM: 序号 18 标题与证据包不一致，已按证据包归一: Awesome 仓库不再 awesome 了 -> 我删掉了所有的 SSH 密钥"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-05.json"
+    },
+    {
+      "date": "2026-11-06",
+      "report_id": "a56bb6e4-b7d4-4da6-9427-f24ac36a1e1d",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "f5e95fc15f02722cf4fc6ee8954a91ec213665295d5048e9571743b18f36e964",
+      "source_issue_sha256": "113f4aa6519119ed0b5c4cddc13ccd297125c4927706e82c77b47bfc5aeb15c2",
+      "encrypted_sha256": "891dc73fcf4bfaf67be22f36b5fa19ab4aa417a393a1fc59a8c8061e009997f2",
+      "bytes": 78033,
+      "nonce": "zeVziVhJ+SdetaUV",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 39 标题与证据包不一致，已按证据包归一: Hugging Face CEO 称他的 P(Doom)（人类毁灭概率）“接近于零” -> Hugging Face CEO 称他的 P(Doom)（人类毁灭概率）\"接近于零\"",
+        "GLM: 序号 14 标题与证据包不一致，已按证据包归一: OpenAI 在 Linux 内核中发现 948 个本地提权漏洞 -> MoofTCP —— 68k Mac 上 MacTCP 的现代替代品",
+        "GLM: 序号 14 标题与证据包不一致，已按证据包归一: OpenAI 在 Linux 内核中发现 948 个本地提权漏洞 -> MoofTCP —— 68k Mac 上 MacTCP 的现代替代品"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-06.json"
+    },
+    {
+      "date": "2026-11-07",
+      "report_id": "468076c7-da74-49ea-912e-05896426b43b",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "05860c80123c504ec61653f0f49fc26b22e0c46a10eaf745b75c353ac41b7d88",
+      "source_issue_sha256": "719171055921ff60ecabbafa022f1bf690de89444d349a31c218e2b54b0d4f82",
+      "encrypted_sha256": "c232e9a8460acb1c5d0f161e8c677bb0295f8f2d7c567e537b44081cd92a552a",
+      "bytes": 73225,
+      "nonce": "VlyKB0eJN7RqgLXd",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-07.json"
+    },
+    {
+      "date": "2026-11-08",
+      "report_id": "d4980ccc-afd8-47b3-b357-ff954a17c326",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "6cacb71648b6a30ae4ba50118b53c457ccce978024794cf9c5bd2695d9ace936",
+      "source_issue_sha256": "062db60020e995f5afc30225cfc33669ea56519feb80596afcd2ccbb4ea4771b",
+      "encrypted_sha256": "070ba8d9b742281ab0e1983d781f5a6062f731872191ccbcf31a69cf45618155",
+      "bytes": 71577,
+      "nonce": "CMCZ34FEIgkPW7Hr",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM: 序号 12 标题与证据包不一致，已按证据包归一: 我是如何对抗 AI 带来的“大脑烤糊”的 -> 我是如何对抗 AI 带来的\"大脑烤糊\"的"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-08.json"
+    },
+    {
+      "date": "2026-11-09",
+      "report_id": "fe26c6f6-992c-4b52-8da4-45700a425ee8",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "9c9f78bb8d24c89477c4652243b5d67f5522a799bdb5afbf8bfe506a02dc14d0",
+      "source_issue_sha256": "d011864614392390cc2ee8f71e48f7b5eb4e3ecdf43f0f5fd68e097d45a42047",
+      "encrypted_sha256": "d81d77172bdf97d07cee8cc1c023916c2f4fcae5a0eb8fb34049229a9ef3892a",
+      "bytes": 85305,
+      "nonce": "JbsViV0vruZQG7hU",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 43 标题与证据包不一致，已按证据包归一: MeowDisplay 是 iPhone Mirroring，但方向相反 -> Show HN: MeowDisplay 是 iPhone Mirroring，但方向相反",
+        "Mistral: 序号 46 标题与证据包不一致，已按证据包归一: Someone Was Here – 看看你不在的时候谁用过你的 Mac -> Show HN: Someone Was Here – 看看你不在的时候谁用过你的 Mac"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-09.json"
+    },
+    {
+      "date": "2026-11-10",
+      "report_id": "86efbbe7-4383-4be1-b764-3cb01d8c6ae2",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "97d0f80eddf6b8f1e848b52b0ea3ce518bcc432173f6de15b952bd96bdda9249",
+      "source_issue_sha256": "e7c48b84d01949937bc24232678888b5e640b87f3d2886f332472270e6b62ba9",
+      "encrypted_sha256": "cf0bcda3e7e37213f3e46434e0bad26278a3ffb7103774a75ddd98286584c22f",
+      "bytes": 83201,
+      "nonce": "TjmX9A+B8o9/a1zU",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 6 标题与证据包不一致，已按证据包归一: 前Meta工程师：AI生成代码正让大型SaaS代码库变得脆弱 -> 使用 AI 会产生脆弱的代码库",
+        "GLM: 序号 49 标题与证据包不一致，已按证据包归一: Modelplane 发布开放推理工程指南，教平台工程师自建模型推理 -> 一份开放的推理工程实战指南",
+        "GLM: 序号 5 标题与证据包不一致，已按证据包归一: DeepMind用AI智能体形式化验证Signal加密代码 -> AlphaProof 代码",
+        "GLM: 序号 13 标题与证据包不一致，已按证据包归一: VulnCheck统计Anthropic漏洞项目七个月仅442个CVE -> 追踪 Anthropic 发现的漏洞"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-10.json"
+    },
+    {
+      "date": "2026-11-11",
+      "report_id": "e3ea4495-1152-44cc-b5f5-ae1a5da21777",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "48d82231af29aaa268d41570c09adbb04bc46758c5759363e80642e36d10f62e",
+      "source_issue_sha256": "36a75e9738185d904c9b70fba8e670d13dd7a79081fabb0ef9230a4e92d2e2fb",
+      "encrypted_sha256": "f75a31adf47b5d4e32b98b6568c500ddc6a83dfddf00f6b652eaa0df254d9ec1",
+      "bytes": 69973,
+      "nonce": "6OIYGIC+Y2A0sbMF",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-11.json"
+    },
+    {
+      "date": "2026-11-12",
+      "report_id": "324881a8-a0d9-4602-b240-a5d5ca33bcbb",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "792d56ca9b445f54bd90ac895d200cfbc6f764d95679e951c66c7bcbd4d51b2b",
+      "source_issue_sha256": "33a3b65ad9c325fea6f11f26bf7f89bc6ee0d12726a19d9fa005dba400fbd853",
+      "encrypted_sha256": "9aff55a667b06ca292a3b39e9069668559be3854b8bc7967d5f5c3835bab8502",
+      "bytes": 78977,
+      "nonce": "wVNqUqdeX11xxCwJ",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM: 序号 36 标题与证据包不一致，已按证据包归一: 凭感觉写码，维护不了 -> Show HN: AgentRun —— 开源、自我改进的托管智能体",
+        "GLM: 序号 40 标题与证据包不一致，已按证据包归一: 曾经糟糕、如今不再糟糕的想法 -> PostgreSQL 18.7、17.12、16.16、15.20、14.25 及 19 RC 2 发布",
+        "GLM: 序号 31 标题与证据包不一致，已按证据包归一: Libreagi – 拯救开源模型 -> “灰石法”：变得极其无聊的改命力量（2021）"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-12.json"
+    },
+    {
+      "date": "2026-11-13",
+      "report_id": "b578ba33-2cb7-4fb6-9ab5-c20ce842cb20",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "a29605dd4d76364c1bac82b5c54cafe0e32d7b59ece2265ba2fa86d8a0ac1a82",
+      "source_issue_sha256": "e8970d34ef94657881de1601a045dd5c182323212f8a0b816c90ae70f7856e8d",
+      "encrypted_sha256": "1fdb21d1c6dc64d425d6e84e5e596df7eaef0176633b3613846414cb288f4b5a",
+      "bytes": 84797,
+      "nonce": "9EvlQAZQ0Ix5j+Zo",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-13.json"
+    },
+    {
+      "date": "2026-11-14",
+      "report_id": "20b81e1c-83a0-44d7-91cb-62cc131e5144",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "6df75df1ba7ed7e32fd09673f78ac58495a8888e799f800cf4505236830a0b37",
+      "source_issue_sha256": "a9b87405416987491a0dcc5b96467191120a82fb70a9ec6472ddc8d10aeb3ff1",
+      "encrypted_sha256": "b25340d875b0142e1b63428d99fda42975242727a650242776b86694f85c9df6",
+      "bytes": 86305,
+      "nonce": "8vZ037B7LaKLvxsP",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-14.json"
+    },
+    {
+      "date": "2026-11-15",
+      "report_id": "389d2dfb-db70-4fe6-860a-6884b1a056ce",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "7c500ae5ce42300468dd251673a766beb23bdb27fe11ee8c79ed37a46a2f8cda",
+      "source_issue_sha256": "e9e2cf0dc0e1ce5dd7d26e9fb074d06a1d5a1ac8a32b1f412a3576462c58718a",
+      "encrypted_sha256": "e40bda27e8ed381163bb843c23b62dcd07ddc6fcae8bdac91e69a4b194c31997",
+      "bytes": 70057,
+      "nonce": "8Re/vJtKbfxV5y2W",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral/enterprise_responsible: 没有有效 HN 引用",
+        "Mistral/individual_developer: 没有有效 HN 引用",
+        "Mistral/research_leader: 没有有效 HN 引用"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-15.json"
+    },
+    {
+      "date": "2026-11-16",
+      "report_id": "325f9022-749a-470a-8b38-4a8153822ef5",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "5ed74816d6942178d00131f2853c4ef4c77f247f1ea2415cd709aba705fb3257",
+      "source_issue_sha256": "4836568598b9a36a0872cf2cb6d90c1a554a968fde6658bc08dc0dd8fb86a097",
+      "encrypted_sha256": "bbd0fbcb829a1541bff7b7964303e6ec8459840e6ee7b1235b8451405e5a4e0d",
+      "bytes": 81689,
+      "nonce": "M/YtFuSL3Pm/6FT/",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM: 序号 9 标题与证据包不一致，已按证据包归一: HN `50524767` Optimizely 遭入侵，在 Zoom、GitLab 网站上投放恶意软件 -> Optimizely 遭入侵，在 Zoom、GitLab 网站上投放恶意软件",
+        "GLM: 序号 30 标题与证据包不一致，已按证据包归一: HN `50523300` CNN、Zoom、Fox News 曾向访客投放窃取加密货币的 Skimmer 脚本 —— OPTIMJACK -> CNN、Zoom、Fox News 曾向访客投放窃取加密货币的 Skimmer 脚本 —— OPTIMJACK",
+        "GLM: 序号 10 标题与证据包不一致，已按证据包归一: HN `50513160` uBlock Origin 中由网站驱动的元素选择器导致的通用 XSS -> uBlock Origin 中由网站驱动的元素选择器导致的通用 XSS",
+        "GLM: 序号 17 标题与证据包不一致，已按证据包归一: HN `50523459` OpenCode 浏览 -> OpenCode 浏览",
+        "GLM: 序号 4 标题与证据包不一致，已按证据包归一: HN `50519231` 车库门垃圾信息 -> 车库门垃圾信息",
+        "GLM: 序号 18 标题与证据包不一致，已按证据包归一: HN `50515058` 解读“某定理因为已在 Lean 中验证通过，所以它是正确的”这一说法 -> 解读“某定理因为已在 Lean 中验证通过，所以它是正确的”这一说法",
+        "GLM: 序号 42 标题与证据包不一致，已按证据包归一: HN `50520270` Aristotle 扩展到 Rust -> Aristotle 扩展到 Rust",
+        "GLM: 序号 35 标题与证据包不一致，已按证据包归一: HN `50523241` 最强的 Sokoban 求解器 -> 最强的 Sokoban 求解器"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-16.json"
+    },
+    {
+      "date": "2026-11-17",
+      "report_id": "61c06f6a-2283-4ccf-a732-e3b189c9b29d",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "a2e1d2c12e6dccb169bf6ffa2450dbd7213e43d0abbba9a71e65b4967d9db345",
+      "source_issue_sha256": "64f19d48c0ee8808e494f31db4dc625b3855dc79166bd9c2128900482f960b59",
+      "encrypted_sha256": "68f244bc1324fd2650ddac9a7b931232cc9519e465bbfa8544ebf6f7c24d3cdb",
+      "bytes": 74097,
+      "nonce": "bRacntaaeUAPyMH2",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-17.json"
+    },
+    {
+      "date": "2026-11-18",
+      "report_id": "ee2f2144-26b7-4a34-b3e9-35c32a766425",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "386aa33928946e30d2739903153ead6a017d82608c945d2d8f2285850c5fdf0c",
+      "source_issue_sha256": "71005b5669ad24e976dd58e1af0ba2d5f338e0cfbf13c150e298e0b76adce126",
+      "encrypted_sha256": "912d101a26c1f6d69cb27da7ca47c07766002f45e4b9f7849292f71a5059b61d",
+      "bytes": 75909,
+      "nonce": "2cO4iZbuRPMxvacz",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-18.json"
+    },
+    {
+      "date": "2026-11-19",
+      "report_id": "2d569401-0250-4015-a8c5-18e72c7b3912",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "6828d0c16ea6127d9a827c52ab2a9d2be021e30e2295a16b9380bbb1f05bcb40",
+      "source_issue_sha256": "0e962c928fbeec709036dff630f42eff5f14da311491daeb6d5c86df7045661f",
+      "encrypted_sha256": "c4808682291c457a9c5fd24e2d6e65152cb40fca228095e1f641242ac79b10b6",
+      "bytes": 85669,
+      "nonce": "oEBzRRHRAlMU+H03",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-19.json"
+    },
+    {
+      "date": "2026-11-20",
+      "report_id": "109d9bf6-3f25-4fda-b361-5f3da8b8a39f",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "c753063074d4622b51d34a5998bc5b4e616187d7d1a6c8c94280bf13eaa63a47",
+      "source_issue_sha256": "1fbb1677c8836705572bb5554bebbd4e238c3cb867d23d17c73250126821be6a",
+      "encrypted_sha256": "bb2cd1366de5354b57846d34eb1ee03cc68a2bc4be081d201eabd3998ac099c1",
+      "bytes": 82425,
+      "nonce": "pl5/627AYEBB0vQX",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-20.json"
+    },
+    {
+      "date": "2026-11-21",
+      "report_id": "daf38c25-7ec2-45c2-b06b-b96e44dcb883",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "5d61e672f6486bccb560145d5c24750719fb24cdf0edca3621d16c05df774cf8",
+      "source_issue_sha256": "ef83229445822dcc9e1cd927b65f10a1c7e6cef9bcf66b8e52ba14ddd3e267dd",
+      "encrypted_sha256": "6c046b3d873c0f7748f38dfb9255c5a64791f17ca7a74d7a358d567f82dcd282",
+      "bytes": 75789,
+      "nonce": "pm1+VPhLptdDDEkW",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-21.json"
+    },
+    {
+      "date": "2026-11-22",
+      "report_id": "e4b73d04-4835-4b75-ad4f-a67629a5ed74",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "a2513bc95cb61944ab5978ab1f47875e09a7e6b79e5dd2c224c85a25c8c160e8",
+      "source_issue_sha256": "23432678bfe369c15a33d932589ed5c5385ef4d2a2660b5c82bf342cc74b64eb",
+      "encrypted_sha256": "5f13c4a54351ef6f38d4164f5d3a6c5974a0b6e87b5d4628a8a5592b80490820",
+      "bytes": 76337,
+      "nonce": "ROg7kJXe5776CbGr",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "GLM: 序号 23 标题与证据包不一致，已按证据包归一: 智能体集群试图解决 P vs. NP 问题 -> 无用知识的有用性 [pdf]（1939）"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-22.json"
+    },
+    {
+      "date": "2026-11-23",
+      "report_id": "9d9bc606-d3c3-4d57-882d-210fdf06c1d4",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "6b44b167380742f05d5013bce5600283bd328088b472bc568e6d2c619764dc5b",
+      "source_issue_sha256": "64012916665515d5aff63ec004eac6cb4ce624cb033e49ac7127cbc57f0f2ebd",
+      "encrypted_sha256": "fae3ef8550d76be1193e67a91ba9a03d9f2552fd7bcccb28321cf2c73ad8b476",
+      "bytes": 80621,
+      "nonce": "nV5RNBiGn4KiyBtm",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 32 标题与证据包不一致，已按证据包归一: Docker发布新品牌，转向为AI智能体提供隔离与治理 -> 新 Docker：为在信任之上运行而生",
+        "Mistral: 序号 12 标题与证据包不一致，已按证据包归一: VP ≠ VNP 在每个域上都成立 -> GPUI 将获得自己的代码仓库"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-23.json"
+    },
+    {
+      "date": "2026-11-24",
+      "report_id": "f36bb750-a8e6-482b-a912-75520872955f",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "8d4910136a23ef40a699ff61d81be3be626fe7f9def97b4ca3a8b292aed952bf",
+      "source_issue_sha256": "cef2dc55d2e28a30780d032b5ad1e1f7e896f19dcf1f719002731b9c4da30950",
+      "encrypted_sha256": "ed87e1a40290f16603cb287aa9494d1e0ff37f6f4b6dcd4b799909eed1627c03",
+      "bytes": 92673,
+      "nonce": "1C8YESK7oBEQFmfJ",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Qwen: 序号 14 标题与证据包不一致，已按证据包归一: 用 LLM 将 Rockbox 移植到一款无文档的 9 美元 Aliexpress “YP3” MP3 播放器 -> 用 LLM 将 Rockbox 移植到一款无文档的 9 美元 Aliexpress \"YP3\" MP3 播放器"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-24.json"
+    },
+    {
+      "date": "2026-11-25",
+      "report_id": "5a385e96-1005-41a8-8d2a-66617df3ec1b",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "cafeba1400e21ad6d0940c014c21c3092ea49d4a67c5a8baa31c44806cd44728",
+      "source_issue_sha256": "5b63994ac2e20623079b7684f07751f71988c0672a105028101efc65e85b80da",
+      "encrypted_sha256": "7e373e3d969409f34d6ac18dee7da845d04c2b9e4c7daf664d379cf36c931eb7",
+      "bytes": 80301,
+      "nonce": "RuYuaqhhg13fY7ur",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 24 标题与证据包不一致，已按证据包归一: Lean 验证 Clojure 核心，发现 17 个未报告 bug -> 我用 Lean 检查了 Clojure 的核心库，发现了未被报告的 bug"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-25.json"
+    },
+    {
+      "date": "2026-11-26",
+      "report_id": "2997fdb0-b4bd-442a-9fb8-bf5397f60055",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "0529a7a2ca9d6ffc8cdcead305dfd5d0afc8b16659a25a7578357a88993bc21d",
+      "source_issue_sha256": "3664c02213d9ce8d94c367b551680c37dc40afe9b55c17c3b5b4f72edacf4bb9",
+      "encrypted_sha256": "555b295f53c5842e8f79e62105622dc5e39ccadb06beede5eb9c485541ebbf6c",
+      "bytes": 78361,
+      "nonce": "zKhK+pycbAzDYOxp",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral/enterprise_responsible: 没有有效 HN 引用",
+        "Mistral/individual_developer: 没有有效 HN 引用",
+        "Mistral/research_leader: 没有有效 HN 引用",
+        "Qwen: 序号 19 标题与证据包不一致，已按证据包归一: minipg：以单个可执行文件形式运行的 PostgreSQL -> Minipg：以单个可执行文件形式运行的 PostgreSQL"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-26.json"
+    },
+    {
+      "date": "2026-11-27",
+      "report_id": "899285d6-3bac-43db-a732-699f856fc251",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "01904b0796647804654baa91a35a6ba0071146d94b14828aa974532633c0aca5",
+      "source_issue_sha256": "f7f78ba4cfd6a589ace37eaff068fcf7a609183d333fe18449da62ef7bb87fb6",
+      "encrypted_sha256": "f90b34908cb99e3b52a4ede31e959f1820d2ec672b3c2a60ea1533f83fded11d",
+      "bytes": 81101,
+      "nonce": "RHCVfE57EMaET13/",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 31 标题与证据包不一致，已按证据包归一: 于是，我用 C3 重写了我的游戏 -> 制作一个像 16 世纪地图集那样的 3D 奇幻地图"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-27.json"
+    },
+    {
+      "date": "2026-11-28",
+      "report_id": "84fcccc4-b4b1-4ed4-a29e-10df5f45eb40",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "f691e525f09e8dce11390dba4bea9fa6413214d0bc21b6414607f2e1d1eef0a3",
+      "source_issue_sha256": "045bbc14929ab02985e73fe27ddedf28c162725bc40c458073e4b385cd57f5cd",
+      "encrypted_sha256": "deed2c21721d9b7f6f9469a5c17f540dc4a055e6a9fb24e142b9fef553f5607c",
+      "bytes": 67733,
+      "nonce": "q6PQgmrHiDv3oQT9",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-28.json"
+    },
+    {
+      "date": "2026-11-29",
+      "report_id": "6f61aa1e-cc1a-4c6f-8f84-475b04932810",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "cec9f0b32b2f3ee8d1d73fc99ef66405174a833b35411501231a7803d22618c2",
+      "source_issue_sha256": "bf816909501636cef92c153379fe3250f5eeb23b254fd9f859a81acef5117b3a",
+      "encrypted_sha256": "fac40ffdb7841c2ff2773a0240f8f3990d48eb695b0db1f1f89517648503451f",
+      "bytes": 86173,
+      "nonce": "gh3G1x+B0gGObR67",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-29.json"
+    },
+    {
+      "date": "2026-11-30",
+      "report_id": "88d0c401-d12e-40fd-8235-103d4ff3b9a1",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "d377d264500b7f171faa75a8f49642e4668e3569ecb0d7b3dd5984258de4e1f0",
+      "source_issue_sha256": "0dd6a873ffad957e3468c0fafe0b234b455fe09210c77a5229fbda597b811fcd",
+      "encrypted_sha256": "fc1f2c1f187fd372008cfee14c3dd3005b3f96b820609a0abfa146f26b88cb0e",
+      "bytes": 83425,
+      "nonce": "yNNTQYtowJphIu3X",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-30.json"
+    },
+    {
+      "date": "2026-12-01",
+      "report_id": "afbd1644-ce88-408e-8b11-e6cd0c83fdfb",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "b3df7aa01d259b2612794a068a8637d9008a220409e43848333d365f5bea1b05",
+      "source_issue_sha256": "15c10fc48e4e1f434bc4daacecc56c1f4980592e5d3817e6e0a317d1ada80b54",
+      "encrypted_sha256": "35e1ebec1fce003f31826444dfbaff3372d3e49f3c913cb7a2b441404fe3c5ff",
+      "bytes": 78157,
+      "nonce": "+iP/SolaRohfH59m",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 6 标题与证据包不一致，已按证据包归一: Astral 发布 Python 类型检查器 ty 1.0，可用于生产 -> Ty 1.0：快速的 Python 类型检查器与语言服务器",
+        "GLM: 序号 29 标题与证据包不一致，已按证据包归一: Michael Levin 的\"Platonic Space Hypothesis\"旨在解释涌现行为 -> Michael Levin 的“Platonic Space Hypothesis”旨在解释涌现行为"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-01.json"
+    },
+    {
+      "date": "2026-12-02",
+      "report_id": "27761453-5e55-425c-a66d-d058589f0a8e",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "c9956dba28b1934b1266ccb8df9bf7a954a8f42b9be7e28634d67ea959ad1419",
+      "source_issue_sha256": "97b350b896364bbc40c1da91ac87609a6e69faf73fcb12bcd2a92cbe4e4f8055",
+      "encrypted_sha256": "e99f11b61beb23e7a137b27d23bc4e93ef7b0b33efa94abdf471db3ee07bb3c5",
+      "bytes": 84969,
+      "nonce": "Ag5Mh4NYjnujKXLy",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-02.json"
+    },
+    {
+      "date": "2026-12-03",
+      "report_id": "eccd9292-eece-4263-9df1-5538a77d0e32",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "328adfdab844fa59346a3b81a4c8e0f355608b1f7b02f7a0b6be2c5354ef55f1",
+      "source_issue_sha256": "823455a6a1ac027dfde17ac26fc8b3668bf617b4d84d71f3094094c4d92f9f53",
+      "encrypted_sha256": "ba0817e5794feeaaa0542d154000e397d5323074fb50d5df0dba2b4d5dc08c7d",
+      "bytes": 93213,
+      "nonce": "canuzi9oViNJOglK",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-03.json"
+    },
+    {
+      "date": "2026-12-04",
+      "report_id": "9a622da5-df3a-426c-afbb-6e37ef4afbff",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "5e2ad6a0d1a4456aa0c93968e5d59587dadf5a5cb84dc884554573da8e318d33",
+      "source_issue_sha256": "bad9094380cea788b79a6783f9eaef35991d32f39751a18623734cb8175dafd6",
+      "encrypted_sha256": "2efab805a1d12c2deecaba8742f231397df55cbd1297ec6fe12b5ff798222f23",
+      "bytes": 85981,
+      "nonce": "zcFx7DSPph8ufIW6",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 7 标题与证据包不一致，已按证据包归一: 用户称GCP AI告警延迟10小时，7.6万美元账单遭催收 -> Google 把我的欠款交给了催收公司：GCP 号称 20 分钟的 AI 告警晚了 10 小时才触发（7.6 万美元账单）",
+        "Qwen/research_leader: 缺少字段 ['collaborators_data']"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-04.json"
+    },
+    {
+      "date": "2026-12-05",
+      "report_id": "96627c55-13ef-418c-bdeb-7c1fd5aa17a5",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "09664b404ee1c2fddb7f5d736f4b650d497a83d9108ebffbcc2c3b27d014590e",
+      "source_issue_sha256": "dcb391b8ee6a35169ecd3cf55294edab2bd7abe967718f4df30d7d3cb7a7bd19",
+      "encrypted_sha256": "05881c67c383025f51f0714c74bcdc2a69a6f9084a670f54b145af2a9838c00b",
+      "bytes": 86221,
+      "nonce": "IwlBG3tjmfDNrNgH",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Muse: 序号 24 标题与证据包不一致，已按证据包归一: DKIM 诞生在一个不巧的时机 -> DKIM 诞生在一个不巧的时机；或者说，庆祝 CVE-2008-0166 二十周年",
+        "Muse: 无法解析 HN 依据片段: 或者说，庆祝 CVE-2008-0166 二十周年",
+        "GLM: 序号 11 标题与证据包不一致，已按证据包归一: Chrome 将配置签名从 P-256 切换为混合后量子方案 MLDSA + P-256 -> 是的，P-256 大概已经不行了"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-05.json"
+    },
+    {
+      "date": "2026-12-06",
+      "report_id": "d718672a-e44e-4f2b-88e5-4947c1834b53",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "d8d51e8c1058652ca559f6e2a9fdade1fe297bbf16e14109556f78d6750b8fa1",
+      "source_issue_sha256": "cf2f7a1c283f0db471b58c9491908076245caed353b6aa1d22d0567df51efd67",
+      "encrypted_sha256": "740f5840dcda6aa9915d27df23c43f61fddcf7cd3973d4bac467495d8533e583",
+      "bytes": 77585,
+      "nonce": "WeFtcEHDXTgcGyyv",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-06.json"
+    },
+    {
+      "date": "2026-12-07",
+      "report_id": "e86332c5-8722-4afc-b2f7-4b10fb42deda",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "f4784dedd5c46ab2e1f6280e382f03f7b5a5429a19fdc02ec11307940f45c4a3",
+      "source_issue_sha256": "84bb15d9e6991dcc8450a821837aa120ee061938dbb6be41c04bb02f3c65400c",
+      "encrypted_sha256": "e40ec7b3a1949fdd876abbd896d0f308b20c63c8d8abaddac1c53ab9138290f5",
+      "bytes": 87885,
+      "nonce": "veH3wjjhQi4HTcML",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 34 标题与证据包不一致，已按证据包归一: 光滑四维庞加莱猜想是错误的 -> 主权智能体：通往不可逆失控之路",
+        "GLM: 序号 13 标题与证据包不一致，已按证据包归一: Ask HN：AI 的“Skill”已经无关紧要了吗？ -> Ask HN：AI 的\"Skill\"已经无关紧要了吗？"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-07.json"
+    },
+    {
+      "date": "2026-12-08",
+      "report_id": "36978cff-3f53-4708-81fd-e135658609c3",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "67f7c7e4e3a0495fa9fa984d1ef05d8f76896efaaa666c391b093f626662999a",
+      "source_issue_sha256": "537a271e957d22aa6953307e5214e879878e66cda7d91dfc24a78e79b2f6db26",
+      "encrypted_sha256": "397dfc311f67af24a1a58924168ff727563ac7c42fea3e4a67fa75415a702070",
+      "bytes": 84505,
+      "nonce": "dEPIE1KTZVuTRrpH",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-08.json"
+    },
+    {
+      "date": "2026-12-09",
+      "report_id": "c38c31d0-e957-484e-b8f2-45e9dcd93c7f",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "d096904ac1e956b4d10eaa1517281273c8503c49b6b24b06d0817af7d43f354c",
+      "source_issue_sha256": "f1339f3091cf0820c0355ffd3eca565ad027688e9e92a447a3d99e9d4fe30653",
+      "encrypted_sha256": "5cc6c0ec36d227bf3f321bdf3b6ae9bcb13d90c9497fe93252191713c703cdba",
+      "bytes": 77273,
+      "nonce": "WZnX+dwM3TR3u9FU",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 12 标题与证据包不一致，已按证据包归一: AISI：开源Kimi K3.1 Pro攻击能力逼近闭源前沿 -> 在我们新的网络靶场上，Kimi K3.1 Pro 的表现与 Claude Mythos 5 相当",
+        "Mistral: 序号 33 标题与证据包不一致，已按证据包归一: Microsoft 修复了1300 个漏洞，并警告 Exchange 存在零日漏洞 -> Microsoft 修补 1300 个漏洞，并警告 Exchange 存在零日漏洞",
+        "Mistral: 序号 40 标题与证据包不一致，已按证据包归一: IPinfo报告称亚马逊微软谷歌IPv4持有量超美军 -> Amazon、Microsoft 和 Google 现在持有的 IPv4 地址比美国军方还多"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-09.json"
+    },
+    {
+      "date": "2026-12-10",
+      "report_id": "e79e63a6-4cd4-4c0e-93a0-9f71dcb0a500",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "b0b90fcd9e47aeeeb887965484a264e84c40e32c5deacd6758a3280e0f28e835",
+      "source_issue_sha256": "fecefa91699d91308a9ad809b56573ab68ce2f84da55f3328235f50a13e2726b",
+      "encrypted_sha256": "fe9981039f30b6d78d5d5b374d3ed535deb5d6276b61eece8c35fbe084915d61",
+      "bytes": 66457,
+      "nonce": "ScjKFtyZ6RNFvGo7",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 6 标题与证据包不一致，已按证据包归一: GitLab在19.2+每页注入隐藏AI指令，现已默认关闭 -> GitLab 向每个实例推送提示词注入"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-10.json"
+    },
+    {
+      "date": "2026-12-11",
+      "report_id": "58c87054-72ef-4ffb-a542-3d3dc99fbd5f",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "1279b4e2b1186731797384739abee670943b2c35dedcd59ed31dc0f50d70c19d",
+      "source_issue_sha256": "1b54fd393d16d39c86d81b3abe5bcd3411cf098460263be9317e8636c67609bd",
+      "encrypted_sha256": "7d8b5128917615a6c734925961602043dc8a8c6c91b8c4c79282c468c825d85e",
+      "bytes": 76909,
+      "nonce": "kMqmZnm6QGLxADWn",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 34 标题与证据包不一致，已按证据包归一: Anthropic 发布两份更新，修正 2026 年 8 月风险报告中的对齐与 AI 研发风险评估 -> 更新我们八月风险报告中的对齐与 AI 研发风险评估",
+        "Qwen: 序号 28 标题与证据包不一致，已按证据包归一: ARTEX：AI 自主渗透测试系统 -> Artex：AI 自主渗透测试系统"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-11.json"
+    },
+    {
+      "date": "2026-12-12",
+      "report_id": "984fee7c-cf56-402c-a229-2f452c25f671",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "840ab3a975c5b95615056c2b66400872a1c2c3183551c125bcc3f0c6cdb5b648",
+      "source_issue_sha256": "6f18c32cad5eb00e77594f1a6fda4fe510b47d74a34152bf1568fc88758cd2a9",
+      "encrypted_sha256": "b61990efca8d4986d545aeb19c758e2f22c95d4e9ae86005aa2045dc455d8ed0",
+      "bytes": 76061,
+      "nonce": "evu+y/Y/b/OWUArQ",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-12.json"
+    },
+    {
+      "date": "2026-12-13",
+      "report_id": "4943ea7c-551f-4bd9-8c23-fb633606cfdb",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "85ee506b5c2fa4b32a3a2dab543ee087355df790d245fe6b454ad97f8fc57f36",
+      "source_issue_sha256": "1065599e3430591744306d94f5400318bdb0191b1e4e60172392ce2d87f7ec72",
+      "encrypted_sha256": "4c3b43d60721c75ce9d9f23fe5c3ebebcb88092525f4868e2ce70d245900f06a",
+      "bytes": 68257,
+      "nonce": "O6OC6RuGtI+XCg3z",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-13.json"
+    },
+    {
+      "date": "2026-12-14",
+      "report_id": "1395c831-db6a-496f-a06e-260b101a2ade",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "1d90514e789d402f2fe4235d91594384e8fb550a54f707bc291812dd223dadbd",
+      "source_issue_sha256": "c31922585e6e53cd879500513c3334977ecc75b1cabffc026d2e4df464a4688f",
+      "encrypted_sha256": "e9f4c687745888f3cd8bacfef456662ea2b4e2c7ded00a13c1235f6e245629fd",
+      "bytes": 75497,
+      "nonce": "5RMHLTk+kBlmPhY2",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 21 标题与证据包不一致，已按证据包归一: NIH 主任称“哈瓦那综合征”研究遭操纵且不道德 -> NIH 主任称“Havana syndrome”研究遭操纵且不道德"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-14.json"
+    },
+    {
+      "date": "2026-12-15",
+      "report_id": "67475a67-678e-4880-bbd4-35de6f7c136c",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "cc17359bf8cc6ec71d441d7e6d96bede69d81fcc1bf019fd66b1dc3171bae1d6",
+      "source_issue_sha256": "5dc46068a9454f8c4a3e77c2675aa805ea1935d3b160093ec1e8fc139ceba375",
+      "encrypted_sha256": "cff20d6cf81b3ab2ca42e0f5c50e417d76f8c30778bb27a576936e253286a50e",
+      "bytes": 89253,
+      "nonce": "nV3spTV9ulgp0b+0",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 28 标题与证据包不一致，已按证据包归一: 巴西的 Nubank 将为 AI 智能体提供 MCP 服务器。 -> 巴西的 Nubank 将为 AI 智能体提供 MCP 服务器",
+        "Mistral: 序号 5 标题与证据包不一致，已按证据包归一: Oxide 的技术评审。 -> Oxide 的技术评审",
+        "Mistral: 序号 39 标题与证据包不一致，已按证据包归一: Beal's Conjecture 已被 OpenAI 解决 [pdf]。 -> Beal's Conjecture 已被 OpenAI 解决 [pdf]"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-15.json"
+    },
+    {
+      "date": "2026-12-16",
+      "report_id": "a314b86d-7433-4298-8360-29f1b906031a",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "4111b959914a141f4b7db438dc7c15cac001bfbb763181dea920a1c6681844ab",
+      "source_issue_sha256": "ed56b1cf32241a1dde81a14a33167c216ff21446772f11fe04758fb31bb28d94",
+      "encrypted_sha256": "daf2940323ba7cd9d154a573910d67f3488f959da2db43708ae600e8ec0f4d59",
+      "bytes": 77121,
+      "nonce": "B/jgawON8qBBzi1j",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-16.json"
+    },
+    {
+      "date": "2026-12-17",
+      "report_id": "862614f9-62ae-4e9e-8375-034deadbf635",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "6af4881096d56f25ee6907e78bd9c47a452c0a9d95d49924ad4cba8088ee4865",
+      "source_issue_sha256": "c5d1eea430937353610d583e66bba641959cf125fab782d98d00d6d3fa5e7908",
+      "encrypted_sha256": "c93c604ea3cd8d6218fc9ef75592052c139e60b2f1ba0403b7c35aeebc059333",
+      "bytes": 85677,
+      "nonce": "84H3pR00lUKM4Gt4",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 29 标题与证据包不一致，已按证据包归一: Pangram误报赏金被领取，发现催眠文本误判 -> Pangram 赏金已领取",
+        "GLM: 序号 29 标题与证据包不一致，已按证据包归一: Pangram 误报赏金被领，发现催眠文本误判 -> Pangram 赏金已领取"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-17.json"
+    },
+    {
+      "date": "2026-12-18",
+      "report_id": "acf7681b-1684-4547-bb6d-1ac6fb13edd9",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "ba6829b8f35e382521d83a77351e885f0555abe9ae86146376c9583603415d40",
+      "source_issue_sha256": "813859dd4dac124b985915af3004624f315147abb4c0cd264de65310af9e4c6f",
+      "encrypted_sha256": "2cdb86501909dd9e31115bc4d948932542351e0d7c59493e68a411fe8de2ed5a",
+      "bytes": 86385,
+      "nonce": "msq1FaZdMspvi8ys",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 21 标题与证据包不一致，已按证据包归一: Muse Glimmer 1.5本地开源发布 -> Muse Glimmer 1.5",
+        "GLM: 序号 23 标题与证据包不一致，已按证据包归一: Mathocalypse 追踪器。 -> Mathocalypse 追踪器"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-18.json"
+    },
+    {
+      "date": "2026-12-19",
+      "report_id": "c092e64b-99f7-44c1-a95e-fbf36f52ed97",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "348c781968f1fe27b74d70b87fd2f60e26963536e6e5d08d853ac8bc963e0f02",
+      "source_issue_sha256": "db4bb660c6e60451e674cf316d6db57cadd0957241147b2a08e63b1b47fd594e",
+      "encrypted_sha256": "7c450fa24d967a7ff7297ad23fac9e486903fc3aafb1432a97584f1d7478cb43",
+      "bytes": 82853,
+      "nonce": "/xRX6ScqF9gQgkSR",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 42 标题与证据包不一致，已按证据包归一: Qwen4-35B-A3B可在12GB GPU上运行，同时保持完整代码质量 -> 在 12 GB GPU 上运行 Qwen4-35B-A3B，同时保持完整代码质量",
+        "Mistral: 序号 53 标题与证据包不一致，已按证据包归一: Muse Glimmer 1.5本地开源发布 -> Muse Glimmer 1.5"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-19.json"
+    },
+    {
+      "date": "2026-12-20",
+      "report_id": "02abaf03-b169-42e3-b284-b48448b749e6",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "40c91da2421b37e244218fd07f4689218b50d54cd7b7294db8e8980f1b9a6fbe",
+      "source_issue_sha256": "aaed683f95a24a9c3d06bec56d1cf457fc8b7252dee8255edbf3f3fd2a6bb033",
+      "encrypted_sha256": "3adbdd84ec8c1680434b0c5b7867daefe9a81d274115dd09eaddc7ab6d884e80",
+      "bytes": 80441,
+      "nonce": "pVdt73kvFfX4A/2X",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 23 标题与证据包不一致，已按证据包归一: OpenAI暂停内部模型EIM1，因智能体团队出现目标漂移 -> 使用内部模型时出现的意外目标漂移",
+        "Qwen: 序号 44 标题与证据包不一致，已按证据包归一: “严格责任”：各州用来约束 AI 的法律标准 -> \"严格责任\"：各州用来约束 AI 的法律标准",
+        "Qwen: 序号 44 标题与证据包不一致，已按证据包归一: “严格责任”：各州用来约束 AI 的法律标准 -> \"严格责任\"：各州用来约束 AI 的法律标准",
+        "Muse: 序号 17 标题与证据包不一致，已按证据包归一: ESP-DECT，用 5 美元的 ESP32-S3 做出 DECT 基站，无需 DECT 芯片 -> Show HN: ESP-DECT，用 5 美元的 ESP32-S3 做出 DECT 基站，无需 DECT 芯片"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-20.json"
+    },
+    {
+      "date": "2026-12-21",
+      "report_id": "926d8743-435b-46ff-8a27-547ec2cc876e",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "f22ea3baed0418412ce93085f27afc78989f29390b1e78e7f731232ed2e50068",
+      "source_issue_sha256": "7d2b2d6fae2cd04bc3fc80f4977aefeb738d0dadac5bdfdd9f669d8934072772",
+      "encrypted_sha256": "65a72c907ddf31d26d7925c8b9f3a995f56e5fc3254381caae4b4e1a37428c49",
+      "bytes": 85209,
+      "nonce": "dQ/be4Kd26y1Rxth",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 22 标题与证据包不一致，已按证据包归一: darktable 5.8 -> Darktable 5.8",
+        "Mistral: 序号 53 标题与证据包不一致，已按证据包归一: OpenAI 在智能体开始追求自身目标后中止 AI 实验 -> 使用内部模型时出现的意外目标漂移",
+        "GLM: 序号 40 标题与证据包不一致，已按证据包归一: OpenAI 在智能体开始追求自身目标后中止 AI 实验 -> Nvidia 和 SpaceXSI 加入 Frontier Model Forum"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-21.json"
+    },
+    {
+      "date": "2026-12-22",
+      "report_id": "10edd384-3d26-4c2e-a4ce-0e640d52f572",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "28242bf9d23c63ed16f8c741fa2107f5fb3f9b3b92df356855174bd1d4984f49",
+      "source_issue_sha256": "679bd5616471d781554d93d101f569b1420e4f0a08733e9788efc4055bbba4ce",
+      "encrypted_sha256": "cdef940127735119b9982e28b5e71ae1908abdc625ce8d3613f1b9428ee440a6",
+      "bytes": 96985,
+      "nonce": "5Y8LvSLyHmaxqI5M",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Qwen: 序号 21 标题与证据包不一致，已按证据包归一: OpenRouter 推出“已验证的 ZDR” -> OpenRouter 推出\"已验证的 ZDR\"",
+        "GLM: 序号 21 标题与证据包不一致，已按证据包归一: OpenRouter 推出“已验证的 ZDR” -> OpenRouter 推出\"已验证的 ZDR\""
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-22.json"
+    },
+    {
+      "date": "2026-12-23",
+      "report_id": "7b6305d5-b475-4988-bfb3-fd5cd2ce0b45",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "9e2e32763f34d9f26ebb062bb77071e4aba791cdc539e9b6b80bc0085ca26a39",
+      "source_issue_sha256": "4bc97ca8763c45d8a6c6d303ec49f3885333cef415838cafe3cd1b5d9668a956",
+      "encrypted_sha256": "7fd27666c72d6a1126c41702c35845922b221914cdc993f2f8288f45f963f900",
+      "bytes": 78973,
+      "nonce": "cDG/KvHS6VQUsk1I",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 31 标题与证据包不一致，已按证据包归一: Mike Caulfield 的 AI 事实核查流程推翻档案馆说法：爱因斯坦哥德尔合影印件被翻转 -> 爱因斯坦和哥德尔，角色互换"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-23.json"
+    },
+    {
+      "date": "2026-12-24",
+      "report_id": "1d51e7ea-faa8-4851-927a-7860a4b51521",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "5849307d034f0307f6da3efa19ef03d42fb4606af235f91c11ba5bafab809544",
+      "source_issue_sha256": "1d3d1ade48e1e72959a64e29c414112200899f77203e2deda46488fb8b7b240a",
+      "encrypted_sha256": "0df866a0119303505bedc844d69e1dfa380172d95234e82a4be70280260f7ec7",
+      "bytes": 87873,
+      "nonce": "p00asgZFPBF4+B/L",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-24.json"
+    },
+    {
+      "date": "2026-12-25",
+      "report_id": "a06784e9-2072-46c1-8b31-7816f4e02bbc",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "b0f7b25543a3a1f9d6b4313d2c5e423825ab7b3dafe2476345201c5840414fa7",
+      "source_issue_sha256": "3e10fcf1fee6137f1353b4eb5d2991e02e70bdd3240f581568ff86012164160d",
+      "encrypted_sha256": "f5b35a18246b22936dd2066ac0c523c59a806e0a11b58cd9ca60906aa40c5c07",
+      "bytes": 86105,
+      "nonce": "P+CzTjeGWAnnt/Ib",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-25.json"
+    },
+    {
+      "date": "2026-12-26",
+      "report_id": "558a0707-bbb6-4bbb-a37b-ac9907cb57d3",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "1e95c4e766a09ac73f1cd477393c1e7a98336f746a9513d2896091f8ecaa4136",
+      "source_issue_sha256": "9c8a1363f32ad4db088392e9a38c673e76ba94904ea6014b0d797bec948a6d8a",
+      "encrypted_sha256": "57f480fbd5a754ab592855bbcace7c3698a0f87bfcf399e48f16328ab08e06b4",
+      "bytes": 99045,
+      "nonce": "4lom81QNRouZa4kU",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [
+        "Mistral: 序号 2 标题与证据包不一致，已按证据包归一: 人人都在造东西，却没人用任何东西 -> Tell HN: 人人都在造东西，却没人用任何东西"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-26.json"
+    },
+    {
+      "date": "2026-12-27",
+      "report_id": "68de9cff-59e6-4566-9e3a-e672046af736",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "d5ae7c523ac0b56fc68cb4e5cdb313a031218b9e2c41d0b293cedecc79954ec9",
+      "source_issue_sha256": "b47728d0f997f94b24d06caed898077fb6d92356c16d68880eee978a14b779ec",
+      "encrypted_sha256": "4f2940f9ba1abd54af979eac4bcb2c40d5212522be45f472abaec976171ec4f4",
+      "bytes": 87701,
+      "nonce": "cF8TWWPfrcmTr4Ix",
+      "revision": 2,
+      "legacy_revision_inferred": true,
+      "warnings": [],
       "encrypted_file": "app-data/hn-reports/encrypted/2026-12-27.json"
     }
   ]
