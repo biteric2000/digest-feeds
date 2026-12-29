@@ -1,9 +1,9 @@
 {
-  "versionCode": 23,
-  "versionName": "1.2.3",
-  "apkUrl": "https://github.com/biteric2000/digest-feeds/releases/download/app-v1.2.3-23/app-release.apk",
-  "sha256": "b3aea606a8be6dbe09dd73648e19bd3aa849ed8ee68828a612e2c9c6d82e5644",
-  "sizeBytes": 56890128,
-  "notes": "Add thought panel with embedded report decryption key",
-  "publishedAt": "2026-12-29T09:27:24.750005Z"
+  "versionCode": 24,
+  "versionName": "1.2.4",
+  "apkUrl": "https://github.com/biteric2000/digest-feeds/releases/download/app-v1.2.4-24/digest_reader-v1.2.4-24.apk",
+  "sha256": "5a7688d7dbeb27ebac19a30c2eb12352c81c954213a24994cc29fda1c629556c",
+  "sizeBytes": 57086960,
+  "notes": "v1.2.4 AI思路面板修复：\n1. 思路报告下载一次即解密缓存在本地；刷新资讯后与启动后会在后台预取全部缺失日期；打开面板直接读本地秒开，不再每次转圈联网；拉取失败给中文提示和\"重试\"按钮。\n2. 面板全宽（占满标题栏下方主屏）；标题改为\"AI思路\"+右侧关闭，去掉日期与\"汇总表\"标题。\n3. 中部左滑=打开思路面板、右滑=关闭（修复正文选区机制吃掉横向滑动导致左右滑完全无效的问题，目录右滑也一并恢复）。\n4. 汇总表重做样式（表头底色/斑马行/细边框/圆角）；表内 HN 小字改为可点击标签，直接跳到对应资讯；角色区\"相关资讯\"整行可点。\n5. 字段全部显示中文标签（目标客户、提供什么、盈利模式、30天计划…），不再出现 who_buy / what_sell 等英文代号。\n6. 隐藏\"AI共识\"（按你要求以后不再生成也不渲染）。\n7. 面板顶部新增轻量纵向导航：汇总 / 企业负责人 / 个人开发者 / 科研带头人，每个角色可下拉直达 5 个模型的答案。\n8. 其它：只有 HN 日报显示灯泡；点 HN 跳转后系统返回恢复面板；修复错误提示不清等旧问题。\n",
+  "publishedAt": "2026-12-29T19:19:48+08:00"
 }
