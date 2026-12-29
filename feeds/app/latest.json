@@ -1,9 +1,9 @@
 {
-  "versionCode": 21,
-  "versionName": "1.2.1",
-  "apkUrl": "https://github.com/biteric2000/digest-feeds/releases/download/app-v1.2.1-21/digest_reader-v1.2.1-21.apk",
-  "sha256": "6299df0f234778b31738e4f165af8b4a391dc91ac03a5e1e8c3ebeff5d6275f2",
-  "sizeBytes": 56398316,
-  "notes": "v1.2.1 (21)：修复点击播放闪退\n修复 v1.2.0 真机点播放立即闪退的问题：媒体通知的小图标在 release 资源压缩时被裁掉，系统建媒体通知时找不到图标而崩溃；现已显式保留该资源。\n\n上一版 v1.2.0 的新架构不变：系统 TTS 合成语音文件 + App 自有播放器 + 标准媒体服务（系统下拉媒体卡片/锁屏/蓝牙控制、后台像音乐 App 一样播放）。翻书声、歌词点句、回退等均保留。",
-  "publishedAt": "2026-12-29T14:13:00+08:00"
+  "versionCode": 22,
+  "versionName": "1.2.2",
+  "apkUrl": "https://github.com/biteric2000/digest-feeds/releases/download/app-v1.2.2-22/digest_reader-v1.2.2-22.apk",
+  "sha256": "d6b62e6df1d6c4e1013f007fff8e849cd99a4d5194aeb6f9ed902f0f26072267",
+  "sizeBytes": 56529384,
+  "notes": "v1.2.2 (22)：修复锁屏/后台朗读\"跳过内容\"\n1) 修复 v1.2.x 在锁屏或切后台后，朗读偶尔/频繁跳过一段内容直接读后面内容的问题（播放器状态流重放了上一块的\"已完成\"状态，导致新一段被误判为播完而切走；已修正订阅时机与状态兜底）；\n2) 轻微优化：通知渠道改为默认重要性（静音），部分手机（如华为）可能因此把媒体控制显示到系统媒体区域；\n3) 其余不变：系统媒体架构、翻书声、歌词点句/回退、倍速即时生效等。\n",
+  "publishedAt": "2026-12-29T14:28:46+08:00"
 }
