@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "kid": "app-report-v1",
-  "revision": 2,
-  "generated_at": "2026-12-29T09:07:05.694158Z",
-  "count": 88,
+  "revision": 3,
+  "generated_at": "2026-12-29T19:45:20.822976Z",
+  "count": 89,
   "legacy_revision_audit": [
     {
       "date": "2026-10-01",
@@ -4352,6 +4352,21 @@
       "legacy_revision_inferred": true,
       "warnings": [],
       "encrypted_file": "app-data/hn-reports/encrypted/2026-12-27.json"
+    },
+    {
+      "date": "2026-12-28",
+      "report_id": "18f2943c-61c6-4426-9178-83a21b29e27b",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "cdede53cbafc0f256321e5b99aa6b9b9380127886f45296fccf18e45b46f98a6",
+      "source_issue_sha256": "9065197057daf74ddc266166735efdca89b2267edb485af8b232658ff5e498f4",
+      "encrypted_sha256": "5302bd2581921ca52d8ea272a7843123b98f23dd3914192e8ecf86d0e32c857b",
+      "bytes": 73233,
+      "nonce": "PEgvP7Wl5as34TIg",
+      "revision": 1,
+      "legacy_revision_inferred": false,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-28.json"
     }
   ]
 }
