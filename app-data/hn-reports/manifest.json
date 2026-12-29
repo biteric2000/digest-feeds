@@ -1,0 +1,797 @@
+{
+  "schema_version": "1.0",
+  "days": [
+    {
+      "date": "2026-10-01",
+      "report_id": "242a9dad-cefd-40b1-b0f3-a1f3c98714c0",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "98b6a2218aa10d82d0ba25998bc358661c3134f81e870cdb21f877447629caf9",
+      "warnings": 1,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-01.json"
+    },
+    {
+      "date": "2026-10-02",
+      "report_id": "2ca299d8-262b-43e1-8482-145560294920",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "1fe814b7d4efca17721067f5359d294392fb90cb241f07421f197810102dc36c",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-02.json"
+    },
+    {
+      "date": "2026-10-03",
+      "report_id": "e274d7a6-5a0b-4ae8-b1d4-10c1441c5bac",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "5444d4dc6aba60f021117802712361c8967ff0437694463d6ef9fe79b712a400",
+      "warnings": 1,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-03.json"
+    },
+    {
+      "date": "2026-10-04",
+      "report_id": "475ecb91-61aa-43db-afbd-ff6fa9528110",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "41a2b84a20beed61e0b2766a38817be8a169af19973dbfe8c31bbda6ff25c69e",
+      "warnings": 1,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-04.json"
+    },
+    {
+      "date": "2026-10-05",
+      "report_id": "d2005a6d-556a-481e-99a5-3792b862460d",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "7ca6fb8792d9197d2bd7d57b2a637f28632de8ed927b09fe1ba2b608a9f2fd51",
+      "warnings": 3,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-05.json"
+    },
+    {
+      "date": "2026-10-06",
+      "report_id": "8d895116-4707-41bc-b7a4-9490c6ddafab",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "ab2c92b71997e495e37ca6a31743ddde5cdcc94b4f9b271c1acef0052f978cda",
+      "warnings": 1,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-06.json"
+    },
+    {
+      "date": "2026-10-07",
+      "report_id": "e219031b-c175-40f3-9903-28076407b4ed",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "c9df637592d718252495a1be73dbf22c17d02f2ad357ec1d1a0b7414e1260ae7",
+      "warnings": 2,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-07.json"
+    },
+    {
+      "date": "2026-10-08",
+      "report_id": "83180da8-b45f-4c92-a533-edebd674e0f4",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "8d56f3857e44962d2bc14a699de471c7f3cc51d6c1851201193e963789a7ac8d",
+      "warnings": 3,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-08.json"
+    },
+    {
+      "date": "2026-10-09",
+      "report_id": "adac8b0e-7197-46d2-9eb2-3cc919bc1f12",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "94e56364059e3696bb4d92797a6fb30ce5464efa6db0e23991a677227ff19319",
+      "warnings": 1,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-09.json"
+    },
+    {
+      "date": "2026-10-10",
+      "report_id": "0d72eb5e-3a6b-4baa-8eb4-fb8e75f82313",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "5abafca1fc959979d46fb51743638ba34507fa6373aa34361b1ad6dae53480e2",
+      "warnings": 2,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-10.json"
+    },
+    {
+      "date": "2026-10-11",
+      "report_id": "3455a42e-70f8-4672-9b33-e8a6e1d646a0",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "417f7de5e38dd200e9dcf9c50b2f52aa4ca46c244f5360b1f8bca75dd2ba9af9",
+      "warnings": 1,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-11.json"
+    },
+    {
+      "date": "2026-10-12",
+      "report_id": "9e7e89e0-c9a5-46a5-a6dd-001c53f7af86",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "adc0338d83491ed618b00c058c76d7fee668839362185b538791ce9c35b6bbf6",
+      "warnings": 3,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-12.json"
+    },
+    {
+      "date": "2026-10-13",
+      "report_id": "a4159508-5400-4e50-bb9d-a362f43144ce",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "26ecf941f4147b9d693233b788cb03338dd6de9688d5d2d256ffa673b143ccbc",
+      "warnings": 2,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-13.json"
+    },
+    {
+      "date": "2026-10-14",
+      "report_id": "0743d701-8cd4-4c21-9828-ae59f3a1d680",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "90b78a12297b1a0e7bc5b3235e9d5da7050e1e4e45d84808eefb995f65f872ff",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-14.json"
+    },
+    {
+      "date": "2026-10-15",
+      "report_id": "05dedf80-5394-4c76-a3a2-e2e5fa8bd0f3",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "bf5a6b60d52304948a26c8e4f5804a037143e9cdeac88c1ff227c418828cf09b",
+      "warnings": 11,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-15.json"
+    },
+    {
+      "date": "2026-10-16",
+      "report_id": "649729f3-e236-41f4-9e0c-d3db2e00a8a7",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "adb75a6f357e9cc9d3c7a72df0a5a8a07338412df4aa75daccc3b4b3687a8afd",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-16.json"
+    },
+    {
+      "date": "2026-10-17",
+      "report_id": "3701813a-76f7-4fcc-bed4-087a09766131",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "96b4a0a1445a6843d9c06fc290b28c7851ceca713529543bc8e2ac6e83a3926a",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-17.json"
+    },
+    {
+      "date": "2026-10-18",
+      "report_id": "2c360b74-62ca-48be-9728-c44e7719e751",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "ae88cb74881f64b0a85e8af79b5bb0d5ff55eda24ddec6576ef9ef3fe9dbe3be",
+      "warnings": 1,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-18.json"
+    },
+    {
+      "date": "2026-10-19",
+      "report_id": "a51c93ed-b50d-4917-af31-8bd1e1892bae",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "13ee2884c05e72f0a32cac2e84ea585b2f834840955b4daa25bd1a3f71832e8e",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-19.json"
+    },
+    {
+      "date": "2026-10-20",
+      "report_id": "8e67702e-dd98-4f1b-86d6-079294108bc0",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "25694251f8929a8eece07e019a839181119ddb13876d745f3da5a394906bedfd",
+      "warnings": 1,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-20.json"
+    },
+    {
+      "date": "2026-10-21",
+      "report_id": "6b86876f-a0c7-424b-8524-ace8c8146b05",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "880ffc64823a93dc7f25c82cc3f350eff1a999c9dd432880c90558c45e1582a6",
+      "warnings": 2,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-21.json"
+    },
+    {
+      "date": "2026-10-22",
+      "report_id": "705353bc-3f51-4bfb-9ec8-44e8d39bd893",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "86fb3b51fc83520b356d354f8d61c103a604c78961f54db05001902b37045e6c",
+      "warnings": 1,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-22.json"
+    },
+    {
+      "date": "2026-10-23",
+      "report_id": "1e0ebce7-bfd7-4133-a323-729cf9dfa29d",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "f90dad82914dac13d66b0badb740f80f4f707bfaf56bcfd05ddfb1d37def7994",
+      "warnings": 5,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-23.json"
+    },
+    {
+      "date": "2026-10-24",
+      "report_id": "ed97770f-a81c-42d2-a458-9c50d3158cf9",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "397fc753cb4d9c598d007f111ad6ff57e350f6a5343e2b656309ba3cb0a4f736",
+      "warnings": 1,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-24.json"
+    },
+    {
+      "date": "2026-10-25",
+      "report_id": "5c5458dd-96bf-429a-adc3-396ff32940ca",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "ad375f5e007b968f3bbe0fc5abcd34407673a43b77198253d31c3e12f9a15f16",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-25.json"
+    },
+    {
+      "date": "2026-10-26",
+      "report_id": "5b42b998-b663-47c7-a8f2-dc71fa5d0253",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "e7415a2fdd4310c755e11769a24e7ce7dd572365f8759ab3182617d7aa6c604e",
+      "warnings": 1,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-26.json"
+    },
+    {
+      "date": "2026-10-27",
+      "report_id": "db05957b-cebd-4982-b354-ce620119b416",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "4a9a7b85ecd624c2e11dee66745039c71daa574f1f13734fcbbfb1825773d39c",
+      "warnings": 1,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-27.json"
+    },
+    {
+      "date": "2026-10-28",
+      "report_id": "aca76192-86c3-48c0-acdb-07ea5ff2c71b",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "bbb2b0d522a4176c23d991162e2497a9958a2c91019ccefba57dff17b439819f",
+      "warnings": 3,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-28.json"
+    },
+    {
+      "date": "2026-10-29",
+      "report_id": "ba0fdd1d-fbc9-4786-9520-eadea4580fa3",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "64362d359c51e1f34a52805bd5f86c8f285875454103063830adf7410edf72c0",
+      "warnings": 4,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-29.json"
+    },
+    {
+      "date": "2026-10-30",
+      "report_id": "aa162631-cb94-465a-b725-d7fb1a7b5477",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "91f28eca33153426be10559753c47cafb55f1432b5b127bd96fe2602f57f390a",
+      "warnings": 2,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-30.json"
+    },
+    {
+      "date": "2026-10-31",
+      "report_id": "a0176100-ded0-424d-8213-e6ead0a874f9",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "981ba813eff0a6ce64a8e1fc8da76fe2e883a3e320a26b580063c44f10588a1d",
+      "warnings": 2,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-10-31.json"
+    },
+    {
+      "date": "2026-11-01",
+      "report_id": "3b9a65e3-2148-4fa5-a9c0-d93bff3638c9",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "227d901edd1086c5faf4aa4e195274114bb5d98877591808984d1ad5973af4ad",
+      "warnings": 1,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-01.json"
+    },
+    {
+      "date": "2026-11-02",
+      "report_id": "93207318-95f6-413a-9b46-38a433f2c97b",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "ba91779730c35028efd19e4c0dd1889fa4488f1a4e8f22a9cd399e5b258a855c",
+      "warnings": 2,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-02.json"
+    },
+    {
+      "date": "2026-11-03",
+      "report_id": "d63edcc7-03e7-4158-9dac-92f95c9f9b3b",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "5f151832dc422f5298a5dae4553738eecfe1d31bfb7331394b296d1c85ca3786",
+      "warnings": 1,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-03.json"
+    },
+    {
+      "date": "2026-11-04",
+      "report_id": "c0be717c-97dd-46c4-955b-f1fdaf225760",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "94dd01d68dd56e5540a926101ef0c8e22f6efc96c9b7c7ee1294b4cfe784c8f6",
+      "warnings": 1,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-04.json"
+    },
+    {
+      "date": "2026-11-05",
+      "report_id": "c8cb378c-bf92-4dee-bf8b-6fa1c6391490",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "6588af6b808d2d383a0f218fa88836e97eb7d21832c5afa6636453435c58845e",
+      "warnings": 1,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-05.json"
+    },
+    {
+      "date": "2026-11-06",
+      "report_id": "ab29b0c9-7735-4dc7-b2e7-36afe30c3c7e",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "f5e95fc15f02722cf4fc6ee8954a91ec213665295d5048e9571743b18f36e964",
+      "warnings": 3,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-06.json"
+    },
+    {
+      "date": "2026-11-07",
+      "report_id": "4c63c99a-2095-47b7-9e4b-37f8ed8d7f35",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "05860c80123c504ec61653f0f49fc26b22e0c46a10eaf745b75c353ac41b7d88",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-07.json"
+    },
+    {
+      "date": "2026-11-08",
+      "report_id": "a4a813ad-357c-4d72-b557-dd2f6d8991c9",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "6cacb71648b6a30ae4ba50118b53c457ccce978024794cf9c5bd2695d9ace936",
+      "warnings": 1,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-08.json"
+    },
+    {
+      "date": "2026-11-09",
+      "report_id": "66f41090-eb30-40db-ba87-2f2feab6ad37",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "9c9f78bb8d24c89477c4652243b5d67f5522a799bdb5afbf8bfe506a02dc14d0",
+      "warnings": 2,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-09.json"
+    },
+    {
+      "date": "2026-11-10",
+      "report_id": "ea01daef-5387-44c6-b4f0-0f7f8493d953",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "97d0f80eddf6b8f1e848b52b0ea3ce518bcc432173f6de15b952bd96bdda9249",
+      "warnings": 4,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-10.json"
+    },
+    {
+      "date": "2026-11-11",
+      "report_id": "b49c2395-2185-46b9-b627-b6acaef67541",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "48d82231af29aaa268d41570c09adbb04bc46758c5759363e80642e36d10f62e",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-11.json"
+    },
+    {
+      "date": "2026-11-12",
+      "report_id": "67456b4a-7c57-4c22-bd65-7caaaf147e50",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "792d56ca9b445f54bd90ac895d200cfbc6f764d95679e951c66c7bcbd4d51b2b",
+      "warnings": 3,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-12.json"
+    },
+    {
+      "date": "2026-11-13",
+      "report_id": "3e11ca3d-2c64-49e1-9d51-cdeb0ef3171c",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "a29605dd4d76364c1bac82b5c54cafe0e32d7b59ece2265ba2fa86d8a0ac1a82",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-13.json"
+    },
+    {
+      "date": "2026-11-14",
+      "report_id": "625196db-4954-43b0-8501-bca0f64c7fe2",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "6df75df1ba7ed7e32fd09673f78ac58495a8888e799f800cf4505236830a0b37",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-14.json"
+    },
+    {
+      "date": "2026-11-15",
+      "report_id": "3b21b715-dd5f-4705-be41-cb7f584ad208",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "7c500ae5ce42300468dd251673a766beb23bdb27fe11ee8c79ed37a46a2f8cda",
+      "warnings": 3,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-15.json"
+    },
+    {
+      "date": "2026-11-16",
+      "report_id": "689c25c5-aa7a-4f68-b6c8-b8b8772019f3",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "5ed74816d6942178d00131f2853c4ef4c77f247f1ea2415cd709aba705fb3257",
+      "warnings": 8,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-16.json"
+    },
+    {
+      "date": "2026-11-17",
+      "report_id": "9788d5e8-bb76-458d-ab8f-1ccf1a1bb998",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "a2e1d2c12e6dccb169bf6ffa2450dbd7213e43d0abbba9a71e65b4967d9db345",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-17.json"
+    },
+    {
+      "date": "2026-11-18",
+      "report_id": "af3e8a52-5d3f-475e-b6fb-e5eb4e480dcb",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "386aa33928946e30d2739903153ead6a017d82608c945d2d8f2285850c5fdf0c",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-18.json"
+    },
+    {
+      "date": "2026-11-19",
+      "report_id": "39a2758b-4568-4b98-8519-c8f8b76ec20f",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "6828d0c16ea6127d9a827c52ab2a9d2be021e30e2295a16b9380bbb1f05bcb40",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-19.json"
+    },
+    {
+      "date": "2026-11-20",
+      "report_id": "6e4a5a39-73bb-4981-a375-83bf8bdb0c68",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "c753063074d4622b51d34a5998bc5b4e616187d7d1a6c8c94280bf13eaa63a47",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-20.json"
+    },
+    {
+      "date": "2026-11-21",
+      "report_id": "c4a057d3-ed78-4a65-a1ac-b6bf9bee11f5",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "5d61e672f6486bccb560145d5c24750719fb24cdf0edca3621d16c05df774cf8",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-21.json"
+    },
+    {
+      "date": "2026-11-22",
+      "report_id": "3bf7e44e-8432-4162-a980-d4216e9ad6eb",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "a2513bc95cb61944ab5978ab1f47875e09a7e6b79e5dd2c224c85a25c8c160e8",
+      "warnings": 1,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-22.json"
+    },
+    {
+      "date": "2026-11-23",
+      "report_id": "cff25359-50cc-44fb-904d-5fbc8572980d",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "6b44b167380742f05d5013bce5600283bd328088b472bc568e6d2c619764dc5b",
+      "warnings": 2,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-23.json"
+    },
+    {
+      "date": "2026-11-24",
+      "report_id": "46bf01bd-6416-4344-b949-b580144765bf",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "8d4910136a23ef40a699ff61d81be3be626fe7f9def97b4ca3a8b292aed952bf",
+      "warnings": 1,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-24.json"
+    },
+    {
+      "date": "2026-11-25",
+      "report_id": "3ad85b34-a06c-4903-a738-fc46f25cd3d7",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "cafeba1400e21ad6d0940c014c21c3092ea49d4a67c5a8baa31c44806cd44728",
+      "warnings": 1,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-25.json"
+    },
+    {
+      "date": "2026-11-26",
+      "report_id": "0b8c8cba-a8b8-4046-b962-857f5c565d9d",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "0529a7a2ca9d6ffc8cdcead305dfd5d0afc8b16659a25a7578357a88993bc21d",
+      "warnings": 4,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-26.json"
+    },
+    {
+      "date": "2026-11-27",
+      "report_id": "ab2e425a-1e6a-450b-a7f3-c230d44e2fa8",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "01904b0796647804654baa91a35a6ba0071146d94b14828aa974532633c0aca5",
+      "warnings": 1,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-27.json"
+    },
+    {
+      "date": "2026-11-28",
+      "report_id": "5b7ae362-ea00-44b3-bada-d68d872d54bf",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "f691e525f09e8dce11390dba4bea9fa6413214d0bc21b6414607f2e1d1eef0a3",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-28.json"
+    },
+    {
+      "date": "2026-11-29",
+      "report_id": "a2c999fd-bf8d-455e-a3cc-bd9403704aa5",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "cec9f0b32b2f3ee8d1d73fc99ef66405174a833b35411501231a7803d22618c2",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-29.json"
+    },
+    {
+      "date": "2026-11-30",
+      "report_id": "d91b172d-fab1-46bc-b9f3-5dd5aac13dc0",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "d377d264500b7f171faa75a8f49642e4668e3569ecb0d7b3dd5984258de4e1f0",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-11-30.json"
+    },
+    {
+      "date": "2026-12-01",
+      "report_id": "0b152f37-b6b9-494d-bd4c-c8239079e88c",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "b3df7aa01d259b2612794a068a8637d9008a220409e43848333d365f5bea1b05",
+      "warnings": 2,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-01.json"
+    },
+    {
+      "date": "2026-12-02",
+      "report_id": "cfa0a7c8-b012-4a26-951e-e47737334bbb",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "c9956dba28b1934b1266ccb8df9bf7a954a8f42b9be7e28634d67ea959ad1419",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-02.json"
+    },
+    {
+      "date": "2026-12-03",
+      "report_id": "e45fe63f-656a-4862-a78e-46a4ac509c29",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "328adfdab844fa59346a3b81a4c8e0f355608b1f7b02f7a0b6be2c5354ef55f1",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-03.json"
+    },
+    {
+      "date": "2026-12-04",
+      "report_id": "e2bb51be-ec63-43e5-a1b2-1fd2568153a7",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "5e2ad6a0d1a4456aa0c93968e5d59587dadf5a5cb84dc884554573da8e318d33",
+      "warnings": 2,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-04.json"
+    },
+    {
+      "date": "2026-12-05",
+      "report_id": "1dae0099-0742-4618-8bde-ecbb10cc821e",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "09664b404ee1c2fddb7f5d736f4b650d497a83d9108ebffbcc2c3b27d014590e",
+      "warnings": 3,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-05.json"
+    },
+    {
+      "date": "2026-12-06",
+      "report_id": "6f35ff54-ad04-4e43-942b-d1fc3642c355",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "d8d51e8c1058652ca559f6e2a9fdade1fe297bbf16e14109556f78d6750b8fa1",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-06.json"
+    },
+    {
+      "date": "2026-12-07",
+      "report_id": "58dbdaea-1029-44bf-8c21-1631fe00dd07",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "f4784dedd5c46ab2e1f6280e382f03f7b5a5429a19fdc02ec11307940f45c4a3",
+      "warnings": 2,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-07.json"
+    },
+    {
+      "date": "2026-12-08",
+      "report_id": "652e8fe7-db13-4078-b8db-32e54abe2c84",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "67f7c7e4e3a0495fa9fa984d1ef05d8f76896efaaa666c391b093f626662999a",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-08.json"
+    },
+    {
+      "date": "2026-12-09",
+      "report_id": "324589a6-8573-42f0-8174-c52806141356",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "d096904ac1e956b4d10eaa1517281273c8503c49b6b24b06d0817af7d43f354c",
+      "warnings": 3,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-09.json"
+    },
+    {
+      "date": "2026-12-10",
+      "report_id": "fa59a37b-0dbb-44cf-a813-1fe4ba0e09e3",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "b0b90fcd9e47aeeeb887965484a264e84c40e32c5deacd6758a3280e0f28e835",
+      "warnings": 1,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-10.json"
+    },
+    {
+      "date": "2026-12-11",
+      "report_id": "69b9235a-22c1-480b-a3b7-843bcffa70d8",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "1279b4e2b1186731797384739abee670943b2c35dedcd59ed31dc0f50d70c19d",
+      "warnings": 2,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-11.json"
+    },
+    {
+      "date": "2026-12-12",
+      "report_id": "0f7fcf50-29da-4aa7-87a4-a7a941a62bd2",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "840ab3a975c5b95615056c2b66400872a1c2c3183551c125bcc3f0c6cdb5b648",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-12.json"
+    },
+    {
+      "date": "2026-12-13",
+      "report_id": "5623525f-e9b9-4aca-939d-9399d927e900",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "85ee506b5c2fa4b32a3a2dab543ee087355df790d245fe6b454ad97f8fc57f36",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-13.json"
+    },
+    {
+      "date": "2026-12-14",
+      "report_id": "56e5612a-3b04-428c-9b1e-fa3839cb9f27",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "1d90514e789d402f2fe4235d91594384e8fb550a54f707bc291812dd223dadbd",
+      "warnings": 1,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-14.json"
+    },
+    {
+      "date": "2026-12-15",
+      "report_id": "346cabfd-824c-4a79-9d1f-0f1ec0ae7fa0",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "cc17359bf8cc6ec71d441d7e6d96bede69d81fcc1bf019fd66b1dc3171bae1d6",
+      "warnings": 3,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-15.json"
+    },
+    {
+      "date": "2026-12-16",
+      "report_id": "d515bee7-293f-4588-b4e2-608491166685",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "4111b959914a141f4b7db438dc7c15cac001bfbb763181dea920a1c6681844ab",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-16.json"
+    },
+    {
+      "date": "2026-12-17",
+      "report_id": "f21f3ec7-117b-4de3-9ac8-7fe14d358748",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "6af4881096d56f25ee6907e78bd9c47a452c0a9d95d49924ad4cba8088ee4865",
+      "warnings": 2,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-17.json"
+    },
+    {
+      "date": "2026-12-18",
+      "report_id": "0d27ee67-826c-43cc-937e-52da20754de6",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "ba6829b8f35e382521d83a77351e885f0555abe9ae86146376c9583603415d40",
+      "warnings": 2,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-18.json"
+    },
+    {
+      "date": "2026-12-19",
+      "report_id": "9d3004a7-aebd-46cb-b9d2-821d01fbf264",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "348c781968f1fe27b74d70b87fd2f60e26963536e6e5d08d853ac8bc963e0f02",
+      "warnings": 2,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-19.json"
+    },
+    {
+      "date": "2026-12-20",
+      "report_id": "89953c5f-248b-4cfe-8ec6-8cad9a101703",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "40c91da2421b37e244218fd07f4689218b50d54cd7b7294db8e8980f1b9a6fbe",
+      "warnings": 4,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-20.json"
+    },
+    {
+      "date": "2026-12-21",
+      "report_id": "17ef2cbf-d797-44b9-8b07-ce9c52cc0f88",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "f22ea3baed0418412ce93085f27afc78989f29390b1e78e7f731232ed2e50068",
+      "warnings": 3,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-21.json"
+    },
+    {
+      "date": "2026-12-22",
+      "report_id": "adc494c2-b1d7-4336-b224-9d2aeba8d13d",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "28242bf9d23c63ed16f8c741fa2107f5fb3f9b3b92df356855174bd1d4984f49",
+      "warnings": 2,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-22.json"
+    },
+    {
+      "date": "2026-12-23",
+      "report_id": "6c214ac9-ce3d-4e60-bd9c-b8eb9c73da9b",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "9e2e32763f34d9f26ebb062bb77071e4aba791cdc539e9b6b80bc0085ca26a39",
+      "warnings": 1,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-23.json"
+    },
+    {
+      "date": "2026-12-24",
+      "report_id": "0f8d42e7-2d79-4336-a56e-972bde767556",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "5849307d034f0307f6da3efa19ef03d42fb4606af235f91c11ba5bafab809544",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-24.json"
+    },
+    {
+      "date": "2026-12-25",
+      "report_id": "a0062976-f5e3-46d1-ac70-fa46574ecdf1",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "b0f7b25543a3a1f9d6b4313d2c5e423825ab7b3dafe2476345201c5840414fa7",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-25.json"
+    },
+    {
+      "date": "2026-12-26",
+      "report_id": "478cfb71-7d4e-4809-847c-11f795480225",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "1e95c4e766a09ac73f1cd477393c1e7a98336f746a9513d2896091f8ecaa4136",
+      "warnings": 1,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-26.json"
+    },
+    {
+      "date": "2026-12-27",
+      "report_id": "65fb9394-011f-4678-8b59-9fb2fc5ef9e2",
+      "schema_version": "1.0",
+      "kid": "app-report-v1",
+      "source_sha256": "d5ae7c523ac0b56fc68cb4e5cdb313a031218b9e2c41d0b293cedecc79954ec9",
+      "warnings": 0,
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-27.json"
+    }
+  ]
+}
