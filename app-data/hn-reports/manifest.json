@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "kid": "app-report-v1",
-  "revision": 3,
-  "generated_at": "2026-12-29T19:45:20.822976Z",
-  "count": 89,
+  "revision": 4,
+  "generated_at": "2026-12-30T19:48:48.655185Z",
+  "count": 90,
   "legacy_revision_audit": [
     {
       "date": "2026-10-01",
@@ -4367,6 +4367,24 @@
       "legacy_revision_inferred": false,
       "warnings": [],
       "encrypted_file": "app-data/hn-reports/encrypted/2026-12-28.json"
+    },
+    {
+      "date": "2026-12-29",
+      "report_id": "4b6d9eb1-e798-4e39-9013-0eb38bdde8a8",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "57005d861fdce34c207ee960007b9eca514b343056e2eec76b8a9e5ae89719b6",
+      "source_issue_sha256": "acd6e4660eb86dffa09c0ac83df14244ed262f8631c528034db84b9be65a0f05",
+      "encrypted_sha256": "3cb0326cae65699fdb7411ae3d206b5dc532a28e141f8888574480f0ce02b6d7",
+      "bytes": 71089,
+      "nonce": "aHdhablKhghKN/7u",
+      "revision": 1,
+      "legacy_revision_inferred": false,
+      "warnings": [
+        "Mistral: 序号 3 标题与证据包不一致，已按证据包归一: Anthropic 移除了会悄悄扫描你设备的Claude 功能 -> Anthropic 移除了会悄悄扫描你设备的 Claude 功能",
+        "Mistral: 序号 5 标题与证据包不一致，已按证据包归一: 谷歌测试环境中未经授权的数据外泄 -> 测试环境中未经授权的数据外泄"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-29.json"
     }
   ]
 }
