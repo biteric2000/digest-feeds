@@ -1,9 +1,10 @@
 {
-  "versionCode": 25,
-  "versionName": "1.2.5",
-  "apkUrl": "https://github.com/biteric2000/digest-feeds/releases/download/app-v1.2.5-25/digest_reader-v1.2.5-25.apk",
-  "sha256": "877ce6ec206e4bcebfe66a7172e9aea520a963f08636d1a5b5d353db588570b4",
-  "sizeBytes": 57291120,
-  "notes": "v1.2.5 更新：\n1. AI思路面板导航与分区改名：企业落地 / 个人开发 / 科研布局（修复\"汇总\"文字垂直居中）。\n2. 汇总表里的思路单元格现在可点击：点任意单元格直接跳到对应\"角色 + 模型\"的思路卡片（与顶部导航相同）；表内 HN 标签仍跳转原文资讯。\n3. 全局搜索大幅提速：索引包体积缩小约 5 倍（111 天约 430MB → 82MB）；进入搜索逐期装载不卡死、带进度条且边装边可搜；再次进入搜索直接复用内存索引秒开。\n4. 品牌升级：App 名称改为\"每日启示\"，首页新标识与标题（副标题显示当前栏目），全新自适应启动图标。\n",
-  "publishedAt": "2026-12-29T21:21:17+08:00"
+  "versionCode": 26,
+  "versionName": "1.2.6",
+  "apkUrl": "https://github.com/biteric2000/digest-feeds/releases/download/app-v1.2.6-26/digest_reader-v1.2.6-26.apk",
+  "sha256": "b4c7c61738c22b993daf620d0624f6619fe151e286727d2d828b21a8dc0d4486",
+  "sizeBytes": 57304924,
+  "notes": "v1.2.6 更新：\n1. 国内直连也能用：新增国内第二数据源（AtomGit 镜像仓）。GitHub 不通时自动改走国内源——刷新拉取、思路面板、历史日期列表都生效；GitHub 恢复后自动切回，不重复绕路。\n2. 应用内更新双通道：检查更新同时询问 GitHub 与国内源并取最新版本；安装包从 GitHub 下不动会自动改走国内镜像并续传，SHA256 校验后安装。\n3. 品牌更新：App 名称改为「AI资讯日报」，首页标题去掉栏目副标题、字号加大，启动图标换成「AI + 火花」新标识。\n",
+  "publishedAt": "2026-12-30T21:45:35+08:00",
+  "apkUrlAtomGit": "https://atomgit.com/biteric2000/digest-feeds/releases/download/app-v1.2.6-26/digest_reader-v1.2.6-26.apk"
 }
