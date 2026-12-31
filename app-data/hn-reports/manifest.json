@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "kid": "app-report-v1",
-  "revision": 4,
-  "generated_at": "2026-12-30T19:48:48.655185Z",
-  "count": 90,
+  "revision": 5,
+  "generated_at": "2026-12-31T19:45:05.535128Z",
+  "count": 91,
   "legacy_revision_audit": [
     {
       "date": "2026-10-01",
@@ -4385,6 +4385,21 @@
         "Mistral: 序号 5 标题与证据包不一致，已按证据包归一: 谷歌测试环境中未经授权的数据外泄 -> 测试环境中未经授权的数据外泄"
       ],
       "encrypted_file": "app-data/hn-reports/encrypted/2026-12-29.json"
+    },
+    {
+      "date": "2026-12-30",
+      "report_id": "e3f09079-98c3-4225-9053-5d20367ca754",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "0bf1a6cce551732f53f06d74eabc08a49ff00cd74bbbf6ea2befdf5d8d482d30",
+      "source_issue_sha256": "e6cd153f5e4f89de40b7e5b63d8e4f86f9dc40a07af6f7e4f83e8b727eeeac53",
+      "encrypted_sha256": "3f2ecbc9003f0c9c0bf270462d89f5af9958db81d80dbb392b60313a2a65dda5",
+      "bytes": 60921,
+      "nonce": "ZZu1QDrRXqEzIo6T",
+      "revision": 1,
+      "legacy_revision_inferred": false,
+      "warnings": [],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-30.json"
     }
   ]
 }
