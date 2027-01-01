@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "kid": "app-report-v1",
-  "revision": 5,
-  "generated_at": "2026-12-31T19:45:05.535128Z",
-  "count": 91,
+  "revision": 6,
+  "generated_at": "2027-01-01T19:44:20.987860Z",
+  "count": 92,
   "legacy_revision_audit": [
     {
       "date": "2026-10-01",
@@ -4400,6 +4400,25 @@
       "legacy_revision_inferred": false,
       "warnings": [],
       "encrypted_file": "app-data/hn-reports/encrypted/2026-12-30.json"
+    },
+    {
+      "date": "2026-12-31",
+      "report_id": "dcf2e493-1529-4b68-83f0-5e5bb793679a",
+      "schema_version": "1.1",
+      "kid": "app-report-v1",
+      "source_sha256": "27851a247b8a3237fe065130a7c445e82ecd7d58ac3c8f204e7c2de090b37386",
+      "source_issue_sha256": "3f60dd43be5c9d51bbddff7155b73fc4c66d5902fdd95614d382ddcf91858859",
+      "encrypted_sha256": "df56d75b5c3caacce7a9cc88fb890334c63198c284a6f279c8a41bcbe65e5d61",
+      "bytes": 72001,
+      "nonce": "3S9iarA7OMfKwhUH",
+      "revision": 1,
+      "legacy_revision_inferred": false,
+      "warnings": [
+        "Mistral: 序号 23 标题与证据包不一致，已按证据包归一: Mac 上“够用了”的本地推理 -> 在 Mac 上“够用了”的本地推理",
+        "Mistral: 序号 23 标题与证据包不一致，已按证据包归一: Mac 上“够用了”的本地推理 -> 在 Mac 上“够用了”的本地推理",
+        "Mistral: 序号 19 标题与证据包不一致，已按证据包归一: 性能提示词 -> 电脑，拜托了"
+      ],
+      "encrypted_file": "app-data/hn-reports/encrypted/2026-12-31.json"
     }
   ]
 }
